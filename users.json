@@ -198127,9 +198127,10 @@
     "username": "nukaidika",
     "source": "bot_start",
     "sources": [
-      "bot_start"
+      "bot_start",
+      "chat"
     ],
     "registered": "2026-11-30T17:49:44.797711",
-    "last_seen": "2026-11-30T17:49:44.797711"
+    "last_seen": "2026-11-30T17:52:13.153469"
   }
 }
