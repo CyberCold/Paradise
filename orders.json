@@ -16755,5 +16755,30 @@
     "username": "Вованчик",
     "status": "new",
     "date": "30.11.2026 16:14"
+  },
+  "#0800": {
+    "oid": "#0800",
+    "items": [
+      {
+        "pid": "yami",
+        "product_name": "Yami",
+        "flavor": "Strawberry Banana",
+        "qty": 1
+      },
+      {
+        "pid": "yami",
+        "product_name": "Yami",
+        "flavor": "Blue Razz Lemonade",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nYami, вкус: Strawberry Banana, количество: 1\nYami, вкус: Blue Razz Lemonade, количество: 1",
+    "source_key": "7724096355:35489",
+    "source_chat_id": 7724096355,
+    "source_message_id": 35489,
+    "user_id": 7724096355,
+    "username": "YOLO",
+    "status": "new",
+    "date": "30.11.2026 17:52"
   }
 }
