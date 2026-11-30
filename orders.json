@@ -16692,5 +16692,24 @@
     "username": "Violanta",
     "status": "new",
     "date": "29.11.2026 18:06"
+  },
+  "#0797": {
+    "oid": "#0797",
+    "items": [
+      {
+        "pid": "yami",
+        "product_name": "Yami",
+        "flavor": "Red Mojito",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nYami, вкус: Red Mojito, количество: 1\nС доставкой",
+    "source_key": "1462815817:35467",
+    "source_chat_id": 1462815817,
+    "source_message_id": 35467,
+    "user_id": 1462815817,
+    "username": "Ксения",
+    "status": "new",
+    "date": "30.11.2026 11:42"
   }
 }
