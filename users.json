@@ -197178,9 +197178,10 @@
     "source": "bot_start",
     "sources": [
       "bot_start",
-      "webapp"
+      "webapp",
+      "chat"
     ],
     "registered": "2026-11-30T08:56:03.719167",
-    "last_seen": "2026-11-30T09:41:52.731Z"
+    "last_seen": "2026-11-30T11:42:20.762635"
   }
 }
