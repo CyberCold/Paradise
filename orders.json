@@ -16730,5 +16730,30 @@
     "username": "Майкл",
     "status": "new",
     "date": "30.11.2026 14:30"
+  },
+  "#0799": {
+    "oid": "#0799",
+    "items": [
+      {
+        "pid": "yami",
+        "product_name": "Yami",
+        "flavor": "Grape Energy",
+        "qty": 1
+      },
+      {
+        "pid": "yami",
+        "product_name": "Yami",
+        "flavor": "Spearmint",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nYami, вкус: Grape Energy, количество: 1\nYami, вкус: Spearmint, количество: 1",
+    "source_key": "6176796959:35484",
+    "source_chat_id": 6176796959,
+    "source_message_id": 35484,
+    "user_id": 6176796959,
+    "username": "Вованчик",
+    "status": "new",
+    "date": "30.11.2026 16:14"
   }
 }
