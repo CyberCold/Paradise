@@ -198109,5 +198109,16 @@
     ],
     "registered": "2026-11-30T17:27:23.740366",
     "last_seen": "2026-11-30T15:27:28.645Z"
+  },
+  "7840609568": {
+    "id": 7840609568,
+    "first_name": "Margarita",
+    "username": "Anatoljevna_a",
+    "source": "chat",
+    "sources": [
+      "chat"
+    ],
+    "registered": "2026-11-30T17:30:10.459093",
+    "last_seen": "2026-11-30T17:30:10.459093"
   }
 }
