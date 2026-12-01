@@ -16875,5 +16875,24 @@
     "username": ".",
     "status": "new",
     "date": "01.12.2026 15:26"
+  },
+  "#0806": {
+    "oid": "#0806",
+    "items": [
+      {
+        "pid": "crystalbar20k",
+        "product_name": "Crystal Bar 20K",
+        "flavor": "Grape Cherry",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nCrystal Bar 20K, вкус: Grape Cherry, количество: 1",
+    "source_key": "5004801952:35648",
+    "source_chat_id": 5004801952,
+    "source_message_id": 35648,
+    "user_id": 5004801952,
+    "username": "holottacheese",
+    "status": "new",
+    "date": "01.12.2026 16:10"
   }
 }
