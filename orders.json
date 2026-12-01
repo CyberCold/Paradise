@@ -16894,5 +16894,36 @@
     "username": "holottacheese",
     "status": "new",
     "date": "01.12.2026 16:10"
+  },
+  "#0807": {
+    "oid": "#0807",
+    "items": [
+      {
+        "pid": "yami",
+        "product_name": "Yami",
+        "flavor": "Cherry Cola",
+        "qty": 1
+      },
+      {
+        "pid": "yami",
+        "product_name": "Yami",
+        "flavor": "Mixed Berries",
+        "qty": 1
+      },
+      {
+        "pid": "yami",
+        "product_name": "Yami",
+        "flavor": "Pink Lemonade",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nYami, вкус: Cherry Cola, количество: 1\nYami, вкус: Mixed Berries, количество: 1\nYami, вкус: Pink Lemonade, количество: 1",
+    "source_key": "1199704319:35709",
+    "source_chat_id": 1199704319,
+    "source_message_id": 35709,
+    "user_id": 1199704319,
+    "username": "Αλ๒ϐα",
+    "status": "new",
+    "date": "01.12.2026 19:50"
   }
 }
