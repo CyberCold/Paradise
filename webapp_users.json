@@ -111362,7 +111362,7 @@
         "cf_ray": "a63556cc0d9ba884",
         "screen": "384x832@2.8125",
         "tz_client": "Europe/Riga",
-        "color_depth": null,
+        "color_depth": 0,
         "touch": 5,
         "platform": "Linux aarch64",
         "memory": 8,
@@ -181893,8 +181893,8 @@
     "is_premium": false,
     "source": "webapp",
     "registered": "2026-11-09T23:50:34.173Z",
-    "last_seen": "2026-11-28T12:03:16.681Z",
-    "visit_count": 5,
+    "last_seen": "2026-12-01T23:28:55.341Z",
+    "visit_count": 6,
     "ips": [
       {
         "ip": "2a03:ec00:b958:d230::cb8d:e455",
@@ -181945,8 +181945,8 @@
         "lat": 56.946,
         "lon": 24.10589,
         "first_seen": "2026-11-12T00:35:04.223Z",
-        "last_seen": "2026-11-12T00:35:04.223Z",
-        "visits": 1
+        "last_seen": "2026-12-01T23:28:55.341Z",
+        "visits": 2
       },
       {
         "ip": "2a03:ec00:b95b:f516::c221:e1bd",
@@ -181963,6 +181963,45 @@
       }
     ],
     "visits": [
+      {
+        "timestamp": "2026-12-01T23:28:55.341Z",
+        "ip": "80.232.189.35",
+        "country": "LV",
+        "city": "Riga",
+        "region": "Riga",
+        "url": "https://paradiseminiapp.pages.dev/app",
+        "referrer": null,
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36 Edg/155.0.0.0",
+        "device": "Desktop",
+        "browser": "Edge",
+        "browser_version": "155.0.0.0",
+        "os": "Windows",
+        "os_version": null,
+        "language": "ru",
+        "cf_ray": "a635def9a922e1bb",
+        "screen": "1920x1080@1",
+        "tz_client": "Europe/Riga",
+        "color_depth": null,
+        "touch": 0,
+        "platform": "Win32",
+        "memory": 16,
+        "cores": 12,
+        "connection": "4g",
+        "webgl_vendor": null,
+        "webgl_renderer": null,
+        "languages": [
+          "ru",
+          "en",
+          "en-GB",
+          "en-US"
+        ],
+        "ua_platform": null,
+        "ua_platform_version": null,
+        "ua_architecture": null,
+        "ua_bitness": null,
+        "ua_model": null,
+        "ua_mobile": false
+      },
       {
         "timestamp": "2026-11-28T12:03:16.681Z",
         "ip": "2a03:ec00:b958:d230::cb8d:e455",
@@ -182156,47 +182195,48 @@
       }
     ],
     "fingerprint": {
-      "screen": "407x904@3",
+      "screen": "1920x1080@1",
       "timezone": "Europe/Riga",
       "color_depth": 24,
-      "touch": 5,
-      "platform": "Linux aarch64",
-      "memory": 8,
-      "cores": 8,
+      "touch": 0,
+      "platform": "Win32",
+      "memory": 16,
+      "cores": 12,
       "connection": "4g",
-      "webgl_vendor": "ARM",
-      "webgl_renderer": "Mali-G615 MC6",
+      "webgl_vendor": "Google Inc. (NVIDIA)",
+      "webgl_renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 (0x00002504) Direct3D11 vs_5_0 ps_5_0, D3D11)",
       "languages": [
         "ru",
-        "ru-RU",
+        "en",
+        "en-GB",
         "en-US"
       ],
-      "ua_platform": "Android",
-      "ua_platform_version": null,
-      "ua_architecture": null,
-      "ua_bitness": null,
+      "ua_platform": "Windows",
+      "ua_platform_version": "19.0.0",
+      "ua_architecture": "x86",
+      "ua_bitness": "64",
       "ua_model": null,
-      "ua_mobile": true,
-      "device": "Android Phone",
-      "browser": "Chrome",
-      "os": "Android",
-      "updated_at": "2026-11-28T12:03:16.681Z"
+      "ua_mobile": false,
+      "device": "Desktop",
+      "browser": "Edge",
+      "os": "Windows",
+      "updated_at": "2026-12-01T23:28:55.341Z"
     },
     "device_keys": [
-      "cd04aa483eebe422cfaa8a7064e18de7410627b6227271d84f2ebba06bde0549",
-      "b89e552d0f95ed27809d613c14ca0c180e60fdbb016a27fa0793f9cd9a24f3fd",
       "ca9ebeda2fdad8164c5efecb97380a5b86c55ebb50fdf4683f7148e33f74af57",
-      "d37c9d26c28a6b149033036f658a7c20ad33954e599a79e11a8f8d0525eb8b05"
+      "d37c9d26c28a6b149033036f658a7c20ad33954e599a79e11a8f8d0525eb8b05",
+      "cd04aa483eebe422cfaa8a7064e18de7410627b6227271d84f2ebba06bde0549",
+      "b89e552d0f95ed27809d613c14ca0c180e60fdbb016a27fa0793f9cd9a24f3fd"
     ],
     "geo": {
       "country": "LV",
       "city": "Riga",
       "region": "Riga",
       "timezone": "Europe/Riga",
-      "asn": 24921,
-      "isp": "Latvijas Mobilais Telefons SIA",
+      "asn": 12578,
+      "isp": "LINK",
       "lat": 56.946,
-      "lon": 24.1059
+      "lon": 24.10589
     }
   },
   "6868097943": {
