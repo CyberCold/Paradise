@@ -161894,10 +161894,11 @@
     "username": "laurenasanita",
     "source": "chat",
     "sources": [
-      "chat"
+      "chat",
+      "bot_start"
     ],
     "registered": "2026-09-30T11:10:31.915282",
-    "last_seen": "2026-12-01T12:19:49.649986"
+    "last_seen": "2026-12-01T12:21:03.044330"
   },
   "5984037282": {
     "id": 5984037282,
