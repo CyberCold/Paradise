@@ -16856,5 +16856,24 @@
     "username": ".",
     "status": "new",
     "date": "01.12.2026 15:26"
+  },
+  "#0805": {
+    "oid": "#0805",
+    "items": [
+      {
+        "pid": "elfbarbc45k",
+        "product_name": "ELFBAR BC 45k puffs",
+        "flavor": "Kiwi Pineapple Peach",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nELFBAR BC 45k puffs, вкус: Kiwi Pineapple Peach, количество: 1",
+    "source_key": "1206387740:35640",
+    "source_chat_id": 1206387740,
+    "source_message_id": 35640,
+    "user_id": 1206387740,
+    "username": ".",
+    "status": "new",
+    "date": "01.12.2026 15:26"
   }
 }
