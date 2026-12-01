@@ -51783,7 +51783,7 @@
     "username": "smkParadiseManager",
     "language_code": "ru",
     "is_premium": true,
-    "visit_count": 66,
+    "visit_count": 67,
     "ips": [
       {
         "ip": "2a00:f503:251:352c:8d7b:5659:bf2c:6375",
@@ -51847,8 +51847,8 @@
         "lat": 56.946,
         "lon": 24.10589,
         "first_seen": "2026-11-19T15:06:12.602Z",
-        "last_seen": "2026-11-24T11:37:22.633Z",
-        "visits": 2
+        "last_seen": "2026-12-01T18:10:04.208Z",
+        "visits": 3
       },
       {
         "ip": "2a00:f503:150:44f1:943f:f2ee:2bb0:fc13",
@@ -52047,6 +52047,42 @@
       }
     ],
     "visits": [
+      {
+        "timestamp": "2026-12-01T18:10:04.208Z",
+        "ip": "77.38.143.68",
+        "country": "LV",
+        "city": "Riga",
+        "region": "Riga",
+        "url": "https://paradiseminiapp.pages.dev/app",
+        "referrer": null,
+        "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148",
+        "device": "iPhone",
+        "browser": "unknown",
+        "browser_version": null,
+        "os": "iOS",
+        "os_version": "18.7",
+        "language": "ru",
+        "cf_ray": "a6340be82e54b801",
+        "screen": "402x874@3",
+        "tz_client": "Europe/Riga",
+        "color_depth": null,
+        "touch": 5,
+        "platform": "iPhone",
+        "memory": 0,
+        "cores": 4,
+        "connection": null,
+        "webgl_vendor": null,
+        "webgl_renderer": null,
+        "languages": [
+          "ru"
+        ],
+        "ua_platform": null,
+        "ua_platform_version": null,
+        "ua_architecture": null,
+        "ua_bitness": null,
+        "ua_model": null,
+        "ua_mobile": false
+      },
       {
         "timestamp": "2026-12-01T12:25:55.604Z",
         "ip": "2a00:f503:251:352c:8d7b:5659:bf2c:6375",
@@ -53099,42 +53135,6 @@
         "ua_bitness": null,
         "ua_model": null,
         "ua_mobile": false
-      },
-      {
-        "timestamp": "2026-09-21T11:53:59.978Z",
-        "ip": "2a00:808:10a:be45:4173:3974:c24b:b535",
-        "country": "LV",
-        "city": "Riga",
-        "region": "Riga",
-        "url": "https://paradiseminiapp.pages.dev/app",
-        "referrer": null,
-        "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148",
-        "device": "iPhone",
-        "browser": "unknown",
-        "browser_version": null,
-        "os": "iOS",
-        "os_version": "18.7",
-        "language": "ru",
-        "cf_ray": "a3e8df65acf2a872",
-        "screen": "420x912@3",
-        "tz_client": "Europe/Minsk",
-        "color_depth": 0,
-        "touch": 5,
-        "platform": "iPhone",
-        "memory": 0,
-        "cores": 4,
-        "connection": null,
-        "webgl_vendor": null,
-        "webgl_renderer": null,
-        "languages": [
-          "ru"
-        ],
-        "ua_platform": null,
-        "ua_platform_version": null,
-        "ua_architecture": null,
-        "ua_bitness": null,
-        "ua_model": null,
-        "ua_mobile": false
       }
     ],
     "fingerprint": {
@@ -53160,15 +53160,15 @@
       "device": "iPhone",
       "browser": "unknown",
       "os": "iOS",
-      "updated_at": "2026-12-01T12:25:55.604Z"
+      "updated_at": "2026-12-01T18:10:04.208Z"
     },
     "geo": {
       "country": "LV",
       "city": "Riga",
       "region": "Riga",
       "timezone": "Europe/Riga",
-      "asn": 13194,
-      "isp": "Bite Latvija    users",
+      "asn": 20910,
+      "isp": "BALTCOM Broadband Customers",
       "lat": 56.946,
       "lon": 24.10589
     },
@@ -53189,7 +53189,7 @@
       "chat"
     ],
     "registered": "2026-05-22T14:22:22.431Z",
-    "last_seen": "2026-12-01T12:25:55.604Z"
+    "last_seen": "2026-12-01T18:10:04.208Z"
   },
   "8468357797": {
     "id": 8468357797,
@@ -197430,7 +197430,7 @@
         "cf_ray": "a633f40eebe2e4d2",
         "screen": "393x852@3",
         "tz_client": "Europe/Riga",
-        "color_depth": null,
+        "color_depth": 0,
         "touch": 5,
         "platform": "iPhone",
         "memory": 0,
