@@ -198897,5 +198897,16 @@
     ],
     "registered": "2026-12-01T16:35:24.171238",
     "last_seen": "2026-12-01T16:35:24.171238"
+  },
+  "7446994877": {
+    "id": 7446994877,
+    "first_name": "Thut",
+    "username": "thushin3132000",
+    "source": "bot_start",
+    "sources": [
+      "bot_start"
+    ],
+    "registered": "2026-12-01T16:47:24.821768",
+    "last_seen": "2026-12-01T16:47:24.821768"
   }
 }
