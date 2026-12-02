@@ -238,6 +238,28 @@
       "stock": "in",
       "badge": "new",
       "hidden": false
+    },
+    {
+      "id": "moon30ml",
+      "name": "Moon",
+      "tag": "Salt Nicotine",
+      "subtitle": "30ML",
+      "price": "10€",
+      "image": "https://i.postimg.cc/FsFRDQPD/image.png",
+      "flavors": [
+        "Watermelon Lychee Ice",
+        "Banana Kiwi Ice",
+        "Grape Paradise",
+        "Energy Drink Blueberry",
+        "Red Grape Cranberry",
+        "Dragonfruit Banana Cherry",
+        "Apple Blackcurrant",
+        "Wild Berries Lemonade",
+        "Cherry Dr. Pepper"
+      ],
+      "stock": "in",
+      "badge": "new",
+      "hidden": false
     }
   ],
   "order": [
@@ -254,6 +276,7 @@
     "elfbarlushkingpro",
     "dojo",
     "vozolneon",
-    "crystalbar20k"
+    "crystalbar20k",
+    "moon30ml"
   ]
 }
