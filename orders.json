@@ -16925,5 +16925,24 @@
     "username": "Αλ๒ϐα",
     "status": "new",
     "date": "01.12.2026 19:50"
+  },
+  "#0808": {
+    "oid": "#0808",
+    "items": [
+      {
+        "pid": "yami",
+        "product_name": "Yami",
+        "flavor": "Love 777",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nYami, вкус: Love 777, количество: 1",
+    "source_key": "1992370369:35722",
+    "source_chat_id": 1992370369,
+    "source_message_id": 35722,
+    "user_id": 1992370369,
+    "username": "~",
+    "status": "new",
+    "date": "02.12.2026 10:16"
   }
 }
