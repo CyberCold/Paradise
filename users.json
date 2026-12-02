@@ -187868,7 +187868,7 @@
         "cf_ray": "a635def9a922e1bb",
         "screen": "1920x1080@1",
         "tz_client": "Europe/Riga",
-        "color_depth": null,
+        "color_depth": 0,
         "touch": 0,
         "platform": "Win32",
         "memory": 16,
@@ -196379,8 +196379,21 @@
     "first_name": "shameless",
     "language_code": "ru",
     "is_premium": false,
-    "visit_count": 1,
+    "visit_count": 3,
     "ips": [
+      {
+        "ip": "93.177.213.194",
+        "country": "LV",
+        "city": "Daugavpils",
+        "region": "Daugavpils",
+        "isp": "BALTCOM Broadband Customers",
+        "asn": 20910,
+        "lat": 55.88333,
+        "lon": 26.53333,
+        "first_seen": "2026-12-02T00:07:58.086Z",
+        "last_seen": "2026-12-02T00:08:07.496Z",
+        "visits": 2
+      },
       {
         "ip": "2a00:f503:160:2096:28e0:14c1:7fde:eeab",
         "country": "LV",
@@ -196396,6 +196409,78 @@
       }
     ],
     "visits": [
+      {
+        "timestamp": "2026-12-02T00:08:07.496Z",
+        "ip": "93.177.213.194",
+        "country": "LV",
+        "city": "Daugavpils",
+        "region": "Daugavpils",
+        "url": "https://paradiseminiapp.pages.dev/app",
+        "referrer": null,
+        "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148",
+        "device": "iPhone",
+        "browser": "unknown",
+        "browser_version": null,
+        "os": "iOS",
+        "os_version": "18.7",
+        "language": "en-GB",
+        "cf_ray": "a6361866cd1da884",
+        "screen": "440x956@3",
+        "tz_client": "Europe/Riga",
+        "color_depth": null,
+        "touch": 5,
+        "platform": "iPhone",
+        "memory": 0,
+        "cores": 4,
+        "connection": null,
+        "webgl_vendor": null,
+        "webgl_renderer": null,
+        "languages": [
+          "en-GB"
+        ],
+        "ua_platform": null,
+        "ua_platform_version": null,
+        "ua_architecture": null,
+        "ua_bitness": null,
+        "ua_model": null,
+        "ua_mobile": false
+      },
+      {
+        "timestamp": "2026-12-02T00:07:58.086Z",
+        "ip": "93.177.213.194",
+        "country": "LV",
+        "city": "Daugavpils",
+        "region": "Daugavpils",
+        "url": "https://paradiseminiapp.pages.dev/app",
+        "referrer": null,
+        "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148",
+        "device": "iPhone",
+        "browser": "unknown",
+        "browser_version": null,
+        "os": "iOS",
+        "os_version": "18.7",
+        "language": "en-GB",
+        "cf_ray": "a636182be904e4e9",
+        "screen": "440x956@3",
+        "tz_client": "Europe/Riga",
+        "color_depth": 0,
+        "touch": 5,
+        "platform": "iPhone",
+        "memory": 0,
+        "cores": 4,
+        "connection": null,
+        "webgl_vendor": null,
+        "webgl_renderer": null,
+        "languages": [
+          "en-GB"
+        ],
+        "ua_platform": null,
+        "ua_platform_version": null,
+        "ua_architecture": null,
+        "ua_bitness": null,
+        "ua_model": null,
+        "ua_mobile": false
+      },
       {
         "timestamp": "2026-11-24T13:12:31.807Z",
         "ip": "2a00:f503:160:2096:28e0:14c1:7fde:eeab",
@@ -196456,7 +196541,7 @@
       "device": "iPhone",
       "browser": "unknown",
       "os": "iOS",
-      "updated_at": "2026-11-24T13:12:31.807Z"
+      "updated_at": "2026-12-02T00:08:07.496Z"
     },
     "device_keys": [
       "01ac3b9777dccc339c6957ed1e815021947f66e074fd0f7ae2b07868e303a771",
@@ -196464,13 +196549,13 @@
     ],
     "geo": {
       "country": "LV",
-      "city": "Riga",
-      "region": "Riga",
+      "city": "Daugavpils",
+      "region": "Daugavpils",
       "timezone": "Europe/Riga",
-      "asn": 13194,
-      "isp": "Bite Latvija    users",
-      "lat": 56.946,
-      "lon": 24.10589
+      "asn": 20910,
+      "isp": "BALTCOM Broadband Customers",
+      "lat": 55.88333,
+      "lon": 26.53333
     },
     "source": "bot_start",
     "sources": [
@@ -196478,7 +196563,7 @@
       "webapp"
     ],
     "registered": "2026-11-24T13:12:31.807Z",
-    "last_seen": "2026-11-24T15:12:34.996010"
+    "last_seen": "2026-12-02T00:08:07.496Z"
   },
   "8836814324": {
     "id": 8836814324,
