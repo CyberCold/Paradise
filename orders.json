@@ -16988,5 +16988,24 @@
     "username": "Aqox",
     "status": "new",
     "date": "02.12.2026 15:06"
+  },
+  "#0811": {
+    "oid": "#0811",
+    "items": [
+      {
+        "pid": "elfliq",
+        "product_name": "Elfliq",
+        "flavor": "Elf Jack",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nElfliq, вкус: Elf Jack, количество: 1",
+    "source_key": "999151926:35745",
+    "source_chat_id": 999151926,
+    "source_message_id": 35745,
+    "user_id": 999151926,
+    "username": ":/",
+    "status": "new",
+    "date": "02.12.2026 15:27"
   }
 }
