@@ -17045,5 +17045,30 @@
     "username": "викс (:(",
     "status": "new",
     "date": "03.12.2026 11:42"
+  },
+  "#0814": {
+    "oid": "#0814",
+    "items": [
+      {
+        "pid": "elfbarbc45k",
+        "product_name": "ELFBAR BC 45k puffs",
+        "flavor": "Grapefruit Green Tea",
+        "qty": 1
+      },
+      {
+        "pid": "elfbarbc45k",
+        "product_name": "ELFBAR BC 45k puffs",
+        "flavor": "Red Raspberry Strawberry",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nELFBAR BC 45k puffs, вкус: Grapefruit Green Tea, количество: 1\nELFBAR BC 45k puffs, вкус: Red Raspberry Strawberry, количество: 1",
+    "source_key": "1206387740:35923",
+    "source_chat_id": 1206387740,
+    "source_message_id": 35923,
+    "user_id": 1206387740,
+    "username": ".",
+    "status": "new",
+    "date": "03.12.2026 13:56"
   }
 }
