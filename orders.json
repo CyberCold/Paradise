@@ -17070,5 +17070,36 @@
     "username": ".",
     "status": "new",
     "date": "03.12.2026 13:56"
+  },
+  "#0815": {
+    "oid": "#0815",
+    "items": [
+      {
+        "pid": "yami",
+        "product_name": "Yami",
+        "flavor": "Strawberry Banana",
+        "qty": 1
+      },
+      {
+        "pid": "yami",
+        "product_name": "Yami",
+        "flavor": "Dragon Fruit Banana Cherry",
+        "qty": 1
+      },
+      {
+        "pid": "elfliq",
+        "product_name": "Elfliq",
+        "flavor": "Elf Jack",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nYami, вкус: Strawberry Banana, количество: 1\nYami, вкус: Dragon Fruit Banana Cherry, количество: 1\nMoon, вкус: Apple Blackcurrant, количество: 1\nElfliq, вкус: Elf Jack, количество: 1\nMoon, вкус: Cherry Dr. Pepper, количество: 1",
+    "source_key": "1350105420:35933",
+    "source_chat_id": 1350105420,
+    "source_message_id": 35933,
+    "user_id": 1350105420,
+    "username": "Hammer",
+    "status": "new",
+    "date": "03.12.2026 16:35"
   }
 }
