@@ -3965,7 +3965,7 @@
         "cf_ray": "a64be6ae9e0af582",
         "screen": "393x852@3",
         "tz_client": "Europe/Riga",
-        "color_depth": null,
+        "color_depth": 0,
         "touch": 5,
         "platform": "iPhone",
         "memory": 0,
@@ -7805,7 +7805,7 @@
     "username": "jjjj021",
     "language_code": "ru",
     "is_premium": false,
-    "visit_count": 14,
+    "visit_count": 15,
     "ips": [
       {
         "ip": "2a00:f503:160:7648:d83f:ad4c:6508:95d0",
@@ -7817,8 +7817,8 @@
         "lat": 56.946,
         "lon": 24.10589,
         "first_seen": "2026-12-04T07:14:15.622Z",
-        "last_seen": "2026-12-04T09:09:52.157Z",
-        "visits": 2
+        "last_seen": "2026-12-04T15:52:56.104Z",
+        "visits": 3
       },
       {
         "ip": "2a00:f503:160:7648:b82f:ec3a:d830:9d16",
@@ -7939,6 +7939,42 @@
       }
     ],
     "visits": [
+      {
+        "timestamp": "2026-12-04T15:52:56.104Z",
+        "ip": "2a00:f503:160:7648:d83f:ad4c:6508:95d0",
+        "country": "LV",
+        "city": "Riga",
+        "region": "Riga",
+        "url": "https://paradiseminiapp.pages.dev/app",
+        "referrer": null,
+        "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148",
+        "device": "iPhone",
+        "browser": "unknown",
+        "browser_version": null,
+        "os": "iOS",
+        "os_version": "18.7",
+        "language": "ru",
+        "cf_ray": "a64bfb267c6c2aa2",
+        "screen": "402x874@3",
+        "tz_client": "Europe/Riga",
+        "color_depth": null,
+        "touch": 5,
+        "platform": "iPhone",
+        "memory": 0,
+        "cores": 4,
+        "connection": null,
+        "webgl_vendor": null,
+        "webgl_renderer": null,
+        "languages": [
+          "ru"
+        ],
+        "ua_platform": null,
+        "ua_platform_version": null,
+        "ua_architecture": null,
+        "ua_bitness": null,
+        "ua_model": null,
+        "ua_mobile": false
+      },
       {
         "timestamp": "2026-12-04T09:09:52.157Z",
         "ip": "2a00:f503:160:7648:d83f:ad4c:6508:95d0",
@@ -8467,7 +8503,7 @@
       "device": "iPhone",
       "browser": "unknown",
       "os": "iOS",
-      "updated_at": "2026-12-04T09:09:52.157Z"
+      "updated_at": "2026-12-04T15:52:56.104Z"
     },
     "device_keys": [
       "e31aa16f00c6d1be31208900f4ec3827fddd17a1e752e3367e1784420872eec0",
@@ -8492,7 +8528,7 @@
       "chat"
     ],
     "registered": "2026-07-17T17:33:42.543752",
-    "last_seen": "2026-12-04T09:09:52.157Z"
+    "last_seen": "2026-12-04T15:52:56.104Z"
   },
   "797355997": {
     "id": 797355997,
