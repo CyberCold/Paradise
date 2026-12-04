@@ -122134,10 +122134,11 @@
     "source": "bot_start",
     "sources": [
       "bot_start",
-      "webapp"
+      "webapp",
+      "chat"
     ],
     "registered": "2026-08-13T19:16:17.787346",
-    "last_seen": "2026-12-04T07:44:43.820Z"
+    "last_seen": "2026-12-04T09:45:55.765753"
   },
   "464899823": {
     "id": 464899823,
