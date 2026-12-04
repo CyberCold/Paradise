@@ -17139,5 +17139,24 @@
     "username": "yulya",
     "status": "new",
     "date": "04.12.2026 09:15"
+  },
+  "#0818": {
+    "oid": "#0818",
+    "items": [
+      {
+        "pid": "yami",
+        "product_name": "Yami",
+        "flavor": "Grape Energy",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nYami, вкус: Grape Energy, количество: 1",
+    "source_key": "7679911680:35995",
+    "source_chat_id": 7679911680,
+    "source_message_id": 35995,
+    "user_id": 7679911680,
+    "username": "Chat",
+    "status": "new",
+    "date": "04.12.2026 09:45"
   }
 }
