@@ -157995,7 +157995,7 @@
         "cf_ray": "a6490b315f78cb3b",
         "screen": "393x852@3",
         "tz_client": "Europe/Riga",
-        "color_depth": null,
+        "color_depth": 0,
         "touch": 5,
         "platform": "iPhone",
         "memory": 0,
@@ -180166,9 +180166,22 @@
     "is_premium": false,
     "source": "webapp",
     "registered": "2026-10-25T17:10:06.516Z",
-    "last_seen": "2026-12-03T20:13:41.272Z",
-    "visit_count": 41,
+    "last_seen": "2026-12-04T07:42:56.660Z",
+    "visit_count": 42,
     "ips": [
+      {
+        "ip": "2a00:808:10d:a914:70e1:67eb:5d03:8403",
+        "country": "LV",
+        "city": "Viļaka",
+        "region": "Balvi Municipality",
+        "isp": "Tele2 Latvia",
+        "asn": 1257,
+        "lat": 57.18458,
+        "lon": 27.6722,
+        "first_seen": "2026-12-04T07:42:56.660Z",
+        "last_seen": "2026-12-04T07:42:56.660Z",
+        "visits": 1
+      },
       {
         "ip": "2a00:808:13c:d254:1ca1:2e45:4cec:5839",
         "country": "LV",
@@ -180418,6 +180431,42 @@
       }
     ],
     "visits": [
+      {
+        "timestamp": "2026-12-04T07:42:56.660Z",
+        "ip": "2a00:808:10d:a914:70e1:67eb:5d03:8403",
+        "country": "LV",
+        "city": "Viļaka",
+        "region": "Balvi Municipality",
+        "url": "https://paradiseminiapp.pages.dev/app",
+        "referrer": null,
+        "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148",
+        "device": "iPhone",
+        "browser": "unknown",
+        "browser_version": null,
+        "os": "iOS",
+        "os_version": "18.7",
+        "language": "ru",
+        "cf_ray": "a6492d63cf1cc7eb",
+        "screen": "390x844@3",
+        "tz_client": "Europe/Riga",
+        "color_depth": null,
+        "touch": 5,
+        "platform": "iPhone",
+        "memory": 0,
+        "cores": 4,
+        "connection": null,
+        "webgl_vendor": null,
+        "webgl_renderer": null,
+        "languages": [
+          "ru"
+        ],
+        "ua_platform": null,
+        "ua_platform_version": null,
+        "ua_architecture": null,
+        "ua_bitness": null,
+        "ua_model": null,
+        "ua_mobile": false
+      },
       {
         "timestamp": "2026-12-03T20:13:41.272Z",
         "ip": "2a00:808:13c:d254:1ca1:2e45:4cec:5839",
@@ -181461,42 +181510,6 @@
         "ua_bitness": null,
         "ua_model": null,
         "ua_mobile": false
-      },
-      {
-        "timestamp": "2026-11-01T11:27:15.051Z",
-        "ip": "78.84.248.137",
-        "country": "LV",
-        "city": "Riga",
-        "region": "Riga",
-        "url": "https://paradiseminiapp.pages.dev/app",
-        "referrer": null,
-        "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148",
-        "device": "iPhone",
-        "browser": "unknown",
-        "browser_version": null,
-        "os": "iOS",
-        "os_version": "18.7",
-        "language": "ru",
-        "cf_ray": "a53a8c96ea07a878",
-        "screen": "390x844@3",
-        "tz_client": "Europe/Riga",
-        "color_depth": 0,
-        "touch": 5,
-        "platform": "iPhone",
-        "memory": 0,
-        "cores": 4,
-        "connection": null,
-        "webgl_vendor": null,
-        "webgl_renderer": null,
-        "languages": [
-          "ru"
-        ],
-        "ua_platform": null,
-        "ua_platform_version": null,
-        "ua_architecture": null,
-        "ua_bitness": null,
-        "ua_model": null,
-        "ua_mobile": false
       }
     ],
     "fingerprint": {
@@ -181522,7 +181535,7 @@
       "device": "iPhone",
       "browser": "unknown",
       "os": "iOS",
-      "updated_at": "2026-12-03T20:13:41.272Z"
+      "updated_at": "2026-12-04T07:42:56.660Z"
     },
     "device_keys": [
       "e0dd9bc0d563b8064b3391d4bb4bf3a4420422ade9b5981973aecc99db19a3d8",
@@ -181531,13 +181544,13 @@
     ],
     "geo": {
       "country": "LV",
-      "city": "Riga",
-      "region": "Riga",
+      "city": "Viļaka",
+      "region": "Balvi Municipality",
       "timezone": "Europe/Riga",
       "asn": 1257,
       "isp": "Tele2 Latvia",
-      "lat": 56.946,
-      "lon": 24.1059
+      "lat": 57.18458,
+      "lon": 27.6722
     }
   },
   "6887505650": {
