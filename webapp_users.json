@@ -20406,7 +20406,7 @@
         "cf_ray": "a64bfb267c6c2aa2",
         "screen": "402x874@3",
         "tz_client": "Europe/Riga",
-        "color_depth": null,
+        "color_depth": 0,
         "touch": 5,
         "platform": "iPhone",
         "memory": 0,
@@ -78415,21 +78415,21 @@
     "is_premium": false,
     "source": "webapp",
     "registered": "2026-09-20T11:52:57.770Z",
-    "last_seen": "2026-11-29T19:17:00.950Z",
-    "visit_count": 13,
+    "last_seen": "2026-12-04T16:47:54.157Z",
+    "visit_count": 14,
     "ips": [
       {
         "ip": "2a03:ec00:b15d:dc58::cb36:8bcd",
         "country": "LV",
-        "city": "Riga",
-        "region": "Riga",
+        "city": "Ķekava",
+        "region": "Ķekava",
         "isp": "Latvijas Mobilais Telefons SIA",
         "asn": 24921,
         "lat": 56.946,
         "lon": 24.10589,
         "first_seen": "2026-11-23T17:16:54.853Z",
-        "last_seen": "2026-11-29T19:17:00.950Z",
-        "visits": 5
+        "last_seen": "2026-12-04T16:47:54.157Z",
+        "visits": 6
       },
       {
         "ip": "2a03:ec00:b97b:fcf2::2",
@@ -78485,6 +78485,44 @@
       }
     ],
     "visits": [
+      {
+        "timestamp": "2026-12-04T16:47:54.157Z",
+        "ip": "2a03:ec00:b15d:dc58::cb36:8bcd",
+        "country": "LV",
+        "city": "Ķekava",
+        "region": "Ķekava",
+        "url": "https://paradiseminiapp.pages.dev/app",
+        "referrer": null,
+        "user_agent": "Mozilla/5.0 (Linux; Android 16; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.8127.46 Mobile Safari/537.36 Telegram-Android/13.3.1 (Samsung SM-A556B; Android 16; SDK 36; HIGH)",
+        "device": "Android Phone",
+        "browser": "Chrome",
+        "browser_version": "158.0.8127.46",
+        "os": "Android",
+        "os_version": "16",
+        "language": "ru",
+        "cf_ray": "a64c4bab48d8e4da",
+        "screen": "412x892@2.625",
+        "tz_client": "Europe/Riga",
+        "color_depth": null,
+        "touch": 5,
+        "platform": "Linux aarch64",
+        "memory": 8,
+        "cores": 8,
+        "connection": "4g",
+        "webgl_vendor": null,
+        "webgl_renderer": null,
+        "languages": [
+          "ru",
+          "lv-LV",
+          "en-US"
+        ],
+        "ua_platform": null,
+        "ua_platform_version": null,
+        "ua_architecture": null,
+        "ua_bitness": null,
+        "ua_model": null,
+        "ua_mobile": false
+      },
       {
         "timestamp": "2026-11-29T19:17:00.950Z",
         "ip": "2a03:ec00:b15d:dc58::cb36:8bcd",
@@ -79005,7 +79043,7 @@
       "device": "Android Phone",
       "browser": "Chrome",
       "os": "Android",
-      "updated_at": "2026-11-29T19:17:00.950Z"
+      "updated_at": "2026-12-04T16:47:54.157Z"
     },
     "device_keys": [
       "0e2c06b6a912f0a6ddcf4e462bde9dbfa83371e7d24d97502186a05e9360b0d4",
@@ -79013,13 +79051,13 @@
     ],
     "geo": {
       "country": "LV",
-      "city": "Riga",
-      "region": "Riga",
+      "city": "Ķekava",
+      "region": "Ķekava",
       "timezone": "Europe/Riga",
       "asn": 24921,
       "isp": "Latvijas Mobilais Telefons SIA",
-      "lat": 56.946,
-      "lon": 24.10589
+      "lat": 56.82662,
+      "lon": 24.23
     }
   },
   "1323349341": {
