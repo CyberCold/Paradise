@@ -17120,5 +17120,24 @@
     "username": "Алёна",
     "status": "new",
     "date": "03.12.2026 22:19"
+  },
+  "#0817": {
+    "oid": "#0817",
+    "items": [
+      {
+        "pid": "yami",
+        "product_name": "Yami",
+        "flavor": "Mixed Berries",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nYami, вкус: Mixed Berries, количество: 1\nMoon, вкус: Grape Paradise, количество: 1",
+    "source_key": "797019214:35992",
+    "source_chat_id": 797019214,
+    "source_message_id": 35992,
+    "user_id": 797019214,
+    "username": "yulya",
+    "status": "new",
+    "date": "04.12.2026 09:15"
   }
 }
