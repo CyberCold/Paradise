@@ -82959,10 +82959,11 @@
     "source": "bot_start",
     "sources": [
       "bot_start",
-      "webapp"
+      "webapp",
+      "chat"
     ],
     "registered": "2026-07-10T16:02:53.301831",
-    "last_seen": "2026-11-17T11:13:26.562Z"
+    "last_seen": "2026-12-05T13:43:43.831209"
   },
   "6069639634": {
     "id": 6069639634,
