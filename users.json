@@ -19388,8 +19388,21 @@
     "last_name": "Eliseev",
     "language_code": "ru",
     "is_premium": false,
-    "visit_count": 35,
+    "visit_count": 36,
     "ips": [
+      {
+        "ip": "2a03:ec00:b182:f444:71ea:d9ea:cefa:4214",
+        "country": "LV",
+        "city": "Riga",
+        "region": "Riga",
+        "isp": "Latvijas Mobilais Telefons SIA",
+        "asn": 24921,
+        "lat": 56.946,
+        "lon": 24.10589,
+        "first_seen": "2026-12-05T11:02:23.008Z",
+        "last_seen": "2026-12-05T11:02:23.008Z",
+        "visits": 1
+      },
       {
         "ip": "93.177.223.106",
         "country": "LV",
@@ -19613,6 +19626,42 @@
       }
     ],
     "visits": [
+      {
+        "timestamp": "2026-12-05T11:02:23.008Z",
+        "ip": "2a03:ec00:b182:f444:71ea:d9ea:cefa:4214",
+        "country": "LV",
+        "city": "Riga",
+        "region": "Riga",
+        "url": "https://paradiseminiapp.pages.dev/app",
+        "referrer": null,
+        "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148",
+        "device": "iPhone",
+        "browser": "unknown",
+        "browser_version": null,
+        "os": "iOS",
+        "os_version": "18.7",
+        "language": "ru",
+        "cf_ray": "a6528ee98ae9da03",
+        "screen": "390x844@3",
+        "tz_client": "Europe/Riga",
+        "color_depth": null,
+        "touch": 5,
+        "platform": "iPhone",
+        "memory": 0,
+        "cores": 4,
+        "connection": null,
+        "webgl_vendor": null,
+        "webgl_renderer": null,
+        "languages": [
+          "ru"
+        ],
+        "ua_platform": null,
+        "ua_platform_version": null,
+        "ua_architecture": null,
+        "ua_bitness": null,
+        "ua_model": null,
+        "ua_mobile": false
+      },
       {
         "timestamp": "2026-11-29T15:06:34.721Z",
         "ip": "93.177.223.106",
@@ -20656,42 +20705,6 @@
         "ua_bitness": null,
         "ua_model": null,
         "ua_mobile": false
-      },
-      {
-        "timestamp": "2026-08-03T16:07:08.427Z",
-        "ip": "2a00:f503:150:dd6f:a098:1431:e1e7:32da",
-        "country": "LV",
-        "city": "Riga",
-        "region": "Riga",
-        "url": "https://paradiseminiapp.pages.dev/app",
-        "referrer": null,
-        "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148",
-        "device": "iPhone",
-        "browser": "unknown",
-        "browser_version": null,
-        "os": "iOS",
-        "os_version": "18.7",
-        "language": "ru",
-        "cf_ray": "a25692d58aa3b11b",
-        "screen": "390x844@3",
-        "tz_client": "Europe/Riga",
-        "color_depth": 0,
-        "touch": 5,
-        "platform": "iPhone",
-        "memory": 0,
-        "cores": 4,
-        "connection": null,
-        "webgl_vendor": null,
-        "webgl_renderer": null,
-        "languages": [
-          "ru"
-        ],
-        "ua_platform": null,
-        "ua_platform_version": null,
-        "ua_architecture": null,
-        "ua_bitness": null,
-        "ua_model": null,
-        "ua_mobile": false
       }
     ],
     "fingerprint": {
@@ -20717,7 +20730,7 @@
       "device": "iPhone",
       "browser": "unknown",
       "os": "iOS",
-      "updated_at": "2026-11-29T15:06:34.721Z"
+      "updated_at": "2026-12-05T11:02:23.008Z"
     },
     "device_keys": [
       "65fd011e1b42cec94cdf3dccdf1986b4f638d0ba9020ea32f7d0e6d54a2b97a7",
@@ -20728,8 +20741,8 @@
       "city": "Riga",
       "region": "Riga",
       "timezone": "Europe/Riga",
-      "asn": 20910,
-      "isp": "BALTCOM Broadband Customers",
+      "asn": 24921,
+      "isp": "Latvijas Mobilais Telefons SIA",
       "lat": 56.946,
       "lon": 24.10589
     },
@@ -20739,7 +20752,7 @@
       "webapp"
     ],
     "registered": "2026-06-01T19:18:35.273140",
-    "last_seen": "2026-11-29T15:06:34.721Z"
+    "last_seen": "2026-12-05T11:02:23.008Z"
   },
   "1047832128": {
     "id": 1047832128,
@@ -141644,7 +141657,7 @@
         "cf_ray": "a65286054e6ecc37",
         "screen": "384x854@2.8125",
         "tz_client": "Europe/Riga",
-        "color_depth": null,
+        "color_depth": 0,
         "touch": 5,
         "platform": "Linux aarch64",
         "memory": 8,
