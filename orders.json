@@ -17215,5 +17215,24 @@
     "username": "Толяшын",
     "status": "new",
     "date": "04.12.2026 17:40"
+  },
+  "#0822": {
+    "oid": "#0822",
+    "items": [
+      {
+        "pid": "crystalbar20k",
+        "product_name": "Crystal Bar 20K",
+        "flavor": "Apple Kiwi",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Привет! Хотела бы уточнить информацию по товару:\nCrystal Bar 20K, вкус: Apple Kiwi, количество: 1\nНа завтра если можно ?(восскрисение )",
+    "source_key": "1314989246:36027",
+    "source_chat_id": 1314989246,
+    "source_message_id": 36027,
+    "user_id": 1314989246,
+    "username": "sinčuks ❤️",
+    "status": "new",
+    "date": "05.12.2026 15:08"
   }
 }
