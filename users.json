@@ -192138,7 +192138,7 @@
         "cf_ray": "a65c22e40af27121",
         "screen": "390x844@3",
         "tz_client": "Europe/Riga",
-        "color_depth": null,
+        "color_depth": 0,
         "touch": 5,
         "platform": "iPhone",
         "memory": 0,
@@ -201526,23 +201526,61 @@
     "username": "pivnaja_kega",
     "language_code": "lv",
     "is_premium": false,
-    "visit_count": 2,
+    "visit_count": 3,
     "ips": [
       {
         "ip": "2a00:808:128:d246::14bb:f313",
         "country": "LV",
-        "city": "Riga",
-        "region": "Riga",
+        "city": "Skrīveri",
+        "region": "Aizkraukle Municipality",
         "isp": "Tele2 Latvia",
         "asn": 1257,
         "lat": 56.946,
         "lon": 24.1059,
         "first_seen": "2026-11-24T15:23:57.973Z",
-        "last_seen": "2026-11-24T21:57:39.438Z",
-        "visits": 2
+        "last_seen": "2026-12-06T15:28:19.202Z",
+        "visits": 3
       }
     ],
     "visits": [
+      {
+        "timestamp": "2026-12-06T15:28:19.202Z",
+        "ip": "2a00:808:128:d246::14bb:f313",
+        "country": "LV",
+        "city": "Skrīveri",
+        "region": "Aizkraukle Municipality",
+        "url": "https://paradiseminiapp.pages.dev/app",
+        "referrer": null,
+        "user_agent": "Mozilla/5.0 (Linux; Android 17; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.8127.92 Mobile Safari/537.36 Telegram-Android/13.4.4 (Samsung SM-A165F; Android 17; SDK 37; AVERAGE)",
+        "device": "Android Phone",
+        "browser": "Chrome",
+        "browser_version": "158.0.8127.92",
+        "os": "Android",
+        "os_version": "17",
+        "language": "en",
+        "cf_ray": "a65c51d7cf4ea860",
+        "screen": "384x832@2.8125",
+        "tz_client": "Europe/Riga",
+        "color_depth": null,
+        "touch": 5,
+        "platform": "Linux aarch64",
+        "memory": 4,
+        "cores": 8,
+        "connection": "4g",
+        "webgl_vendor": null,
+        "webgl_renderer": null,
+        "languages": [
+          "en",
+          "lv-LV",
+          "en-US"
+        ],
+        "ua_platform": null,
+        "ua_platform_version": null,
+        "ua_architecture": null,
+        "ua_bitness": null,
+        "ua_model": null,
+        "ua_mobile": false
+      },
       {
         "timestamp": "2026-11-24T21:57:39.438Z",
         "ip": "2a00:808:128:d246::14bb:f313",
@@ -201645,7 +201683,7 @@
       "device": "Android Phone",
       "browser": "Chrome",
       "os": "Android",
-      "updated_at": "2026-11-24T21:57:39.438Z"
+      "updated_at": "2026-12-06T15:28:19.202Z"
     },
     "device_keys": [
       "90396734f4c3b2331a11fba058bb0c234d18b5610dfa951cfcd60d6b56472db5",
@@ -201653,13 +201691,13 @@
     ],
     "geo": {
       "country": "LV",
-      "city": "Riga",
-      "region": "Riga",
+      "city": "Skrīveri",
+      "region": "Aizkraukle Municipality",
       "timezone": "Europe/Riga",
       "asn": 1257,
       "isp": "Tele2 Latvia",
-      "lat": 56.946,
-      "lon": 24.1059
+      "lat": 56.645,
+      "lon": 25.12058
     },
     "source": "chat",
     "sources": [
@@ -201667,7 +201705,7 @@
       "webapp"
     ],
     "registered": "2026-11-23T20:56:27.671362",
-    "last_seen": "2026-12-06T17:27:39.006820"
+    "last_seen": "2026-12-06T15:28:19.202Z"
   },
   "7054710004": {
     "id": 7054710004,
