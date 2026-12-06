@@ -17310,5 +17310,24 @@
     "username": "Adrian",
     "status": "new",
     "date": "06.12.2026 17:29"
+  },
+  "#0827": {
+    "oid": "#0827",
+    "items": [
+      {
+        "pid": "yami",
+        "product_name": "Yami",
+        "flavor": "Blueberry Sour Raspberry",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nYami, вкус: Blueberry Sour Raspberry, количество: 1",
+    "source_key": "1357708699:36070",
+    "source_chat_id": 1357708699,
+    "source_message_id": 36070,
+    "user_id": 1357708699,
+    "username": "###",
+    "status": "new",
+    "date": "06.12.2026 17:30"
   }
 }
