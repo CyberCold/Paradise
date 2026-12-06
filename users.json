@@ -205869,9 +205869,10 @@
     "username": "vlados111k08",
     "source": "bot_start",
     "sources": [
-      "bot_start"
+      "bot_start",
+      "chat"
     ],
     "registered": "2026-12-06T20:15:56.047432",
-    "last_seen": "2026-12-06T20:15:56.047432"
+    "last_seen": "2026-12-06T20:17:26.323509"
   }
 }
