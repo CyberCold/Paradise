@@ -17272,5 +17272,24 @@
     "username": "⋆˚࿔ otsukare 𝜗𝜚˚⋆",
     "status": "new",
     "date": "06.12.2026 12:53"
+  },
+  "#0825": {
+    "oid": "#0825",
+    "items": [
+      {
+        "pid": "elfbarbc45k",
+        "product_name": "ELFBAR BC 45k puffs",
+        "flavor": "Pomegranate Burst",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nELFBAR BC 45k puffs, вкус: Pomegranate Burst, количество: 1",
+    "source_key": "840137114:36059",
+    "source_chat_id": 840137114,
+    "source_message_id": 36059,
+    "user_id": 840137114,
+    "username": "💕ɴᴀsᴛʏᴀ.ᴀᴀ🌿",
+    "status": "new",
+    "date": "06.12.2026 15:04"
   }
 }
