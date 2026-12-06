@@ -31150,7 +31150,7 @@
         "cf_ray": "a65abb5dcd73f582",
         "screen": "402x874@3",
         "tz_client": "Europe/Riga",
-        "color_depth": null,
+        "color_depth": 0,
         "touch": 5,
         "platform": "iPhone",
         "memory": 0,
@@ -116053,8 +116053,21 @@
     "username": "umirajju",
     "language_code": "ru",
     "is_premium": false,
-    "visit_count": 6,
+    "visit_count": 7,
     "ips": [
+      {
+        "ip": "2a00:808:131:a257:149d:1f4d:247c:a487",
+        "country": "LV",
+        "city": "Riga",
+        "region": "Riga",
+        "isp": "Tele2 Latvia",
+        "asn": 1257,
+        "lat": 56.946,
+        "lon": 24.10589,
+        "first_seen": "2026-12-06T10:50:57.986Z",
+        "last_seen": "2026-12-06T10:50:57.986Z",
+        "visits": 1
+      },
       {
         "ip": "136.169.39.51",
         "country": "LV",
@@ -116083,6 +116096,43 @@
       }
     ],
     "visits": [
+      {
+        "timestamp": "2026-12-06T10:50:57.986Z",
+        "ip": "2a00:808:131:a257:149d:1f4d:247c:a487",
+        "country": "LV",
+        "city": "Riga",
+        "region": "Riga",
+        "url": "https://paradiseminiapp.pages.dev/app",
+        "referrer": null,
+        "user_agent": "Mozilla/5.0 (Linux; Android 17; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.8127.92 Mobile Safari/537.36 Telegram-Android/13.4.4 (Samsung SM-A366B; Android 17; SDK 37; HIGH)",
+        "device": "Android Phone",
+        "browser": "Chrome",
+        "browser_version": "158.0.8127.92",
+        "os": "Android",
+        "os_version": "17",
+        "language": "ru-RU",
+        "cf_ray": "a65abb8fffe85432",
+        "screen": "384x832@2.8125",
+        "tz_client": "Europe/Riga",
+        "color_depth": null,
+        "touch": 5,
+        "platform": "Linux aarch64",
+        "memory": 4,
+        "cores": 8,
+        "connection": "4g",
+        "webgl_vendor": null,
+        "webgl_renderer": null,
+        "languages": [
+          "ru-RU",
+          "en-US"
+        ],
+        "ua_platform": null,
+        "ua_platform_version": null,
+        "ua_architecture": null,
+        "ua_bitness": null,
+        "ua_model": null,
+        "ua_mobile": false
+      },
       {
         "timestamp": "2026-12-05T21:47:13.511Z",
         "ip": "136.169.39.51",
@@ -116331,7 +116381,7 @@
       "device": "Android Phone",
       "browser": "Chrome",
       "os": "Android",
-      "updated_at": "2026-12-05T21:47:13.511Z"
+      "updated_at": "2026-12-06T10:50:57.986Z"
     },
     "device_keys": [
       "a2fe882dd7913fa7bdbf2f884ea674d012d2d60827d2f9386896609630de5b34",
@@ -116343,8 +116393,8 @@
       "city": "Riga",
       "region": "Riga",
       "timezone": "Europe/Riga",
-      "asn": 20910,
-      "isp": "BALTCOM Broadband Customers",
+      "asn": 1257,
+      "isp": "Tele2 Latvia",
       "lat": 56.946,
       "lon": 24.10589
     },
@@ -116354,7 +116404,7 @@
       "chat"
     ],
     "registered": "2026-08-04T17:30:31.971Z",
-    "last_seen": "2026-12-05T21:47:13.511Z"
+    "last_seen": "2026-12-06T10:50:57.986Z"
   },
   "8716402981": {
     "id": 8716402981,
