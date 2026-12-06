@@ -109435,7 +109435,7 @@
         "cf_ray": "a65a386e9d85c7fb",
         "screen": "393x852@3",
         "tz_client": "Europe/Riga",
-        "color_depth": null,
+        "color_depth": 0,
         "touch": 5,
         "platform": "iPhone",
         "memory": 0,
@@ -191719,6 +191719,116 @@
       "isp": "Sia Skatvis",
       "lat": 56.91205,
       "lon": 24.1858
+    }
+  },
+  "8253922447": {
+    "id": 8253922447,
+    "first_name": "Александр Дмитриевич",
+    "last_name": "",
+    "username": "",
+    "language_code": "ru",
+    "is_premium": true,
+    "source": "webapp",
+    "registered": "2026-12-06T10:21:40.780Z",
+    "last_seen": "2026-12-06T10:21:40.780Z",
+    "visit_count": 1,
+    "ips": [
+      {
+        "ip": "2a03:ec00:b17c:892e::c0c6:6bd7",
+        "country": "LV",
+        "city": "Riga",
+        "region": "Riga",
+        "isp": "Latvijas Mobilais Telefons SIA",
+        "asn": 24921,
+        "lat": 56.946,
+        "lon": 24.10589,
+        "first_seen": "2026-12-06T10:21:40.780Z",
+        "last_seen": "2026-12-06T10:21:40.780Z",
+        "visits": 1
+      }
+    ],
+    "visits": [
+      {
+        "timestamp": "2026-12-06T10:21:40.780Z",
+        "ip": "2a03:ec00:b17c:892e::c0c6:6bd7",
+        "country": "LV",
+        "city": "Riga",
+        "region": "Riga",
+        "url": "https://paradiseminiapp.pages.dev/app",
+        "referrer": null,
+        "user_agent": "Mozilla/5.0 (Linux; Android 16; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.8127.92 Mobile Safari/537.36 Telegram-Android/13.3.1 (Samsung SM-A266B; Android 16; SDK 36; HIGH)",
+        "device": "Android Phone",
+        "browser": "Chrome",
+        "browser_version": "158.0.8127.92",
+        "os": "Android",
+        "os_version": "16",
+        "language": "ru",
+        "cf_ray": "a65a90a89ddab804",
+        "screen": "384x832@2.8125",
+        "tz_client": "Europe/Riga",
+        "color_depth": null,
+        "touch": 5,
+        "platform": "Linux aarch64",
+        "memory": 4,
+        "cores": 8,
+        "connection": "4g",
+        "webgl_vendor": null,
+        "webgl_renderer": null,
+        "languages": [
+          "ru",
+          "ru-RU",
+          "lv-LV",
+          "en-US"
+        ],
+        "ua_platform": null,
+        "ua_platform_version": null,
+        "ua_architecture": null,
+        "ua_bitness": null,
+        "ua_model": null,
+        "ua_mobile": false
+      }
+    ],
+    "fingerprint": {
+      "screen": "384x832@2.8125",
+      "timezone": "Europe/Riga",
+      "color_depth": 24,
+      "touch": 5,
+      "platform": "Linux aarch64",
+      "memory": 4,
+      "cores": 8,
+      "connection": "4g",
+      "webgl_vendor": "ARM",
+      "webgl_renderer": "Mali-G68",
+      "languages": [
+        "ru",
+        "ru-RU",
+        "lv-LV",
+        "en-US"
+      ],
+      "ua_platform": "Android",
+      "ua_platform_version": null,
+      "ua_architecture": null,
+      "ua_bitness": null,
+      "ua_model": null,
+      "ua_mobile": true,
+      "device": "Android Phone",
+      "browser": "Chrome",
+      "os": "Android",
+      "updated_at": "2026-12-06T10:21:40.780Z"
+    },
+    "device_keys": [
+      "ba4f01f7f4e877c5af62d4120b7d2695f29983364105a30d627bac95abfeab53",
+      "ebc748d0249c0a50255ef34c8996c202a971822dc413f619eab7f49b21b5a91b"
+    ],
+    "geo": {
+      "country": "LV",
+      "city": "Riga",
+      "region": "Riga",
+      "timezone": "Europe/Riga",
+      "asn": 24921,
+      "isp": "Latvijas Mobilais Telefons SIA",
+      "lat": 56.946,
+      "lon": 24.10589
     }
   }
 }
