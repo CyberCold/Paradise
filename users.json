@@ -207188,9 +207188,10 @@
     "username": "ejdirstu",
     "source": "chat",
     "sources": [
-      "chat"
+      "chat",
+      "bot_start"
     ],
     "registered": "2026-12-07T17:27:33.489423",
-    "last_seen": "2026-12-07T17:27:33.489423"
+    "last_seen": "2026-12-07T17:30:30.889050"
   }
 }
