@@ -206456,9 +206456,10 @@
     "source": "bot_start",
     "sources": [
       "bot_start",
-      "webapp"
+      "webapp",
+      "chat"
     ],
     "registered": "2026-12-07T11:40:38.829228",
-    "last_seen": "2026-12-07T09:40:47.786Z"
+    "last_seen": "2026-12-07T11:41:39.263264"
   }
 }
