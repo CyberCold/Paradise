@@ -49889,8 +49889,8 @@
     "is_premium": true,
     "source": "webapp",
     "registered": "2026-10-13T18:05:11.370Z",
-    "last_seen": "2026-12-06T10:21:46.830Z",
-    "visit_count": 13,
+    "last_seen": "2026-12-07T08:43:28.428Z",
+    "visit_count": 14,
     "ips": [
       {
         "ip": "5.241.135.139",
@@ -49928,11 +49928,47 @@
         "lat": 56.946,
         "lon": 24.10589,
         "first_seen": "2026-10-13T18:05:11.370Z",
-        "last_seen": "2026-12-06T10:21:46.830Z",
-        "visits": 10
+        "last_seen": "2026-12-07T08:43:28.428Z",
+        "visits": 11
       }
     ],
     "visits": [
+      {
+        "timestamp": "2026-12-07T08:43:28.428Z",
+        "ip": "78.84.60.102",
+        "country": "LV",
+        "city": "Riga",
+        "region": "Riga",
+        "url": "https://paradiseminiapp.pages.dev/app",
+        "referrer": null,
+        "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148",
+        "device": "iPhone",
+        "browser": "unknown",
+        "browser_version": null,
+        "os": "iOS",
+        "os_version": "18.7",
+        "language": "ru",
+        "cf_ray": "a6623e2e980bf582",
+        "screen": "402x874@3",
+        "tz_client": "Europe/Riga",
+        "color_depth": null,
+        "touch": 5,
+        "platform": "iPhone",
+        "memory": 0,
+        "cores": 4,
+        "connection": null,
+        "webgl_vendor": null,
+        "webgl_renderer": null,
+        "languages": [
+          "ru"
+        ],
+        "ua_platform": null,
+        "ua_platform_version": null,
+        "ua_architecture": null,
+        "ua_bitness": null,
+        "ua_model": null,
+        "ua_mobile": false
+      },
       {
         "timestamp": "2026-12-06T10:21:46.830Z",
         "ip": "78.84.60.102",
@@ -50425,7 +50461,7 @@
       "device": "iPhone",
       "browser": "unknown",
       "os": "iOS",
-      "updated_at": "2026-12-06T10:21:46.830Z"
+      "updated_at": "2026-12-07T08:43:28.428Z"
     },
     "device_keys": [
       "c61b48989f68049fd66f6ace505eb04ffef9984b16fc8e0f00723b6701112a3f",
@@ -192810,7 +192846,7 @@
         "cf_ray": "a66230abbb61a873",
         "screen": "428x926@3",
         "tz_client": "Europe/Riga",
-        "color_depth": null,
+        "color_depth": 0,
         "touch": 5,
         "platform": "iPhone",
         "memory": 0,
