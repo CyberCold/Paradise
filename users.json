@@ -14882,8 +14882,21 @@
     "username": "Bardelkin",
     "language_code": "ru",
     "is_premium": false,
-    "visit_count": 8,
+    "visit_count": 9,
     "ips": [
+      {
+        "ip": "2a00:808:100:a45a::5bcc:68",
+        "country": "LV",
+        "city": "Vecumnieki",
+        "region": "Bauska Municipality",
+        "isp": "Tele2 Latvia",
+        "asn": 1257,
+        "lat": 56.60608,
+        "lon": 24.52232,
+        "first_seen": "2026-12-07T11:02:28.842Z",
+        "last_seen": "2026-12-07T11:02:28.842Z",
+        "visits": 1
+      },
       {
         "ip": "2a00:808:119:d84c::6ef:b546",
         "country": "LV",
@@ -14938,6 +14951,44 @@
       }
     ],
     "visits": [
+      {
+        "timestamp": "2026-12-07T11:02:28.842Z",
+        "ip": "2a00:808:100:a45a::5bcc:68",
+        "country": "LV",
+        "city": "Vecumnieki",
+        "region": "Bauska Municipality",
+        "url": "https://paradiseminiapp.pages.dev/app",
+        "referrer": null,
+        "user_agent": "Mozilla/5.0 (Linux; Android 16; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.8127.92 Mobile Safari/537.36 Telegram-Android/13.3.1 (Xiaomi 2506BPN68G; Android 16; SDK 36; HIGH)",
+        "device": "Android Phone",
+        "browser": "Chrome",
+        "browser_version": "158.0.8127.92",
+        "os": "Android",
+        "os_version": "16",
+        "language": "ru",
+        "cf_ray": "a66309cdfa65e4de",
+        "screen": "394x853@3.25",
+        "tz_client": "Europe/Riga",
+        "color_depth": null,
+        "touch": 5,
+        "platform": "Linux aarch64",
+        "memory": 8,
+        "cores": 8,
+        "connection": "4g",
+        "webgl_vendor": null,
+        "webgl_renderer": null,
+        "languages": [
+          "ru",
+          "ru-RU",
+          "en-US"
+        ],
+        "ua_platform": null,
+        "ua_platform_version": null,
+        "ua_architecture": null,
+        "ua_bitness": null,
+        "ua_model": null,
+        "ua_mobile": false
+      },
       {
         "timestamp": "2026-11-26T20:50:16.896Z",
         "ip": "2a00:808:119:d84c::6ef:b546",
@@ -15268,7 +15319,7 @@
       "device": "Android Phone",
       "browser": "Chrome",
       "os": "Android",
-      "updated_at": "2026-11-26T20:50:16.896Z"
+      "updated_at": "2026-12-07T11:02:28.842Z"
     },
     "device_keys": [
       "594564b03d461aa667e9ee6f0b367bfe8aa2b89336bfc27b21b59677b1979322",
@@ -15276,13 +15327,13 @@
     ],
     "geo": {
       "country": "LV",
-      "city": "Riga",
-      "region": "Riga",
+      "city": "Vecumnieki",
+      "region": "Bauska Municipality",
       "timezone": "Europe/Riga",
       "asn": 1257,
       "isp": "Tele2 Latvia",
-      "lat": 56.946,
-      "lon": 24.1059
+      "lat": 56.60608,
+      "lon": 24.52232
     },
     "source": "chat",
     "sources": [
@@ -15290,7 +15341,7 @@
       "webapp"
     ],
     "registered": "2026-06-02T16:09:48.496188",
-    "last_seen": "2026-12-07T13:02:10.054605"
+    "last_seen": "2026-12-07T13:03:06.493775"
   },
   "973082265": {
     "id": 973082265,
@@ -18916,7 +18967,7 @@
         "cf_ray": "a662c27c7fe832d6",
         "screen": "376x835@3.25",
         "tz_client": "Europe/Riga",
-        "color_depth": null,
+        "color_depth": 0,
         "touch": 5,
         "platform": "Linux aarch64",
         "memory": 8,
