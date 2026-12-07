@@ -14969,7 +14969,7 @@
         "cf_ray": "a66309cdfa65e4de",
         "screen": "394x853@3.25",
         "tz_client": "Europe/Riga",
-        "color_depth": null,
+        "color_depth": 0,
         "touch": 5,
         "platform": "Linux aarch64",
         "memory": 8,
@@ -55958,7 +55958,7 @@
     "username": "Grizlli56",
     "language_code": "ru",
     "is_premium": false,
-    "visit_count": 18,
+    "visit_count": 19,
     "ips": [
       {
         "ip": "84.15.223.44",
@@ -55970,8 +55970,8 @@
         "lat": 56.946,
         "lon": 24.1059,
         "first_seen": "2026-11-26T11:50:14.492Z",
-        "last_seen": "2026-12-03T18:01:42.404Z",
-        "visits": 2
+        "last_seen": "2026-12-07T11:27:18.194Z",
+        "visits": 3
       },
       {
         "ip": "84.15.219.82",
@@ -56079,6 +56079,44 @@
       }
     ],
     "visits": [
+      {
+        "timestamp": "2026-12-07T11:27:18.194Z",
+        "ip": "84.15.223.44",
+        "country": "LV",
+        "city": "Riga",
+        "region": "Riga",
+        "url": "https://paradiseminiapp.pages.dev/app",
+        "referrer": null,
+        "user_agent": "Mozilla/5.0 (Linux; Android 15; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.8127.92 Mobile Safari/537.36 Telegram-Android/13.4.4 (Xiaomi 2410FPCC5G; Android 15; SDK 35; AVERAGE)",
+        "device": "Android Phone",
+        "browser": "Chrome",
+        "browser_version": "158.0.8127.92",
+        "os": "Android",
+        "os_version": "15",
+        "language": "ru",
+        "cf_ray": "a6632e2a39c8cc2c",
+        "screen": "360x820@2",
+        "tz_client": "Europe/Riga",
+        "color_depth": null,
+        "touch": 5,
+        "platform": "Linux aarch64",
+        "memory": 4,
+        "cores": 8,
+        "connection": "4g",
+        "webgl_vendor": null,
+        "webgl_renderer": null,
+        "languages": [
+          "ru",
+          "ru-RU",
+          "en-US"
+        ],
+        "ua_platform": null,
+        "ua_platform_version": null,
+        "ua_architecture": null,
+        "ua_bitness": null,
+        "ua_model": null,
+        "ua_mobile": false
+      },
       {
         "timestamp": "2026-12-03T18:01:42.404Z",
         "ip": "84.15.223.44",
@@ -56769,38 +56807,37 @@
       }
     ],
     "fingerprint": {
-      "screen": "1920x1080@1",
+      "screen": "360x820@2",
       "timezone": "Europe/Riga",
       "color_depth": 24,
-      "touch": 0,
-      "platform": "Win32",
-      "memory": 16,
-      "cores": 16,
+      "touch": 5,
+      "platform": "Linux aarch64",
+      "memory": 4,
+      "cores": 8,
       "connection": "4g",
-      "webgl_vendor": "Google Inc. (AMD)",
-      "webgl_renderer": "ANGLE (AMD, AMD Radeon(TM) Graphics (0x00001681) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "webgl_vendor": "ARM",
+      "webgl_renderer": "Mali-G52 MC2",
       "languages": [
         "ru",
-        "en",
-        "en-GB",
+        "ru-RU",
         "en-US"
       ],
-      "ua_platform": "Windows",
-      "ua_platform_version": "19.0.0",
-      "ua_architecture": "x86",
-      "ua_bitness": "64",
+      "ua_platform": "Android",
+      "ua_platform_version": null,
+      "ua_architecture": null,
+      "ua_bitness": null,
       "ua_model": null,
-      "ua_mobile": false,
-      "device": "Desktop",
-      "browser": "Edge",
-      "os": "Windows",
-      "updated_at": "2026-12-03T18:01:42.404Z"
+      "ua_mobile": true,
+      "device": "Android Phone",
+      "browser": "Chrome",
+      "os": "Android",
+      "updated_at": "2026-12-07T11:27:18.194Z"
     },
     "device_keys": [
-      "53b9780299dc431e32cd62d7a4d62af818d7959304cc77be2c757028cf839aa8",
-      "1f495232dbd515edd570490036b476680351a334847d33586976ad85eedfcb74",
       "8c33e62f7b7b7b9ead7522e21752ee0e7e5f7f957245021d3dd71561f9d18fd2",
       "a90c49b491763dfd2af5b191d17b8548eda476ea870a5cf56e11295f4d6662a5",
+      "53b9780299dc431e32cd62d7a4d62af818d7959304cc77be2c757028cf839aa8",
+      "1f495232dbd515edd570490036b476680351a334847d33586976ad85eedfcb74",
       "0b57f850c488edfddde3b7dfff7a7c5651e3b0b3388dce9fe32a5d35b55db1fe"
     ],
     "geo": {
@@ -56819,7 +56856,7 @@
       "webapp"
     ],
     "registered": "2026-05-23T10:09:57.323Z",
-    "last_seen": "2026-12-03T18:01:42.404Z"
+    "last_seen": "2026-12-07T11:27:18.194Z"
   },
   "5471367072": {
     "id": 5471367072,
