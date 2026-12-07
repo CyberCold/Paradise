@@ -194090,8 +194090,8 @@
     "is_premium": true,
     "source": "webapp",
     "registered": "2026-12-07T16:57:21.988Z",
-    "last_seen": "2026-12-07T16:57:21.988Z",
-    "visit_count": 1,
+    "last_seen": "2026-12-07T16:58:47.698Z",
+    "visit_count": 2,
     "ips": [
       {
         "ip": "2a00:f503:160:4a1d:84ed:597e:ce42:198",
@@ -194103,11 +194103,47 @@
         "lat": 56.946,
         "lon": 24.10589,
         "first_seen": "2026-12-07T16:57:21.988Z",
-        "last_seen": "2026-12-07T16:57:21.988Z",
-        "visits": 1
+        "last_seen": "2026-12-07T16:58:47.698Z",
+        "visits": 2
       }
     ],
     "visits": [
+      {
+        "timestamp": "2026-12-07T16:58:47.698Z",
+        "ip": "2a00:f503:160:4a1d:84ed:597e:ce42:198",
+        "country": "LV",
+        "city": "Riga",
+        "region": "Riga",
+        "url": "https://paradiseminiapp.pages.dev/app",
+        "referrer": null,
+        "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148",
+        "device": "iPhone",
+        "browser": "unknown",
+        "browser_version": null,
+        "os": "iOS",
+        "os_version": "18.7",
+        "language": "ru",
+        "cf_ray": "a66513c00aeecb3b",
+        "screen": "402x874@3",
+        "tz_client": "Europe/Riga",
+        "color_depth": null,
+        "touch": 5,
+        "platform": "iPhone",
+        "memory": 0,
+        "cores": 4,
+        "connection": null,
+        "webgl_vendor": null,
+        "webgl_renderer": null,
+        "languages": [
+          "ru"
+        ],
+        "ua_platform": null,
+        "ua_platform_version": null,
+        "ua_architecture": null,
+        "ua_bitness": null,
+        "ua_model": null,
+        "ua_mobile": false
+      },
       {
         "timestamp": "2026-12-07T16:57:21.988Z",
         "ip": "2a00:f503:160:4a1d:84ed:597e:ce42:198",
@@ -194126,7 +194162,7 @@
         "cf_ray": "a66511a83bb9cb3b",
         "screen": "402x874@3",
         "tz_client": "Europe/Riga",
-        "color_depth": null,
+        "color_depth": 0,
         "touch": 5,
         "platform": "iPhone",
         "memory": 0,
@@ -194168,7 +194204,7 @@
       "device": "iPhone",
       "browser": "unknown",
       "os": "iOS",
-      "updated_at": "2026-12-07T16:57:21.988Z"
+      "updated_at": "2026-12-07T16:58:47.698Z"
     },
     "device_keys": [
       "f103bc92566f78cb4f1a99a40a6582018426715e097c597bb3251ef9876fcb24",
