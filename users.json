@@ -206353,5 +206353,16 @@
     ],
     "registered": "2026-12-06T20:49:17.465908",
     "last_seen": "2026-12-06T18:49:21.058Z"
+  },
+  "2069320205": {
+    "id": 2069320205,
+    "first_name": "!",
+    "username": "interjou",
+    "source": "bot_start",
+    "sources": [
+      "bot_start"
+    ],
+    "registered": "2026-12-07T11:40:38.829228",
+    "last_seen": "2026-12-07T11:40:38.829228"
   }
 }
