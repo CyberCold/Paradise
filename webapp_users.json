@@ -119901,7 +119901,7 @@
         "cf_ray": "a66292268a7113ba",
         "screen": "393x852@3",
         "tz_client": "Europe/Riga",
-        "color_depth": null,
+        "color_depth": 0,
         "touch": 5,
         "platform": "iPhone",
         "memory": 0,
@@ -164225,8 +164225,8 @@
     "is_premium": false,
     "source": "webapp",
     "registered": "2026-08-21T10:45:29.431Z",
-    "last_seen": "2026-12-07T04:47:29.080Z",
-    "visit_count": 15,
+    "last_seen": "2026-12-07T10:12:48.851Z",
+    "visit_count": 16,
     "ips": [
       {
         "ip": "84.15.223.209",
@@ -164238,8 +164238,8 @@
         "lat": 56.946,
         "lon": 24.1059,
         "first_seen": "2026-12-07T04:47:29.080Z",
-        "last_seen": "2026-12-07T04:47:29.080Z",
-        "visits": 1
+        "last_seen": "2026-12-07T10:12:48.851Z",
+        "visits": 2
       },
       {
         "ip": "84.15.216.78",
@@ -164360,6 +164360,44 @@
       }
     ],
     "visits": [
+      {
+        "timestamp": "2026-12-07T10:12:48.851Z",
+        "ip": "84.15.223.209",
+        "country": "LV",
+        "city": "Riga",
+        "region": "Riga",
+        "url": "https://paradiseminiapp.pages.dev/app",
+        "referrer": null,
+        "user_agent": "Mozilla/5.0 (Linux; Android 15; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.8127.92 Mobile Safari/537.36 Telegram-Android/13.3.1 (Xiaomi 2312FPCA6G; Android 15; SDK 35; AVERAGE)",
+        "device": "Android Phone",
+        "browser": "Chrome",
+        "browser_version": "158.0.8127.92",
+        "os": "Android",
+        "os_version": "15",
+        "language": "ru",
+        "cf_ray": "a662c10d1ef6cc31",
+        "screen": "393x873@2.75",
+        "tz_client": "Europe/Riga",
+        "color_depth": null,
+        "touch": 5,
+        "platform": "Linux aarch64",
+        "memory": 8,
+        "cores": 8,
+        "connection": "4g",
+        "webgl_vendor": null,
+        "webgl_renderer": null,
+        "languages": [
+          "ru",
+          "ru-RU",
+          "en-US"
+        ],
+        "ua_platform": null,
+        "ua_platform_version": null,
+        "ua_architecture": null,
+        "ua_bitness": null,
+        "ua_model": null,
+        "ua_mobile": false
+      },
       {
         "timestamp": "2026-12-07T04:47:29.080Z",
         "ip": "84.15.223.209",
@@ -164953,7 +164991,7 @@
       "device": "Android Phone",
       "browser": "Chrome",
       "os": "Android",
-      "updated_at": "2026-12-07T04:47:29.080Z"
+      "updated_at": "2026-12-07T10:12:48.851Z"
     },
     "device_keys": [
       "f1daa679d88ea8e76cbfc8425802f10057becd082bf52e288be8a5b364cf7a62",
