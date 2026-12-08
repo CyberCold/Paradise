@@ -17500,5 +17500,24 @@
     "username": "𝑒𝑙𝑖𝑧𝑢𝑘",
     "status": "new",
     "date": "08.12.2026 18:48"
+  },
+  "#0837": {
+    "oid": "#0837",
+    "items": [
+      {
+        "pid": "yami",
+        "product_name": "Yami",
+        "flavor": "Spearmint",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nYami, вкус: Spearmint, количество: 1",
+    "source_key": "1418201672:36203",
+    "source_chat_id": 1418201672,
+    "source_message_id": 36203,
+    "user_id": 1418201672,
+    "username": "Howtokeepgoing.coM",
+    "status": "new",
+    "date": "08.12.2026 19:18"
   }
 }
