@@ -17519,5 +17519,30 @@
     "username": "Howtokeepgoing.coM",
     "status": "new",
     "date": "08.12.2026 19:18"
+  },
+  "#0838": {
+    "oid": "#0838",
+    "items": [
+      {
+        "pid": "yami",
+        "product_name": "Yami",
+        "flavor": "Mixed Berries",
+        "qty": 1
+      },
+      {
+        "pid": "yami",
+        "product_name": "Yami",
+        "flavor": "Pink Lemonade",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nYami, вкус: Mixed Berries, количество: 1\nYami, вкус: Pink Lemonade, количество: 1",
+    "source_key": "1195443186:36242",
+    "source_chat_id": 1195443186,
+    "source_message_id": 36242,
+    "user_id": 1195443186,
+    "username": "Вика",
+    "status": "new",
+    "date": "08.12.2026 21:21"
   }
 }
