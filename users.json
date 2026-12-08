@@ -162054,7 +162054,7 @@
     "username": "sinca_19",
     "language_code": "ru",
     "is_premium": false,
-    "visit_count": 18,
+    "visit_count": 19,
     "ips": [
       {
         "ip": "2a03:ec00:b15d:dc58::cb36:8bcd",
@@ -162066,8 +162066,8 @@
         "lat": 56.946,
         "lon": 24.10589,
         "first_seen": "2026-11-23T17:16:54.853Z",
-        "last_seen": "2026-12-08T23:08:18.151Z",
-        "visits": 10
+        "last_seen": "2026-12-08T23:08:58.438Z",
+        "visits": 11
       },
       {
         "ip": "2a03:ec00:b97b:fcf2::2",
@@ -162124,6 +162124,44 @@
     ],
     "visits": [
       {
+        "timestamp": "2026-12-08T23:08:58.438Z",
+        "ip": "2a03:ec00:b15d:dc58::cb36:8bcd",
+        "country": "LV",
+        "city": "Riga",
+        "region": "Riga",
+        "url": "https://paradiseminiapp.pages.dev/app",
+        "referrer": null,
+        "user_agent": "Mozilla/5.0 (Linux; Android 16; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.8127.92 Mobile Safari/537.36 Telegram-Android/13.3.1 (Samsung SM-A556B; Android 16; SDK 36; HIGH)",
+        "device": "Android Phone",
+        "browser": "Chrome",
+        "browser_version": "158.0.8127.92",
+        "os": "Android",
+        "os_version": "16",
+        "language": "ru",
+        "cf_ray": "a66f6f612d38e4e9",
+        "screen": "412x892@2.625",
+        "tz_client": "Europe/Riga",
+        "color_depth": 0,
+        "touch": 5,
+        "platform": "Linux aarch64",
+        "memory": 8,
+        "cores": 8,
+        "connection": "4g",
+        "webgl_vendor": null,
+        "webgl_renderer": null,
+        "languages": [
+          "ru",
+          "lv-LV",
+          "en-US"
+        ],
+        "ua_platform": null,
+        "ua_platform_version": null,
+        "ua_architecture": null,
+        "ua_bitness": null,
+        "ua_model": null,
+        "ua_mobile": false
+      },
+      {
         "timestamp": "2026-12-08T23:08:18.151Z",
         "ip": "2a03:ec00:b15d:dc58::cb36:8bcd",
         "country": "LV",
@@ -162141,7 +162179,7 @@
         "cf_ray": "a66f6e654fb1e4e4",
         "screen": "412x892@2.625",
         "tz_client": "Europe/Riga",
-        "color_depth": null,
+        "color_depth": 0,
         "touch": 5,
         "platform": "Linux aarch64",
         "memory": 8,
@@ -162833,7 +162871,7 @@
       "device": "Android Phone",
       "browser": "Chrome",
       "os": "Android",
-      "updated_at": "2026-12-08T23:08:18.151Z"
+      "updated_at": "2026-12-08T23:08:58.438Z"
     },
     "device_keys": [
       "0e2c06b6a912f0a6ddcf4e462bde9dbfa83371e7d24d97502186a05e9360b0d4",
@@ -162856,7 +162894,7 @@
       "webapp"
     ],
     "registered": "2026-09-20T14:50:29.968027",
-    "last_seen": "2026-12-08T23:08:18.151Z"
+    "last_seen": "2026-12-08T23:08:58.438Z"
   },
   "5166507064": {
     "id": 5166507064,
@@ -209809,5 +209847,116 @@
     ],
     "registered": "2026-12-08T19:19:16.207Z",
     "last_seen": "2026-12-08T21:19:16.521047"
+  },
+  "1985671577": {
+    "id": 1985671577,
+    "first_name": "Елена",
+    "last_name": "Соболева",
+    "language_code": "ru",
+    "is_premium": false,
+    "visit_count": 1,
+    "ips": [
+      {
+        "ip": "94.30.254.251",
+        "country": "LV",
+        "city": "Riga",
+        "region": "Riga",
+        "isp": "BALTCOM Broadband Customers",
+        "asn": 20910,
+        "lat": 56.946,
+        "lon": 24.10589,
+        "first_seen": "2026-12-08T23:09:09.800Z",
+        "last_seen": "2026-12-08T23:09:09.800Z",
+        "visits": 1
+      }
+    ],
+    "visits": [
+      {
+        "timestamp": "2026-12-08T23:09:09.800Z",
+        "ip": "94.30.254.251",
+        "country": "LV",
+        "city": "Riga",
+        "region": "Riga",
+        "url": "https://paradiseminiapp.pages.dev/app",
+        "referrer": null,
+        "user_agent": "Mozilla/5.0 (Linux; Android 17; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.8127.92 Mobile Safari/537.36 Telegram-Android/13.4.4 (Samsung SM-S942B; Android 17; SDK 37; HIGH)",
+        "device": "Android Phone",
+        "browser": "Chrome",
+        "browser_version": "158.0.8127.92",
+        "os": "Android",
+        "os_version": "17",
+        "language": "ru",
+        "cf_ray": "a66f6fa82dafe4d7",
+        "screen": "360x780@3",
+        "tz_client": "Europe/Riga",
+        "color_depth": null,
+        "touch": 5,
+        "platform": "Linux aarch64",
+        "memory": 8,
+        "cores": 10,
+        "connection": "4g",
+        "webgl_vendor": null,
+        "webgl_renderer": null,
+        "languages": [
+          "ru",
+          "ru-RU",
+          "en-US"
+        ],
+        "ua_platform": null,
+        "ua_platform_version": null,
+        "ua_architecture": null,
+        "ua_bitness": null,
+        "ua_model": null,
+        "ua_mobile": false
+      }
+    ],
+    "fingerprint": {
+      "screen": "360x780@3",
+      "timezone": "Europe/Riga",
+      "color_depth": 24,
+      "touch": 5,
+      "platform": "Linux aarch64",
+      "memory": 8,
+      "cores": 10,
+      "connection": "4g",
+      "webgl_vendor": "Samsung Electronics Co., Ltd.",
+      "webgl_renderer": "ANGLE ((Samsung Xclipse 960) on Vulkan 1.4.304)",
+      "languages": [
+        "ru",
+        "ru-RU",
+        "en-US"
+      ],
+      "ua_platform": "Android",
+      "ua_platform_version": null,
+      "ua_architecture": null,
+      "ua_bitness": null,
+      "ua_model": null,
+      "ua_mobile": true,
+      "device": "Android Phone",
+      "browser": "Chrome",
+      "os": "Android",
+      "updated_at": "2026-12-08T23:09:09.800Z"
+    },
+    "device_keys": [
+      "67c8f3e243930d12eb9ab2243f4f7e53f4156c10dcc412a44397a1dbc449ac1f",
+      "dddacf2385608d955fdb2e5772a115fe2ca677316ae03b6e05d55e635fa8c190"
+    ],
+    "geo": {
+      "country": "LV",
+      "city": "Riga",
+      "region": "Riga",
+      "timezone": "Europe/Riga",
+      "asn": 20910,
+      "isp": "BALTCOM Broadband Customers",
+      "lat": 56.946,
+      "lon": 24.10589
+    },
+    "source": "bot_start",
+    "sources": [
+      "bot_start",
+      "webapp"
+    ],
+    "registered": "2026-12-09T01:09:08.960079",
+    "last_seen": "2026-12-08T23:09:09.800Z"
   }
 }
