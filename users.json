@@ -209659,10 +209659,11 @@
     "source": "bot_start",
     "sources": [
       "bot_start",
-      "webapp"
+      "webapp",
+      "chat"
     ],
     "registered": "2026-12-08T21:17:10.836730",
-    "last_seen": "2026-12-08T19:20:15.356Z"
+    "last_seen": "2026-12-08T21:21:54.814805"
   },
   "6698364470": {
     "id": 6698364470,
