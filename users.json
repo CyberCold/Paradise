@@ -209076,9 +209076,10 @@
     "username": "mas9m4ik",
     "source": "chat",
     "sources": [
-      "chat"
+      "chat",
+      "bot_start"
     ],
     "registered": "2026-12-08T17:23:05.963886",
-    "last_seen": "2026-12-08T17:23:45.116672"
+    "last_seen": "2026-12-08T17:24:23.751482"
   }
 }
