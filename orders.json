@@ -17443,5 +17443,24 @@
     "username": "Jelik",
     "status": "new",
     "date": "08.12.2026 17:12"
+  },
+  "#0834": {
+    "oid": "#0834",
+    "items": [
+      {
+        "pid": "yami",
+        "product_name": "Yami",
+        "flavor": "Pink Lemonade",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nYami, вкус: Pink Lemonade, количество: 1",
+    "source_key": "918252844:36175",
+    "source_chat_id": 918252844,
+    "source_message_id": 36175,
+    "user_id": 918252844,
+    "username": "Максим",
+    "status": "new",
+    "date": "08.12.2026 17:25"
   }
 }
