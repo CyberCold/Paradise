@@ -17424,5 +17424,24 @@
     "username": "Victoria",
     "status": "new",
     "date": "08.12.2026 16:13"
+  },
+  "#0833": {
+    "oid": "#0833",
+    "items": [
+      {
+        "pid": "yami",
+        "product_name": "Yami",
+        "flavor": "Blue Razz Lemonade",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nYami, вкус: Blue Razz Lemonade, количество: 1",
+    "source_key": "1558894789:36141",
+    "source_chat_id": 1558894789,
+    "source_message_id": 36141,
+    "user_id": 1558894789,
+    "username": "Jelik",
+    "status": "new",
+    "date": "08.12.2026 17:12"
   }
 }
