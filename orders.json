@@ -17348,5 +17348,24 @@
     "username": "!",
     "status": "new",
     "date": "07.12.2026 11:41"
+  },
+  "#0829": {
+    "oid": "#0829",
+    "items": [
+      {
+        "pid": "crystalbar20k",
+        "product_name": "Crystal Bar 20K",
+        "flavor": "Lemon Lime",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nCrystal Bar 20K, вкус: Lemon Lime, количество: 1",
+    "source_key": "6922140645:36130",
+    "source_chat_id": 6922140645,
+    "source_message_id": 36130,
+    "user_id": 6922140645,
+    "username": "Ваня 🙃  𒉭",
+    "status": "new",
+    "date": "08.12.2026 08:34"
   }
 }
