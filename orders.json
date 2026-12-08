@@ -17462,5 +17462,24 @@
     "username": "Максим",
     "status": "new",
     "date": "08.12.2026 17:25"
+  },
+  "#0835": {
+    "oid": "#0835",
+    "items": [
+      {
+        "pid": "yami",
+        "product_name": "Yami",
+        "flavor": "Watermelon Cherry",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nYami, вкус: Watermelon Cherry, количество: 1",
+    "source_key": "5571733345:36193",
+    "source_chat_id": 5571733345,
+    "source_message_id": 36193,
+    "user_id": 5571733345,
+    "username": "Turik",
+    "status": "new",
+    "date": "08.12.2026 18:02"
   }
 }
