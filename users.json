@@ -209185,9 +209185,10 @@
     "username": "turik2336",
     "source": "chat",
     "sources": [
-      "chat"
+      "chat",
+      "bot_start"
     ],
     "registered": "2026-12-08T17:38:24.882497",
-    "last_seen": "2026-12-08T17:38:24.882497"
+    "last_seen": "2026-12-08T17:56:30.105138"
   }
 }
