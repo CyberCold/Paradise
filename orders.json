@@ -17386,5 +17386,24 @@
     "username": "Ваня 🙃  𒉭",
     "status": "new",
     "date": "08.12.2026 08:34"
+  },
+  "#0831": {
+    "oid": "#0831",
+    "items": [
+      {
+        "pid": "yami",
+        "product_name": "Yami",
+        "flavor": "Strawberry Raspberry Cherry Ice",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nYami, вкус: Strawberry Raspberry Cherry Ice, количество: 1",
+    "source_key": "924846698:36133",
+    "source_chat_id": 924846698,
+    "source_message_id": 36133,
+    "user_id": 924846698,
+    "username": "dian444ik",
+    "status": "new",
+    "date": "08.12.2026 15:35"
   }
 }
