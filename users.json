@@ -210637,9 +210637,21 @@
     "source": "bot_start",
     "sources": [
       "bot_start",
-      "webapp"
+      "webapp",
+      "chat"
     ],
     "registered": "2026-12-09T14:00:11.771762",
-    "last_seen": "2026-12-09T12:00:12.207Z"
+    "last_seen": "2026-12-09T14:00:59.655111"
+  },
+  "1151685754": {
+    "id": 1151685754,
+    "first_name": "Stakan♠",
+    "username": "sukabazanov",
+    "source": "chat",
+    "sources": [
+      "chat"
+    ],
+    "registered": "2026-12-09T14:00:57.124278",
+    "last_seen": "2026-12-09T14:00:57.124278"
   }
 }
