@@ -17721,5 +17721,24 @@
     "username": "Saphartron",
     "status": "new",
     "date": "09.12.2026 20:08"
+  },
+  "#0848": {
+    "oid": "#0848",
+    "items": [
+      {
+        "pid": "yami",
+        "product_name": "Yami",
+        "flavor": "Strawberry Banana",
+        "qty": 2
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nYami, вкус: Strawberry Banana, количество: 2",
+    "source_key": "893025467:36325",
+    "source_chat_id": 893025467,
+    "source_message_id": 36325,
+    "user_id": 893025467,
+    "username": "Эрвин👾",
+    "status": "new",
+    "date": "09.12.2026 21:00"
   }
 }
