@@ -211698,9 +211698,10 @@
     "username": "Slav739",
     "source": "chat",
     "sources": [
-      "chat"
+      "chat",
+      "bot_start"
     ],
     "registered": "2026-12-09T18:49:19.051326",
-    "last_seen": "2026-12-09T18:49:19.051326"
+    "last_seen": "2026-12-09T19:04:30.385069"
   }
 }
