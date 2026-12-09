@@ -17544,5 +17544,30 @@
     "username": "Вика",
     "status": "new",
     "date": "08.12.2026 21:21"
+  },
+  "#0839": {
+    "oid": "#0839",
+    "items": [
+      {
+        "pid": "yami",
+        "product_name": "Yami",
+        "flavor": "Strawberry Banana",
+        "qty": 1
+      },
+      {
+        "pid": "crystalbar20k",
+        "product_name": "Crystal Bar 20K",
+        "flavor": "Sour Watermelon Gummy",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nYami, вкус: Strawberry Banana, количество: 1\nCrystal Bar 20K, вкус: Sour Watermelon Gummy, количество: 1",
+    "source_key": "1992370369:36246",
+    "source_chat_id": 1992370369,
+    "source_message_id": 36246,
+    "user_id": 1992370369,
+    "username": "~",
+    "status": "new",
+    "date": "09.12.2026 09:25"
   }
 }
