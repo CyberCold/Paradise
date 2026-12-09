@@ -17683,5 +17683,24 @@
     "username": "Svetlana",
     "status": "new",
     "date": "09.12.2026 17:33"
+  },
+  "#0846": {
+    "oid": "#0846",
+    "items": [
+      {
+        "pid": "yami",
+        "product_name": "Yami",
+        "flavor": "Mixed Berries",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nYami, вкус: Mixed Berries, количество: 1",
+    "source_key": "1369931246:36311",
+    "source_chat_id": 1369931246,
+    "source_message_id": 36311,
+    "user_id": 1369931246,
+    "username": "онтон",
+    "status": "new",
+    "date": "09.12.2026 18:14"
   }
 }
