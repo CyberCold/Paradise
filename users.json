@@ -213482,9 +213482,10 @@
     "first_name": "Михаил",
     "source": "bot_start",
     "sources": [
-      "bot_start"
+      "bot_start",
+      "chat"
     ],
     "registered": "2026-12-10T17:17:33.934045",
-    "last_seen": "2026-12-10T17:17:33.934045"
+    "last_seen": "2026-12-10T17:18:36.306374"
   }
 }
