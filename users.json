@@ -212996,5 +212996,16 @@
     ],
     "registered": "2026-12-10T14:38:46.418708",
     "last_seen": "2026-12-10T12:45:35.857Z"
+  },
+  "959256541": {
+    "id": 959256541,
+    "first_name": ")-(",
+    "username": "Zhongli_Zhongli",
+    "source": "bot_start",
+    "sources": [
+      "bot_start"
+    ],
+    "registered": "2026-12-10T14:51:01.486701",
+    "last_seen": "2026-12-10T14:51:01.486701"
   }
 }
