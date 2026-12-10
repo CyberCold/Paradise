@@ -213682,5 +213682,16 @@
     ],
     "registered": "2026-12-10T20:00:04.543885",
     "last_seen": "2026-12-10T21:23:20.274574"
+  },
+  "2039262671": {
+    "id": 2039262671,
+    "first_name": "Anastasija",
+    "username": "anastasik255",
+    "source": "chat",
+    "sources": [
+      "chat"
+    ],
+    "registered": "2026-12-10T22:03:57.683840",
+    "last_seen": "2026-12-10T22:03:57.683840"
   }
 }
