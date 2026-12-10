@@ -17759,5 +17759,24 @@
     "username": ":/",
     "status": "new",
     "date": "09.12.2026 15:14"
+  },
+  "#0850": {
+    "oid": "#0850",
+    "items": [
+      {
+        "pid": "moon30ml",
+        "product_name": "Moon",
+        "flavor": "Wild Berries Lemonade",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nMoon, вкус: Wild Berries Lemonade, количество: 1",
+    "source_key": "1589931942:36294",
+    "source_chat_id": 1589931942,
+    "source_message_id": 36294,
+    "user_id": 1589931942,
+    "username": "...",
+    "status": "new",
+    "date": "09.12.2026 16:43"
   }
 }
