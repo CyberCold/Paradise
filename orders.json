@@ -17778,5 +17778,24 @@
     "username": "...",
     "status": "new",
     "date": "09.12.2026 16:43"
+  },
+  "#0851": {
+    "oid": "#0851",
+    "items": [
+      {
+        "pid": "moon30ml",
+        "product_name": "Moon",
+        "flavor": "Apple Blackcurrant",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nMoon, вкус: Apple Blackcurrant, количество: 1",
+    "source_key": "5337603444:36331",
+    "source_chat_id": 5337603444,
+    "source_message_id": 36331,
+    "user_id": 5337603444,
+    "username": "L",
+    "status": "new",
+    "date": "10.12.2026 10:59"
   }
 }
