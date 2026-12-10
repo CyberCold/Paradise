@@ -166550,8 +166550,21 @@
     "username": "vevonko228",
     "language_code": "ru",
     "is_premium": false,
-    "visit_count": 9,
+    "visit_count": 11,
     "ips": [
+      {
+        "ip": "2a00:808:13a:d766:58ab:b8d9:4d8c:965e",
+        "country": "LV",
+        "city": "Riga",
+        "region": "Riga",
+        "isp": "Tele2 Latvia",
+        "asn": 1257,
+        "lat": 56.946,
+        "lon": 24.10589,
+        "first_seen": "2026-12-10T13:36:44.648Z",
+        "last_seen": "2026-12-10T13:36:56.049Z",
+        "visits": 2
+      },
       {
         "ip": "2a00:808:135:fe7c:8d08:e4aa:5832:f046",
         "country": "LV",
@@ -166606,6 +166619,78 @@
       }
     ],
     "visits": [
+      {
+        "timestamp": "2026-12-10T13:36:56.049Z",
+        "ip": "2a00:808:13a:d766:58ab:b8d9:4d8c:965e",
+        "country": "LV",
+        "city": "Riga",
+        "region": "Riga",
+        "url": "https://paradiseminiapp.pages.dev/app",
+        "referrer": null,
+        "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148",
+        "device": "iPhone",
+        "browser": "unknown",
+        "browser_version": null,
+        "os": "iOS",
+        "os_version": "18.7",
+        "language": "ru",
+        "cf_ray": "a67ca42e0f9cc7fb",
+        "screen": "430x932@3",
+        "tz_client": "Europe/Riga",
+        "color_depth": null,
+        "touch": 5,
+        "platform": "iPhone",
+        "memory": 0,
+        "cores": 4,
+        "connection": null,
+        "webgl_vendor": null,
+        "webgl_renderer": null,
+        "languages": [
+          "ru"
+        ],
+        "ua_platform": null,
+        "ua_platform_version": null,
+        "ua_architecture": null,
+        "ua_bitness": null,
+        "ua_model": null,
+        "ua_mobile": false
+      },
+      {
+        "timestamp": "2026-12-10T13:36:44.648Z",
+        "ip": "2a00:808:13a:d766:58ab:b8d9:4d8c:965e",
+        "country": "LV",
+        "city": "Riga",
+        "region": "Riga",
+        "url": "https://paradiseminiapp.pages.dev/app",
+        "referrer": null,
+        "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148",
+        "device": "iPhone",
+        "browser": "unknown",
+        "browser_version": null,
+        "os": "iOS",
+        "os_version": "18.7",
+        "language": "ru",
+        "cf_ray": "a67ca3e688a2c7fb",
+        "screen": "430x932@3",
+        "tz_client": "Europe/Riga",
+        "color_depth": 0,
+        "touch": 5,
+        "platform": "iPhone",
+        "memory": 0,
+        "cores": 4,
+        "connection": null,
+        "webgl_vendor": null,
+        "webgl_renderer": null,
+        "languages": [
+          "ru"
+        ],
+        "ua_platform": null,
+        "ua_platform_version": null,
+        "ua_architecture": null,
+        "ua_bitness": null,
+        "ua_model": null,
+        "ua_mobile": false
+      },
       {
         "timestamp": "2026-11-24T16:08:43.596Z",
         "ip": "2a00:808:135:fe7c:8d08:e4aa:5832:f046",
@@ -166963,7 +167048,7 @@
       "device": "iPhone",
       "browser": "unknown",
       "os": "iOS",
-      "updated_at": "2026-11-24T16:08:43.596Z"
+      "updated_at": "2026-12-10T13:36:56.049Z"
     },
     "device_keys": [
       "06da6d5bc5239bc8d2d0900c29d68eabe105c8832494d2ec105f4600b88bf421",
@@ -166979,7 +167064,7 @@
       "asn": 1257,
       "isp": "Tele2 Latvia",
       "lat": 56.946,
-      "lon": 24.1059
+      "lon": 24.10589
     },
     "source": "webapp",
     "sources": [
@@ -166987,7 +167072,7 @@
       "chat"
     ],
     "registered": "2026-09-25T07:37:50.841Z",
-    "last_seen": "2026-11-24T19:02:00.921134"
+    "last_seen": "2026-12-10T13:36:56.049Z"
   },
   "997198036": {
     "id": 997198036,
@@ -212710,7 +212795,7 @@
         "cf_ray": "a67c8e1fed83ec3e",
         "screen": "384x832@2.8125",
         "tz_client": "Europe/Riga",
-        "color_depth": null,
+        "color_depth": 0,
         "touch": 5,
         "platform": "Linux aarch64",
         "memory": 8,
@@ -213031,10 +213116,11 @@
     "source": "bot_start",
     "sources": [
       "bot_start",
-      "webapp"
+      "webapp",
+      "chat"
     ],
     "registered": "2026-12-10T14:38:46.418708",
-    "last_seen": "2026-12-10T12:45:35.857Z"
+    "last_seen": "2026-12-10T15:37:08.554056"
   },
   "959256541": {
     "id": 959256541,
