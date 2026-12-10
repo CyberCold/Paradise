@@ -17816,5 +17816,24 @@
     "username": "◦",
     "status": "new",
     "date": "10.12.2026 15:37"
+  },
+  "#0853": {
+    "oid": "#0853",
+    "items": [
+      {
+        "pid": "moon30ml",
+        "product_name": "Moon",
+        "flavor": "Watermelon Lychee Ice",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nMoon, вкус: Watermelon Lychee Ice, количество: 1",
+    "source_key": "1418201672:36341",
+    "source_chat_id": 1418201672,
+    "source_message_id": 36341,
+    "user_id": 1418201672,
+    "username": "Howtokeepgoing.coM",
+    "status": "new",
+    "date": "10.12.2026 16:33"
   }
 }
