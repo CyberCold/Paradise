@@ -213539,5 +213539,16 @@
     ],
     "registered": "2026-12-10T17:17:33.934045",
     "last_seen": "2026-12-10T17:27:32.873421"
+  },
+  "713614303": {
+    "id": 713614303,
+    "first_name": "veruss",
+    "username": "gavnonapalo4ke8",
+    "source": "chat",
+    "sources": [
+      "chat"
+    ],
+    "registered": "2026-12-10T20:00:04.543885",
+    "last_seen": "2026-12-10T20:00:04.543885"
   }
 }
