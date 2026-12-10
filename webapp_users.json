@@ -27776,9 +27776,22 @@
     "is_premium": false,
     "source": "webapp",
     "registered": "2026-11-22T09:18:06.249Z",
-    "last_seen": "2026-12-04T15:22:01.907Z",
-    "visit_count": 11,
+    "last_seen": "2026-12-10T16:19:51.785Z",
+    "visit_count": 12,
     "ips": [
+      {
+        "ip": "2a00:f503:251:267a:a338:9a61:3577:1c0e",
+        "country": "LV",
+        "city": "Riga",
+        "region": "Riga",
+        "isp": "Bite Latvija    users",
+        "asn": 13194,
+        "lat": 56.946,
+        "lon": 24.10589,
+        "first_seen": "2026-12-10T16:19:51.785Z",
+        "last_seen": "2026-12-10T16:19:51.785Z",
+        "visits": 1
+      },
       {
         "ip": "2a00:f503:150:d1b6:65e9:1c4:6ede:6008",
         "country": "LV",
@@ -27833,6 +27846,44 @@
       }
     ],
     "visits": [
+      {
+        "timestamp": "2026-12-10T16:19:51.785Z",
+        "ip": "2a00:f503:251:267a:a338:9a61:3577:1c0e",
+        "country": "LV",
+        "city": "Riga",
+        "region": "Riga",
+        "url": "https://paradiseminiapp.pages.dev/app",
+        "referrer": null,
+        "user_agent": "Mozilla/5.0 (Linux; Android 17; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.8127.92 Mobile Safari/537.36 Telegram-Android/13.4.4 (Samsung SM-A556B; Android 17; SDK 37; HIGH)",
+        "device": "Android Phone",
+        "browser": "Chrome",
+        "browser_version": "158.0.8127.92",
+        "os": "Android",
+        "os_version": "17",
+        "language": "ru",
+        "cf_ray": "a67d92d878d3cc31",
+        "screen": "384x832@2.8125",
+        "tz_client": "Europe/Riga",
+        "color_depth": null,
+        "touch": 5,
+        "platform": "Linux aarch64",
+        "memory": 8,
+        "cores": 8,
+        "connection": "4g",
+        "webgl_vendor": null,
+        "webgl_renderer": null,
+        "languages": [
+          "ru",
+          "ru-RU",
+          "en-US"
+        ],
+        "ua_platform": null,
+        "ua_platform_version": null,
+        "ua_architecture": null,
+        "ua_bitness": null,
+        "ua_model": null,
+        "ua_mobile": false
+      },
       {
         "timestamp": "2026-12-04T15:22:01.907Z",
         "ip": "2a00:f503:150:d1b6:65e9:1c4:6ede:6008",
@@ -28254,6 +28305,7 @@
       "webgl_vendor": "Samsung Electronics Co., Ltd.",
       "webgl_renderer": "ANGLE ((Samsung Xclipse 530) on Vulkan 1.3.304)",
       "languages": [
+        "ru",
         "ru-RU",
         "en-US"
       ],
@@ -28266,12 +28318,12 @@
       "device": "Android Phone",
       "browser": "Chrome",
       "os": "Android",
-      "updated_at": "2026-12-04T15:22:01.907Z"
+      "updated_at": "2026-12-10T16:19:51.785Z"
     },
     "device_keys": [
       "eda7a8ca564aa3980b428bc3bd74cf54d69248b7eb95f1d643556ede81994c56",
-      "174b34dd80703957cbaa68316415385b5e1345abe8b4ad438b61cda42af7d146",
-      "144ab81a0b8e370559f4cd5fc764f41e27ea38668d8b9297426889ad6b098e14"
+      "144ab81a0b8e370559f4cd5fc764f41e27ea38668d8b9297426889ad6b098e14",
+      "174b34dd80703957cbaa68316415385b5e1345abe8b4ad438b61cda42af7d146"
     ],
     "geo": {
       "country": "LV",
@@ -181800,7 +181852,7 @@
         "cf_ray": "a67d2a2e5d605439",
         "screen": "430x932@3",
         "tz_client": "Europe/Riga",
-        "color_depth": null,
+        "color_depth": 0,
         "touch": 5,
         "platform": "iPhone",
         "memory": 0,
