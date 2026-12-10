@@ -17835,5 +17835,24 @@
     "username": "Howtokeepgoing.coM",
     "status": "new",
     "date": "10.12.2026 16:33"
+  },
+  "#0854": {
+    "oid": "#0854",
+    "items": [
+      {
+        "pid": "moon30ml",
+        "product_name": "Moon",
+        "flavor": "Apple Blackcurrant",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nMoon, вкус: Apple Blackcurrant, количество: 1",
+    "source_key": "1494233247:36349",
+    "source_chat_id": 1494233247,
+    "source_message_id": 36349,
+    "user_id": 1494233247,
+    "username": "Михаил",
+    "status": "new",
+    "date": "10.12.2026 17:27"
   }
 }
