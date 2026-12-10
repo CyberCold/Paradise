@@ -17879,5 +17879,36 @@
     "username": "Kiril",
     "status": "new",
     "date": "10.12.2026 17:45"
+  },
+  "#0856": {
+    "oid": "#0856",
+    "items": [
+      {
+        "pid": "yami",
+        "product_name": "Yami",
+        "flavor": "Energy Ice",
+        "qty": 1
+      },
+      {
+        "pid": "moon30ml",
+        "product_name": "Moon",
+        "flavor": "Grape Paradise",
+        "qty": 1
+      },
+      {
+        "pid": "moon30ml",
+        "product_name": "Moon",
+        "flavor": "Red Grape Cranberry",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nYami, вкус: Energy Ice, количество: 1\nMoon, вкус: Grape Paradise, количество: 1\nMoon, вкус: Red Grape Cranberry, количество: 1",
+    "source_key": "713614303:36365",
+    "source_chat_id": 713614303,
+    "source_message_id": 36365,
+    "user_id": 713614303,
+    "username": "veruss",
+    "status": "new",
+    "date": "10.12.2026 20:08"
   }
 }
