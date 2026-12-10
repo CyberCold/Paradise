@@ -7357,7 +7357,7 @@
         "cf_ray": "a67ccce0eee6ec3e",
         "screen": "402x874@3",
         "tz_client": "Europe/Riga",
-        "color_depth": null,
+        "color_depth": 0,
         "touch": 5,
         "platform": "iPhone",
         "memory": 0,
@@ -183007,12 +183007,25 @@
   },
   "1090684909": {
     "id": 1090684909,
-    "first_name": "audiholic",
+    "first_name": "this is my life",
     "username": "crxpxr",
     "language_code": "ru",
     "is_premium": false,
-    "visit_count": 3,
+    "visit_count": 4,
     "ips": [
+      {
+        "ip": "89.221.118.146",
+        "country": "LV",
+        "city": "Riga",
+        "region": "Riga",
+        "isp": "Sia Skatvis",
+        "asn": 24651,
+        "lat": 56.91205,
+        "lon": 24.1858,
+        "first_seen": "2026-12-10T14:05:20.457Z",
+        "last_seen": "2026-12-10T14:05:20.457Z",
+        "visits": 1
+      },
       {
         "ip": "2a03:ec00:b17b:aefe:81ef:fe78:83c8:afc3",
         "country": "LV",
@@ -183041,6 +183054,42 @@
       }
     ],
     "visits": [
+      {
+        "timestamp": "2026-12-10T14:05:20.457Z",
+        "ip": "89.221.118.146",
+        "country": "LV",
+        "city": "Riga",
+        "region": "Riga",
+        "url": "https://paradiseminiapp.pages.dev/app",
+        "referrer": null,
+        "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148",
+        "device": "iPhone",
+        "browser": "unknown",
+        "browser_version": null,
+        "os": "iOS",
+        "os_version": "18.7",
+        "language": "ru",
+        "cf_ray": "a67ccdca9e3ba86d",
+        "screen": "390x844@3",
+        "tz_client": "Europe/Riga",
+        "color_depth": null,
+        "touch": 5,
+        "platform": "iPhone",
+        "memory": 0,
+        "cores": 4,
+        "connection": null,
+        "webgl_vendor": null,
+        "webgl_renderer": null,
+        "languages": [
+          "ru"
+        ],
+        "ua_platform": null,
+        "ua_platform_version": null,
+        "ua_architecture": null,
+        "ua_bitness": null,
+        "ua_model": null,
+        "ua_mobile": false
+      },
       {
         "timestamp": "2026-10-25T15:19:45.936Z",
         "ip": "2a03:ec00:b17b:aefe:81ef:fe78:83c8:afc3",
@@ -183173,7 +183222,7 @@
       "device": "iPhone",
       "browser": "unknown",
       "os": "iOS",
-      "updated_at": "2026-10-25T15:19:45.936Z"
+      "updated_at": "2026-12-10T14:05:20.457Z"
     },
     "device_keys": [
       "a8db549ae7c9a21cbf9ca400eaf776a972f82eaa1ed09dec56df537ae28a7783",
@@ -183184,10 +183233,10 @@
       "city": "Riga",
       "region": "Riga",
       "timezone": "Europe/Riga",
-      "asn": 24921,
-      "isp": "Latvijas Mobilais Telefons SIA",
-      "lat": 56.946,
-      "lon": 24.10589
+      "asn": 24651,
+      "isp": "Sia Skatvis",
+      "lat": 56.91205,
+      "lon": 24.1858
     },
     "source": "chat",
     "sources": [
@@ -183195,7 +183244,7 @@
       "webapp"
     ],
     "registered": "2026-10-18T16:32:02.786375",
-    "last_seen": "2026-10-25T18:08:20.335960"
+    "last_seen": "2026-12-10T14:05:20.457Z"
   },
   "556334768": {
     "id": 556334768,
