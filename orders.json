@@ -17797,5 +17797,24 @@
     "username": "L",
     "status": "new",
     "date": "10.12.2026 10:59"
+  },
+  "#0852": {
+    "oid": "#0852",
+    "items": [
+      {
+        "pid": "moon30ml",
+        "product_name": "Moon",
+        "flavor": "Grape Paradise",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nMoon, вкус: Grape Paradise, количество: 1",
+    "source_key": "1677058087:36334",
+    "source_chat_id": 1677058087,
+    "source_message_id": 36334,
+    "user_id": 1677058087,
+    "username": "◦",
+    "status": "new",
+    "date": "10.12.2026 15:37"
   }
 }
