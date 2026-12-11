@@ -17967,5 +17967,24 @@
     "username": "Тина🌿🍷",
     "status": "new",
     "date": "11.12.2026 10:54"
+  },
+  "#0860": {
+    "oid": "#0860",
+    "items": [
+      {
+        "pid": "yami",
+        "product_name": "Yami",
+        "flavor": "Lemon Lime",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nYami, вкус: Lemon Lime, количество: 1",
+    "source_key": "8609986083:36443",
+    "source_chat_id": 8609986083,
+    "source_message_id": 36443,
+    "user_id": 8609986083,
+    "username": "Why???",
+    "status": "new",
+    "date": "11.12.2026 12:09"
   }
 }
