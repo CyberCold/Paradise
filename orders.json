@@ -18068,5 +18068,30 @@
     "username": "ni.",
     "status": "new",
     "date": "11.12.2026 16:20"
+  },
+  "#0865": {
+    "oid": "#0865",
+    "items": [
+      {
+        "pid": "moon30ml",
+        "product_name": "Moon",
+        "flavor": "Apple Blackcurrant",
+        "qty": 1
+      },
+      {
+        "pid": "moon30ml",
+        "product_name": "Moon",
+        "flavor": "Energy Drink Blueberry",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nMoon, вкус: Apple Blackcurrant, количество: 1\nMoon, вкус: Energy Drink Blueberry, количество: 1",
+    "source_key": "7147710833:36661",
+    "source_chat_id": 7147710833,
+    "source_message_id": 36661,
+    "user_id": 7147710833,
+    "username": "Electric",
+    "status": "new",
+    "date": "11.12.2026 16:56"
   }
 }
