@@ -18093,5 +18093,30 @@
     "username": "Electric",
     "status": "new",
     "date": "11.12.2026 16:56"
+  },
+  "#0866": {
+    "oid": "#0866",
+    "items": [
+      {
+        "pid": "moon30ml",
+        "product_name": "Moon",
+        "flavor": "Banana Kiwi Ice",
+        "qty": 1
+      },
+      {
+        "pid": "moon30ml",
+        "product_name": "Moon",
+        "flavor": "Watermelon Lychee Ice",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте, хочу повторить заказ:\nMoon, вкус: Banana Kiwi Ice, количество: 1\nMoon, вкус: Watermelon Lychee Ice, количество: 1",
+    "source_key": "7945029124:36694",
+    "source_chat_id": 7945029124,
+    "source_message_id": 36694,
+    "user_id": 7945029124,
+    "username": "Kiril",
+    "status": "new",
+    "date": "11.12.2026 19:03"
   }
 }
