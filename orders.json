@@ -18005,5 +18005,24 @@
     "username": "Марта",
     "status": "new",
     "date": "11.12.2026 12:31"
+  },
+  "#0862": {
+    "oid": "#0862",
+    "items": [
+      {
+        "pid": "moon30ml",
+        "product_name": "Moon",
+        "flavor": "Dragonfruit Banana Cherry",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nMoon, вкус: Dragonfruit Banana Cherry, количество: 1",
+    "source_key": "7330474841:36489",
+    "source_chat_id": 7330474841,
+    "source_message_id": 36489,
+    "user_id": 7330474841,
+    "username": "Эвалд",
+    "status": "new",
+    "date": "11.12.2026 13:09"
   }
 }
