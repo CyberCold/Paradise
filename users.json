@@ -215446,5 +215446,16 @@
     ],
     "registered": "2026-12-11T11:16:50.096900",
     "last_seen": "2026-12-11T13:09:44.220694"
+  },
+  "5440435213": {
+    "id": 5440435213,
+    "first_name": "Anastasiia",
+    "username": "n_uspenska",
+    "source": "bot_start",
+    "sources": [
+      "bot_start"
+    ],
+    "registered": "2026-12-11T17:25:46.318792",
+    "last_seen": "2026-12-11T17:25:46.318792"
   }
 }
