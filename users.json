@@ -200788,8 +200788,21 @@
     "last_name": "Rbh",
     "language_code": "ru",
     "is_premium": false,
-    "visit_count": 3,
+    "visit_count": 4,
     "ips": [
+      {
+        "ip": "91.105.121.35",
+        "country": "LV",
+        "city": "Riga",
+        "region": "Riga",
+        "isp": "Address pool for TET-HOME customers",
+        "asn": 12578,
+        "lat": 56.946,
+        "lon": 24.1059,
+        "first_seen": "2026-12-11T17:58:22.694Z",
+        "last_seen": "2026-12-11T17:58:22.694Z",
+        "visits": 1
+      },
       {
         "ip": "5.241.140.64",
         "country": "LV",
@@ -200818,6 +200831,42 @@
       }
     ],
     "visits": [
+      {
+        "timestamp": "2026-12-11T17:58:22.694Z",
+        "ip": "91.105.121.35",
+        "country": "LV",
+        "city": "Riga",
+        "region": "Riga",
+        "url": "https://paradiseminiapp.pages.dev/app",
+        "referrer": null,
+        "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148",
+        "device": "iPhone",
+        "browser": "unknown",
+        "browser_version": null,
+        "os": "iOS",
+        "os_version": "18.3.2",
+        "language": "ru",
+        "cf_ray": "a6866087baa2e4cb",
+        "screen": "390x844@3",
+        "tz_client": "Europe/Riga",
+        "color_depth": null,
+        "touch": 5,
+        "platform": "iPhone",
+        "memory": 0,
+        "cores": 4,
+        "connection": null,
+        "webgl_vendor": null,
+        "webgl_renderer": null,
+        "languages": [
+          "ru"
+        ],
+        "ua_platform": null,
+        "ua_platform_version": null,
+        "ua_architecture": null,
+        "ua_bitness": null,
+        "ua_model": null,
+        "ua_mobile": false
+      },
       {
         "timestamp": "2026-11-27T11:34:25.028Z",
         "ip": "5.241.140.64",
@@ -200950,7 +200999,7 @@
       "device": "iPhone",
       "browser": "unknown",
       "os": "iOS",
-      "updated_at": "2026-11-27T11:34:25.028Z"
+      "updated_at": "2026-12-11T17:58:22.694Z"
     },
     "device_keys": [
       "a01c507715aa5e9dff5f86062bdc60b312cc58e67b49be7512024ebdbe227835",
@@ -200961,10 +201010,10 @@
       "city": "Riga",
       "region": "Riga",
       "timezone": "Europe/Riga",
-      "asn": 1257,
-      "isp": "Mobile Services Latvia",
+      "asn": 12578,
+      "isp": "Address pool for TET-HOME customers",
       "lat": 56.946,
-      "lon": 24.10589
+      "lon": 24.1059
     },
     "source": "bot_start",
     "sources": [
@@ -200973,7 +201022,7 @@
       "chat"
     ],
     "registered": "2026-11-12T15:53:36.358Z",
-    "last_seen": "2026-11-27T13:34:53.658227"
+    "last_seen": "2026-12-11T17:58:22.694Z"
   },
   "5299530562": {
     "id": 5299530562,
@@ -213179,7 +213228,7 @@
         "cf_ray": "a68642f46d29e4d5",
         "screen": "402x874@3",
         "tz_client": "Europe/Riga",
-        "color_depth": null,
+        "color_depth": 0,
         "touch": 5,
         "platform": "iPhone",
         "memory": 0,
