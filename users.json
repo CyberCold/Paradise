@@ -212352,10 +212352,11 @@
     "source": "bot_start",
     "sources": [
       "bot_start",
-      "webapp"
+      "webapp",
+      "chat"
     ],
     "registered": "2026-12-08T20:15:15.603644",
-    "last_seen": "2026-12-11T10:31:12.977Z"
+    "last_seen": "2026-12-11T12:43:24.964488"
   },
   "1195443186": {
     "id": 1195443186,
