@@ -17948,5 +17948,24 @@
     "username": "Юля",
     "status": "new",
     "date": "11.12.2026 09:16"
+  },
+  "#0859": {
+    "oid": "#0859",
+    "items": [
+      {
+        "pid": "crystalbar20k",
+        "product_name": "Crystal Bar 20K",
+        "flavor": "Sour Watermelon Gummy",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nCrystal Bar 20K, вкус: Sour Watermelon Gummy, количество: 1",
+    "source_key": "1406719517:36438",
+    "source_chat_id": 1406719517,
+    "source_message_id": 36438,
+    "user_id": 1406719517,
+    "username": "Тина🌿🍷",
+    "status": "new",
+    "date": "11.12.2026 10:54"
   }
 }
