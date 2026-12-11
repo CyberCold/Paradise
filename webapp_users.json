@@ -15847,8 +15847,8 @@
     "is_premium": false,
     "source": "webapp",
     "registered": "2026-12-11T13:50:51.010Z",
-    "last_seen": "2026-12-11T14:07:06.342Z",
-    "visit_count": 2,
+    "last_seen": "2026-12-11T14:07:30.414Z",
+    "visit_count": 3,
     "ips": [
       {
         "ip": "2a00:f503:150:fb9a:8843:9f98:3a73:6771",
@@ -15860,11 +15860,49 @@
         "lat": 56.946,
         "lon": 24.10589,
         "first_seen": "2026-12-11T13:50:51.010Z",
-        "last_seen": "2026-12-11T14:07:06.342Z",
-        "visits": 2
+        "last_seen": "2026-12-11T14:07:30.414Z",
+        "visits": 3
       }
     ],
     "visits": [
+      {
+        "timestamp": "2026-12-11T14:07:30.414Z",
+        "ip": "2a00:f503:150:fb9a:8843:9f98:3a73:6771",
+        "country": "LV",
+        "city": "Riga",
+        "region": "Riga",
+        "url": "https://paradiseminiapp.pages.dev/app",
+        "referrer": null,
+        "user_agent": "Mozilla/5.0 (Linux; Android 17; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.8127.92 Mobile Safari/537.36 Telegram-Android/13.4.6 (Samsung SM-S936B; Android 17; SDK 37; HIGH)",
+        "device": "Android Phone",
+        "browser": "Chrome",
+        "browser_version": "158.0.8127.92",
+        "os": "Android",
+        "os_version": "17",
+        "language": "ru",
+        "cf_ray": "a6850e570feaec3e",
+        "screen": "412x892@2.625",
+        "tz_client": "Europe/Riga",
+        "color_depth": null,
+        "touch": 5,
+        "platform": "Linux aarch64",
+        "memory": 8,
+        "cores": 8,
+        "connection": "4g",
+        "webgl_vendor": null,
+        "webgl_renderer": null,
+        "languages": [
+          "ru",
+          "ru-RU",
+          "en-US"
+        ],
+        "ua_platform": null,
+        "ua_platform_version": null,
+        "ua_architecture": null,
+        "ua_bitness": null,
+        "ua_model": null,
+        "ua_mobile": false
+      },
       {
         "timestamp": "2026-12-11T14:07:06.342Z",
         "ip": "2a00:f503:150:fb9a:8843:9f98:3a73:6771",
@@ -15883,7 +15921,7 @@
         "cf_ray": "a6850dc06998cc2c",
         "screen": "412x892@2.625",
         "tz_client": "Europe/Riga",
-        "color_depth": null,
+        "color_depth": 0,
         "touch": 5,
         "platform": "Linux aarch64",
         "memory": 8,
@@ -15966,7 +16004,7 @@
       "device": "Android Phone",
       "browser": "Chrome",
       "os": "Android",
-      "updated_at": "2026-12-11T14:07:06.342Z"
+      "updated_at": "2026-12-11T14:07:30.414Z"
     },
     "device_keys": [
       "bcebd62897df39ce4c152e02b30faf6b9d6cc85798e703582b7d53b2115c4f01",
