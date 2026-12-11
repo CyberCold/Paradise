@@ -203352,10 +203352,11 @@
     "source": "bot_start",
     "sources": [
       "bot_start",
-      "webapp"
+      "webapp",
+      "chat"
     ],
     "registered": "2026-11-17T21:50:47.842Z",
-    "last_seen": "2026-12-11T07:15:28.868Z"
+    "last_seen": "2026-12-11T09:16:15.985955"
   },
   "5242873099": {
     "id": 5242873099,
