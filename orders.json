@@ -18043,5 +18043,30 @@
     "username": "syrnik",
     "status": "new",
     "date": "11.12.2026 14:44"
+  },
+  "#0864": {
+    "oid": "#0864",
+    "items": [
+      {
+        "pid": "moon30ml",
+        "product_name": "Moon",
+        "flavor": "Grape Paradise",
+        "qty": 1
+      },
+      {
+        "pid": "moon30ml",
+        "product_name": "Moon",
+        "flavor": "Wild Berries Lemonade",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nMoon, вкус: Grape Paradise, количество: 1\nMoon, вкус: Wild Berries Lemonade, количество: 1",
+    "source_key": "1280785661:36637",
+    "source_chat_id": 1280785661,
+    "source_message_id": 36637,
+    "user_id": 1280785661,
+    "username": "ni.",
+    "status": "new",
+    "date": "11.12.2026 16:20"
   }
 }
