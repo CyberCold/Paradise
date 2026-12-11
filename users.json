@@ -213894,5 +213894,16 @@
     ],
     "registered": "2026-12-10T22:03:57.683840",
     "last_seen": "2026-12-10T22:34:06.214626"
+  },
+  "1719345164": {
+    "id": 1719345164,
+    "first_name": "poke",
+    "username": "kyawzaylin66200",
+    "source": "bot_start",
+    "sources": [
+      "bot_start"
+    ],
+    "registered": "2026-12-11T06:08:28.356614",
+    "last_seen": "2026-12-11T06:08:28.356614"
   }
 }
