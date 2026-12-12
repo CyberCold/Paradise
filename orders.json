@@ -18270,5 +18270,48 @@
     "username": "МАРС🔞Н",
     "status": "new",
     "date": "12.12.2026 15:00"
+  },
+  "#0875": {
+    "oid": "#0875",
+    "items": [
+      {
+        "pid": "yami",
+        "product_name": "Yami",
+        "flavor": "Spearmint",
+        "qty": 1
+      },
+      {
+        "pid": "moon30ml",
+        "product_name": "Moon",
+        "flavor": "Grape Paradise",
+        "qty": 1
+      },
+      {
+        "pid": "moon30ml",
+        "product_name": "Moon",
+        "flavor": "Apple Blackcurrant",
+        "qty": 1
+      },
+      {
+        "pid": "moon30ml",
+        "product_name": "Moon",
+        "flavor": "Banana Kiwi Ice",
+        "qty": 1
+      },
+      {
+        "pid": "moon30ml",
+        "product_name": "Moon",
+        "flavor": "Watermelon Lychee Ice",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nDUALL × Злая Монашка, вкус: Клубника банан, количество: 1\nDUALL × Злая Монашка, вкус: Кислая жвачка виноград, количество: 1\nDUALL × Злая Монашка, вкус: Яблоко виноград, количество: 1\nYami, вкус: Spearmint, количество: 1\nMoon, вкус: Grape Paradise, количество: 1\nMoon, вкус: Apple Blackcurrant, количество: 1\nMoon, вкус: Banana Kiwi Ice, количество: 1\nMoon, вкус: Watermelon Lychee Ice, количество: 1\nDual, вкус: Кислый виноград манго, количество: 1\nDual, вкус: Малиновый лимонад, количество: 1",
+    "source_key": "1992370369:36879",
+    "source_chat_id": 1992370369,
+    "source_message_id": 36879,
+    "user_id": 1992370369,
+    "username": "~",
+    "status": "new",
+    "date": "12.12.2026 17:16"
   }
 }
