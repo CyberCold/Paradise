@@ -215743,10 +215743,11 @@
     "source": "bot_start",
     "sources": [
       "bot_start",
-      "webapp"
+      "webapp",
+      "chat"
     ],
     "registered": "2026-12-09T22:07:00.423228",
-    "last_seen": "2026-12-12T14:14:51.962Z"
+    "last_seen": "2026-12-12T16:18:37.331758"
   },
   "1677058087": {
     "id": 1677058087,
