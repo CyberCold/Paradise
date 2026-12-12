@@ -18332,5 +18332,24 @@
     "username": "Tomass",
     "status": "new",
     "date": "12.12.2026 18:09"
+  },
+  "#0877": {
+    "oid": "#0877",
+    "items": [
+      {
+        "pid": "elfbarbc45k",
+        "product_name": "ELFBAR BC 45k puffs",
+        "flavor": "Pomegranate Raspberry Lime",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nELFBAR BC 45k puffs, вкус: Pomegranate Raspberry Lime, количество: 1",
+    "source_key": "1586389988:36933",
+    "source_chat_id": 1586389988,
+    "source_message_id": 36933,
+    "user_id": 1586389988,
+    "username": "laura",
+    "status": "new",
+    "date": "12.12.2026 18:30"
   }
 }
