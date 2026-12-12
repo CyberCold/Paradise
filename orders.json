@@ -18376,5 +18376,24 @@
     "username": ".....",
     "status": "new",
     "date": "12.12.2026 18:50"
+  },
+  "#0879": {
+    "oid": "#0879",
+    "items": [
+      {
+        "pid": "elfbarbc45k",
+        "product_name": "ELFBAR BC 45k puffs",
+        "flavor": "Double Mint",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nELFBAR BC 45k puffs, вкус: Double Mint, количество: 1",
+    "source_key": "5997276578:36993",
+    "source_chat_id": 5997276578,
+    "source_message_id": 36993,
+    "user_id": 5997276578,
+    "username": "Дарья Николаевна",
+    "status": "new",
+    "date": "12.12.2026 19:26"
   }
 }
