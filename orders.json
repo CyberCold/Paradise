@@ -18313,5 +18313,24 @@
     "username": "~",
     "status": "new",
     "date": "12.12.2026 17:16"
+  },
+  "#0876": {
+    "oid": "#0876",
+    "items": [
+      {
+        "pid": "moon30ml",
+        "product_name": "Moon",
+        "flavor": "Wild Berries Lemonade",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел бы уточнить информацию по товару:\nDUALL × Злая Монашка, вкус: Кислая жвачка виноград, количество: 1\nMoon, вкус: Wild Berries Lemonade, количество: 1",
+    "source_key": "5035724495:36905",
+    "source_chat_id": 5035724495,
+    "source_message_id": 36905,
+    "user_id": 5035724495,
+    "username": "Tomass",
+    "status": "new",
+    "date": "12.12.2026 18:09"
   }
 }
