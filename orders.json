@@ -18175,5 +18175,24 @@
     "username": "viktorija",
     "status": "new",
     "date": "12.12.2026 12:45"
+  },
+  "#0870": {
+    "oid": "#0870",
+    "items": [
+      {
+        "pid": "yami",
+        "product_name": "Yami",
+        "flavor": "Energy Ice",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nYami, вкус: Energy Ice, количество: 1",
+    "source_key": "5741391309:36799",
+    "source_chat_id": 5741391309,
+    "source_message_id": 36799,
+    "user_id": 5741391309,
+    "username": "‘°ºø•❤•.¸Sadness¸.•❤•øº°‘",
+    "status": "new",
+    "date": "12.12.2026 13:54"
   }
 }
