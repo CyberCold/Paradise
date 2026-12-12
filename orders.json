@@ -18351,5 +18351,30 @@
     "username": "laura",
     "status": "new",
     "date": "12.12.2026 18:30"
+  },
+  "#0878": {
+    "oid": "#0878",
+    "items": [
+      {
+        "pid": "moon30ml",
+        "product_name": "Moon",
+        "flavor": "Energy Drink Blueberry",
+        "qty": 1
+      },
+      {
+        "pid": "moon30ml",
+        "product_name": "Moon",
+        "flavor": "Wild Berries Lemonade",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nMoon, вкус: Energy Drink Blueberry, количество: 1\nMoon, вкус: Wild Berries Lemonade, количество: 1",
+    "source_key": "778332240:36954",
+    "source_chat_id": 778332240,
+    "source_message_id": 36954,
+    "user_id": 778332240,
+    "username": ".....",
+    "status": "new",
+    "date": "12.12.2026 18:50"
   }
 }
