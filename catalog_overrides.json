@@ -292,6 +292,26 @@
       "stock": "in",
       "badge": "new",
       "hidden": false
+    },
+    {
+      "id": "dualextreme",
+      "name": "Dual Extreme",
+      "tag": "Salt Nicotine",
+      "subtitle": "50mg",
+      "price": "10€",
+      "image": "https://i.postimg.cc/Z5Q2L7Bh/image.png",
+      "flavors": [
+        "Кислые цитрусы",
+        "Ледяной спрайт арбуз",
+        "Ледяной Ред Булл",
+        "Арбуз Холс",
+        "Лимон Холс",
+        "Шампанское персик",
+        "Кислый лимон лайм"
+      ],
+      "stock": "in",
+      "badge": "new",
+      "hidden": false
     }
   ],
   "order": [
@@ -311,6 +331,7 @@
     "crystalbar20k",
     "moon30ml",
     "dual20mg",
-    "duallzlaya"
+    "duallzlaya",
+    "dualextreme"
   ]
 }
