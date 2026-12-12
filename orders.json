@@ -18213,5 +18213,24 @@
     "username": "‘°ºø•❤•.¸Sadness¸.•❤•øº°‘",
     "status": "new",
     "date": "12.12.2026 14:01"
+  },
+  "#0872": {
+    "oid": "#0872",
+    "items": [
+      {
+        "pid": "moon30ml",
+        "product_name": "Moon",
+        "flavor": "Watermelon Lychee Ice",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nMoon, вкус: Watermelon Lychee Ice, количество: 1\nDUALL × Злая Монашка, вкус: Клубника банан, количество: 1",
+    "source_key": "1006452589:36801",
+    "source_chat_id": 1006452589,
+    "source_message_id": 36801,
+    "user_id": 1006452589,
+    "username": "Евгешка",
+    "status": "new",
+    "date": "12.12.2026 14:15"
   }
 }
