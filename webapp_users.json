@@ -138198,7 +138198,7 @@
         "cf_ray": "a68dfb5cca4bcc32",
         "screen": "393x852@3",
         "tz_client": "Europe/Riga",
-        "color_depth": null,
+        "color_depth": 0,
         "touch": 5,
         "platform": "iPhone",
         "memory": 0,
@@ -177981,9 +177981,22 @@
     "is_premium": false,
     "source": "webapp",
     "registered": "2026-09-02T14:53:58.929Z",
-    "last_seen": "2026-11-28T11:27:15.850Z",
-    "visit_count": 6,
+    "last_seen": "2026-12-12T16:13:01.794Z",
+    "visit_count": 7,
     "ips": [
+      {
+        "ip": "2a03:ec00:b17a:788f::c391:2f7e",
+        "country": "LV",
+        "city": "Riga",
+        "region": "Riga",
+        "isp": "Latvijas Mobilais Telefons SIA",
+        "asn": 24921,
+        "lat": 56.946,
+        "lon": 24.10589,
+        "first_seen": "2026-12-12T16:13:01.794Z",
+        "last_seen": "2026-12-12T16:13:01.794Z",
+        "visits": 1
+      },
       {
         "ip": "2a03:ec00:b95d:bc8a::ca5c:7991",
         "country": "LV",
@@ -178025,6 +178038,45 @@
       }
     ],
     "visits": [
+      {
+        "timestamp": "2026-12-12T16:13:01.794Z",
+        "ip": "2a03:ec00:b17a:788f::c391:2f7e",
+        "country": "LV",
+        "city": "Riga",
+        "region": "Riga",
+        "url": "https://paradiseminiapp.pages.dev/app",
+        "referrer": null,
+        "user_agent": "Mozilla/5.0 (Linux; Android 16; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.8127.92 Mobile Safari/537.36 Telegram-Android/13.3.1 (Motorola motorola edge 60 neo; Android 16; SDK 36; HIGH)",
+        "device": "Android Phone",
+        "browser": "Chrome",
+        "browser_version": "158.0.8127.92",
+        "os": "Android",
+        "os_version": "16",
+        "language": "ru",
+        "cf_ray": "a68e03960c821280",
+        "screen": "427x950@2.8125",
+        "tz_client": "Europe/Riga",
+        "color_depth": null,
+        "touch": 5,
+        "platform": "Linux aarch64",
+        "memory": 8,
+        "cores": 8,
+        "connection": "4g",
+        "webgl_vendor": null,
+        "webgl_renderer": null,
+        "languages": [
+          "ru",
+          "ru-RU",
+          "lv-LV",
+          "en-US"
+        ],
+        "ua_platform": null,
+        "ua_platform_version": null,
+        "ua_architecture": null,
+        "ua_bitness": null,
+        "ua_model": null,
+        "ua_mobile": false
+      },
       {
         "timestamp": "2026-11-28T11:27:15.850Z",
         "ip": "2a03:ec00:b95d:bc8a::ca5c:7991",
@@ -178265,9 +178317,10 @@
       "memory": 8,
       "cores": 8,
       "connection": "4g",
-      "webgl_vendor": "ARM",
-      "webgl_renderer": "Mali-G615 MC2",
+      "webgl_vendor": "Google Inc. (ARM)",
+      "webgl_renderer": "ANGLE (ARM, Mali-G615 MC2, OpenGL ES 3.2)",
       "languages": [
+        "ru",
         "ru-RU",
         "lv-LV",
         "en-US"
@@ -178281,10 +178334,11 @@
       "device": "Android Phone",
       "browser": "Chrome",
       "os": "Android",
-      "updated_at": "2026-11-28T11:27:15.850Z"
+      "updated_at": "2026-12-12T16:13:01.794Z"
     },
     "device_keys": [
       "dd85781dc1ca9f8537ab348829066c19e831696a1e1c54e84a8c5358a56f62db",
+      "3ff10fd19c6179fe37b0b75db2b68e4d84184a3457d24a17922f68fea18781df",
       "60f0dc1d376aa448dbc4fb91044d7c9b765bc1ec2984855bec95edc0fd76b105",
       "67580f5ecf04067467355fc96ab222833b8eabe783b6c99910f6240743d0d55d",
       "99885688c0da737523c924c880caacbc5cbf3b3e5a53fd710a3677bf783237c0",
@@ -178298,7 +178352,7 @@
       "asn": 24921,
       "isp": "Latvijas Mobilais Telefons SIA",
       "lat": 56.946,
-      "lon": 24.1059
+      "lon": 24.10589
     }
   },
   "5091607308": {
