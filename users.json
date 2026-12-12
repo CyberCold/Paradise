@@ -71583,7 +71583,7 @@
         "cf_ray": "a68e4a97e9935428",
         "screen": "420x912@3",
         "tz_client": "Europe/Riga",
-        "color_depth": null,
+        "color_depth": 0,
         "touch": 5,
         "platform": "iPhone",
         "memory": 0,
@@ -144346,7 +144346,7 @@
     "username": "xxwishmemellxx",
     "language_code": "ru",
     "is_premium": false,
-    "visit_count": 8,
+    "visit_count": 9,
     "ips": [
       {
         "ip": "2a03:ec00:b17a:788f::c391:2f7e",
@@ -144358,8 +144358,8 @@
         "lat": 56.946,
         "lon": 24.10589,
         "first_seen": "2026-12-12T16:13:01.794Z",
-        "last_seen": "2026-12-12T16:24:28.249Z",
-        "visits": 2
+        "last_seen": "2026-12-12T17:02:02.229Z",
+        "visits": 3
       },
       {
         "ip": "2a03:ec00:b95d:bc8a::ca5c:7991",
@@ -144402,6 +144402,45 @@
       }
     ],
     "visits": [
+      {
+        "timestamp": "2026-12-12T17:02:02.229Z",
+        "ip": "2a03:ec00:b17a:788f::c391:2f7e",
+        "country": "LV",
+        "city": "Riga",
+        "region": "Riga",
+        "url": "https://paradiseminiapp.pages.dev/app",
+        "referrer": null,
+        "user_agent": "Mozilla/5.0 (Linux; Android 16; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.8127.92 Mobile Safari/537.36 Telegram-Android/13.3.1 (Motorola motorola edge 60 neo; Android 16; SDK 36; HIGH)",
+        "device": "Android Phone",
+        "browser": "Chrome",
+        "browser_version": "158.0.8127.92",
+        "os": "Android",
+        "os_version": "16",
+        "language": "ru",
+        "cf_ray": "a68e4b5f98e7fc49",
+        "screen": "427x950@2.8125",
+        "tz_client": "Europe/Riga",
+        "color_depth": 0,
+        "touch": 5,
+        "platform": "Linux aarch64",
+        "memory": 8,
+        "cores": 8,
+        "connection": "4g",
+        "webgl_vendor": null,
+        "webgl_renderer": null,
+        "languages": [
+          "ru",
+          "ru-RU",
+          "lv-LV",
+          "en-US"
+        ],
+        "ua_platform": null,
+        "ua_platform_version": null,
+        "ua_architecture": null,
+        "ua_bitness": null,
+        "ua_model": null,
+        "ua_mobile": false
+      },
       {
         "timestamp": "2026-12-12T16:24:28.249Z",
         "ip": "2a03:ec00:b17a:788f::c391:2f7e",
@@ -144737,7 +144776,7 @@
       "device": "Android Phone",
       "browser": "Chrome",
       "os": "Android",
-      "updated_at": "2026-12-12T16:24:28.249Z"
+      "updated_at": "2026-12-12T17:02:02.229Z"
     },
     "device_keys": [
       "dd85781dc1ca9f8537ab348829066c19e831696a1e1c54e84a8c5358a56f62db",
@@ -144763,7 +144802,7 @@
       "webapp"
     ],
     "registered": "2026-09-02T17:51:54.941040",
-    "last_seen": "2026-12-12T16:24:28.249Z"
+    "last_seen": "2026-12-12T17:02:02.229Z"
   },
   "957761378": {
     "id": 957761378,
@@ -196278,7 +196317,7 @@
     "username": "TaPo4eKlv",
     "language_code": "ru",
     "is_premium": false,
-    "visit_count": 6,
+    "visit_count": 7,
     "ips": [
       {
         "ip": "2a03:ec00:b15a:d193:1889:daff:fe0c:a2cb",
@@ -196290,8 +196329,8 @@
         "lat": 56.91205,
         "lon": 24.1858,
         "first_seen": "2026-12-11T13:16:34.947Z",
-        "last_seen": "2026-12-12T16:46:58.022Z",
-        "visits": 5
+        "last_seen": "2026-12-12T17:02:26.829Z",
+        "visits": 6
       },
       {
         "ip": "2a03:ec00:b95c:97bd:1825:9dff:fefc:9795",
@@ -196308,6 +196347,44 @@
       }
     ],
     "visits": [
+      {
+        "timestamp": "2026-12-12T17:02:26.829Z",
+        "ip": "2a03:ec00:b15a:d193:1889:daff:fe0c:a2cb",
+        "country": "LV",
+        "city": "Riga",
+        "region": "Riga",
+        "url": "https://paradiseminiapp.pages.dev/app",
+        "referrer": null,
+        "user_agent": "Mozilla/5.0 (Linux; Android 16; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.8127.92 Mobile Safari/537.36 Telegram-Android/13.4.4 (Xiaomi 2312DRA50G; Android 16; SDK 36; HIGH)",
+        "device": "Android Phone",
+        "browser": "Chrome",
+        "browser_version": "158.0.8127.92",
+        "os": "Android",
+        "os_version": "16",
+        "language": "ru",
+        "cf_ray": "a68e4bf95a65eec6",
+        "screen": "407x904@3",
+        "tz_client": "Europe/Riga",
+        "color_depth": null,
+        "touch": 5,
+        "platform": "Linux aarch64",
+        "memory": 8,
+        "cores": 8,
+        "connection": "4g",
+        "webgl_vendor": null,
+        "webgl_renderer": null,
+        "languages": [
+          "ru",
+          "ru-RU",
+          "en-US"
+        ],
+        "ua_platform": null,
+        "ua_platform_version": null,
+        "ua_architecture": null,
+        "ua_bitness": null,
+        "ua_model": null,
+        "ua_mobile": false
+      },
       {
         "timestamp": "2026-12-12T16:46:58.022Z",
         "ip": "2a03:ec00:b15a:d193:1889:daff:fe0c:a2cb",
@@ -196562,7 +196639,7 @@
       "device": "Android Phone",
       "browser": "Chrome",
       "os": "Android",
-      "updated_at": "2026-12-12T16:46:58.022Z"
+      "updated_at": "2026-12-12T17:02:26.829Z"
     },
     "device_keys": [
       "ac4bb79c320fc1a8f5c3578ef47b487b07184f6265c4b3fc2dd880adfc861451",
@@ -196585,7 +196662,7 @@
       "webapp"
     ],
     "registered": "2026-10-31T12:30:34.822694",
-    "last_seen": "2026-12-12T18:50:04.716331"
+    "last_seen": "2026-12-12T17:02:26.829Z"
   },
   "8015821813": {
     "id": 8015821813,
