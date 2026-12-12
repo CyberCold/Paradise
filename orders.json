@@ -18156,5 +18156,24 @@
     "username": "Марта",
     "status": "new",
     "date": "11.12.2026 19:34"
+  },
+  "#0869": {
+    "oid": "#0869",
+    "items": [
+      {
+        "pid": "yami",
+        "product_name": "Yami",
+        "flavor": "Spearmint",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хочу купить \nYami, вкус: Spearmint, количество: 1. Сегодня",
+    "source_key": "1474389161:36788",
+    "source_chat_id": 1474389161,
+    "source_message_id": 36788,
+    "user_id": 1474389161,
+    "username": "viktorija",
+    "status": "new",
+    "date": "12.12.2026 12:45"
   }
 }
