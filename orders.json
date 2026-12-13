@@ -18439,5 +18439,24 @@
     "username": "Тина🌿🍷",
     "status": "new",
     "date": "13.12.2026 11:11"
+  },
+  "#0882": {
+    "oid": "#0882",
+    "items": [
+      {
+        "pid": "elfbarbc45k",
+        "product_name": "ELFBAR BC 45k puffs",
+        "flavor": "Cherry Peach Soda",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nELFBAR BC 45k puffs, вкус: Cherry Peach Soda, количество: 1",
+    "source_key": "7945029124:37113",
+    "source_chat_id": 7945029124,
+    "source_message_id": 37113,
+    "user_id": 7945029124,
+    "username": "Kiril",
+    "status": "new",
+    "date": "13.12.2026 13:14"
   }
 }
