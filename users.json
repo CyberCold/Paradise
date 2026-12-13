@@ -220008,5 +220008,16 @@
     ],
     "registered": "2026-12-13T21:01:43.083368",
     "last_seen": "2026-12-13T19:16:08.960Z"
+  },
+  "5876500817": {
+    "id": 5876500817,
+    "first_name": "Vineta",
+    "username": "Vinwi",
+    "source": "bot_start",
+    "sources": [
+      "bot_start"
+    ],
+    "registered": "2026-12-13T21:20:26.630825",
+    "last_seen": "2026-12-13T21:20:26.630825"
   }
 }
