@@ -220512,9 +220512,10 @@
     "source": "bot_start",
     "sources": [
       "bot_start",
-      "webapp"
+      "webapp",
+      "chat"
     ],
     "registered": "2026-12-14T00:46:19.104741",
-    "last_seen": "2026-12-13T22:46:26.702Z"
+    "last_seen": "2026-12-14T00:47:39.369181"
   }
 }
