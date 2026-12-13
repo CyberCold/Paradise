@@ -79,12 +79,33 @@
       "price": "10€",
       "image": "https://i.postimg.cc/RhZxW67c/IMG-4851.png",
       "flavors": [
-        "Peach Mango Watermelon",
-        "Purple Candy"
+        "Peach mango watermelon",
+        "Grape Ice",
+        "Kiwi passion fruit guava",
+        "Watermelon bubble gum",
+        "Dragon fruit banana cherry",
+        "Cherry vanilla cream",
+        "Cherry lemon peach",
+        "Blue cotton candy",
+        "Cola gummies",
+        "Mixed berries",
+        "Purple candy",
+        "Lavafire",
+        "Blue raspberry",
+        "Pineapple passion fruit lime",
+        "Cherry cola",
+        "Berry peach",
+        "Pomegranate Lemonade",
+        "Love 777",
+        "Frozen grape soda",
+        "Blueberry watermelon",
+        "Peach Ice",
+        "Strawberry kiwi",
+        "Strawberry watermelon"
       ],
       "stock": "in",
       "badge": "hit",
-      "hidden": true
+      "hidden": false
     },
     "ivg": {
       "id": "ivg",
