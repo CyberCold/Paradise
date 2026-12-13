@@ -220151,5 +220151,16 @@
     ],
     "registered": "2026-12-13T21:20:26.630825",
     "last_seen": "2026-12-13T19:20:56.251Z"
+  },
+  "6485915495": {
+    "id": 6485915495,
+    "first_name": "Kuskuss",
+    "username": "KUSKUSSQZ",
+    "source": "bot_start",
+    "sources": [
+      "bot_start"
+    ],
+    "registered": "2026-12-13T21:30:06.790302",
+    "last_seen": "2026-12-13T21:30:06.790302"
   }
 }
