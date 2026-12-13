@@ -18458,5 +18458,24 @@
     "username": "Kiril",
     "status": "new",
     "date": "13.12.2026 13:14"
+  },
+  "#0883": {
+    "oid": "#0883",
+    "items": [
+      {
+        "pid": "elfbarbc45k",
+        "product_name": "ELFBAR BC 45k puffs",
+        "flavor": "Pear Soda",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nELFBAR BC 45k puffs, вкус: Pear Soda, количество: 1",
+    "source_key": "5010534024:37157",
+    "source_chat_id": 5010534024,
+    "source_message_id": 37157,
+    "user_id": 5010534024,
+    "username": "⛔️ُ εвяσσđ̉ • ͚ ∞",
+    "status": "new",
+    "date": "13.12.2026 14:46"
   }
 }
