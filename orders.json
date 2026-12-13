@@ -18477,5 +18477,24 @@
     "username": "⛔️ُ εвяσσđ̉ • ͚ ∞",
     "status": "new",
     "date": "13.12.2026 14:46"
+  },
+  "#0884": {
+    "oid": "#0884",
+    "items": [
+      {
+        "pid": "vozolnew",
+        "product_name": "Vozol",
+        "flavor": "Cherry cola",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел бы уточнить информацию по товару:\nVozol, вкус: Cherry cola, количество: 1",
+    "source_key": "506114356:37164",
+    "source_chat_id": 506114356,
+    "source_message_id": 37164,
+    "user_id": 506114356,
+    "username": "Vlad",
+    "status": "new",
+    "date": "13.12.2026 15:48"
   }
 }
