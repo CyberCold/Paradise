@@ -219864,5 +219864,16 @@
     ],
     "registered": "2026-12-13T19:06:50.215582",
     "last_seen": "2026-12-13T19:06:50.215582"
+  },
+  "2102175571": {
+    "id": 2102175571,
+    "first_name": "Лера",
+    "username": "lerrushkaa",
+    "source": "bot_start",
+    "sources": [
+      "bot_start"
+    ],
+    "registered": "2026-12-13T21:01:43.083368",
+    "last_seen": "2026-12-13T21:01:43.083867"
   }
 }
