@@ -219871,9 +219871,10 @@
     "username": "lerrushkaa",
     "source": "bot_start",
     "sources": [
-      "bot_start"
+      "bot_start",
+      "chat"
     ],
     "registered": "2026-12-13T21:01:43.083368",
-    "last_seen": "2026-12-13T21:01:43.083867"
+    "last_seen": "2026-12-13T21:02:40.309021"
   }
 }
