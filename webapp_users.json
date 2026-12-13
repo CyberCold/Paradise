@@ -31493,9 +31493,22 @@
     "is_premium": false,
     "source": "webapp",
     "registered": "2026-10-02T14:49:01.228Z",
-    "last_seen": "2026-12-13T17:10:07.096Z",
-    "visit_count": 11,
+    "last_seen": "2026-12-13T20:56:38.028Z",
+    "visit_count": 12,
     "ips": [
+      {
+        "ip": "2a00:808:159:e884:5685:b1eb:1cc7:dafe",
+        "country": "LV",
+        "city": "Bauska",
+        "region": "Bauska Municipality",
+        "isp": "Tele2 Latvia",
+        "asn": 1257,
+        "lat": 56.4071,
+        "lon": 24.18733,
+        "first_seen": "2026-12-13T20:56:38.028Z",
+        "last_seen": "2026-12-13T20:56:38.028Z",
+        "visits": 1
+      },
       {
         "ip": "5.241.132.198",
         "country": "LV",
@@ -31563,6 +31576,44 @@
       }
     ],
     "visits": [
+      {
+        "timestamp": "2026-12-13T20:56:38.028Z",
+        "ip": "2a00:808:159:e884:5685:b1eb:1cc7:dafe",
+        "country": "LV",
+        "city": "Bauska",
+        "region": "Bauska Municipality",
+        "url": "https://paradiseminiapp.pages.dev/app",
+        "referrer": null,
+        "user_agent": "Mozilla/5.0 (Linux; Android 16; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.8127.92 Mobile Safari/537.36 Telegram-Android/13.4.6 (Samsung SM-A336B; Android 16; SDK 36; HIGH)",
+        "device": "Android Phone",
+        "browser": "Chrome",
+        "browser_version": "158.0.8127.92",
+        "os": "Android",
+        "os_version": "16",
+        "language": "ru",
+        "cf_ray": "a697e0658827e4dc",
+        "screen": "384x854@2.8125",
+        "tz_client": "Europe/Riga",
+        "color_depth": null,
+        "touch": 5,
+        "platform": "Linux aarch64",
+        "memory": 4,
+        "cores": 8,
+        "connection": "4g",
+        "webgl_vendor": null,
+        "webgl_renderer": null,
+        "languages": [
+          "ru",
+          "ru-RU",
+          "en-US"
+        ],
+        "ua_platform": null,
+        "ua_platform_version": null,
+        "ua_architecture": null,
+        "ua_bitness": null,
+        "ua_model": null,
+        "ua_mobile": false
+      },
       {
         "timestamp": "2026-12-13T17:10:07.096Z",
         "ip": "5.241.132.198",
@@ -32005,7 +32056,7 @@
       "device": "Android Phone",
       "browser": "Chrome",
       "os": "Android",
-      "updated_at": "2026-12-13T17:10:07.096Z"
+      "updated_at": "2026-12-13T20:56:38.028Z"
     },
     "device_keys": [
       "54bbff9a66474b7ef78f8461dd3b275b65acd397fc6296b9ac30be9bf0cc7734",
@@ -32014,13 +32065,13 @@
     ],
     "geo": {
       "country": "LV",
-      "city": "Riga",
-      "region": "Riga",
+      "city": "Bauska",
+      "region": "Bauska Municipality",
       "timezone": "Europe/Riga",
       "asn": 1257,
-      "isp": "Mobile Services Latvia",
-      "lat": 56.946,
-      "lon": 24.10589
+      "isp": "Tele2 Latvia",
+      "lat": 56.4071,
+      "lon": 24.18733
     }
   },
   "899861283": {
@@ -92029,7 +92080,7 @@
         "cf_ray": "a697b0b20c19cc2d",
         "screen": "375x812@2",
         "tz_client": "Europe/Riga",
-        "color_depth": null,
+        "color_depth": 0,
         "touch": 5,
         "platform": "iPhone",
         "memory": 0,
