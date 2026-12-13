@@ -18420,5 +18420,24 @@
     "username": "Kiril",
     "status": "new",
     "date": "12.12.2026 20:46"
+  },
+  "#0881": {
+    "oid": "#0881",
+    "items": [
+      {
+        "pid": "crystalbar20k",
+        "product_name": "Crystal Bar 20K",
+        "flavor": "Red Bull",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nCrystal Bar 20K, вкус: Red Bull, количество: 1",
+    "source_key": "1406719517:37096",
+    "source_chat_id": 1406719517,
+    "source_message_id": 37096,
+    "user_id": 1406719517,
+    "username": "Тина🌿🍷",
+    "status": "new",
+    "date": "13.12.2026 11:11"
   }
 }
