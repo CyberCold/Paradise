@@ -119483,7 +119483,7 @@
         "cf_ray": "a69cf529087aef85",
         "screen": "384x832@2.8125",
         "tz_client": "Europe/Riga",
-        "color_depth": null,
+        "color_depth": 0,
         "touch": 5,
         "platform": "Linux aarch64",
         "memory": 8,
@@ -150938,8 +150938,21 @@
     "username": "Yugo4ka",
     "language_code": "ru",
     "is_premium": false,
-    "visit_count": 18,
+    "visit_count": 19,
     "ips": [
+      {
+        "ip": "2a00:808:134:e02e:709c:f2c1:4965:e82f",
+        "country": "LV",
+        "city": "Ludza",
+        "region": "Ludza Municipality",
+        "isp": "Tele2 Latvia",
+        "asn": 1257,
+        "lat": 56.53373,
+        "lon": 27.72155,
+        "first_seen": "2026-12-14T12:18:45.874Z",
+        "last_seen": "2026-12-14T12:18:45.874Z",
+        "visits": 1
+      },
       {
         "ip": "2a00:808:133:b078:d78:3a2a:aa44:9d00",
         "country": "LV",
@@ -151059,6 +151072,42 @@
       }
     ],
     "visits": [
+      {
+        "timestamp": "2026-12-14T12:18:45.874Z",
+        "ip": "2a00:808:134:e02e:709c:f2c1:4965:e82f",
+        "country": "LV",
+        "city": "Ludza",
+        "region": "Ludza Municipality",
+        "url": "https://paradiseminiapp.pages.dev/app",
+        "referrer": null,
+        "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148",
+        "device": "iPhone",
+        "browser": "unknown",
+        "browser_version": null,
+        "os": "iOS",
+        "os_version": "18.7",
+        "language": "ru",
+        "cf_ray": "a69d272c7a1ab1ed",
+        "screen": "393x852@3",
+        "tz_client": "Europe/Riga",
+        "color_depth": 0,
+        "touch": 5,
+        "platform": "iPhone",
+        "memory": 0,
+        "cores": 4,
+        "connection": null,
+        "webgl_vendor": null,
+        "webgl_renderer": null,
+        "languages": [
+          "ru"
+        ],
+        "ua_platform": null,
+        "ua_platform_version": null,
+        "ua_architecture": null,
+        "ua_bitness": null,
+        "ua_model": null,
+        "ua_mobile": false
+      },
       {
         "timestamp": "2026-11-14T14:29:14.241Z",
         "ip": "2a00:808:133:b078:d78:3a2a:aa44:9d00",
@@ -151731,7 +151780,7 @@
       "device": "iPhone",
       "browser": "unknown",
       "os": "iOS",
-      "updated_at": "2026-11-14T14:29:14.241Z"
+      "updated_at": "2026-12-14T12:18:45.874Z"
     },
     "device_keys": [
       "9023a2ecff557cd779fa51f9791bd35d67887e031adfe61a669cfea6c2085e2e",
@@ -151739,20 +151788,20 @@
     ],
     "geo": {
       "country": "LV",
-      "city": "Riga",
-      "region": "Riga",
+      "city": "Ludza",
+      "region": "Ludza Municipality",
       "timezone": "Europe/Riga",
       "asn": 1257,
       "isp": "Tele2 Latvia",
-      "lat": 56.946,
-      "lon": 24.1059
+      "lat": 56.53373,
+      "lon": 27.72155
     },
     "source": "webapp",
     "sources": [
       "webapp"
     ],
     "registered": "2026-09-04T15:06:50.767Z",
-    "last_seen": "2026-11-14T14:29:14.241Z"
+    "last_seen": "2026-12-14T12:18:45.874Z"
   },
   "5853713775": {
     "id": 5853713775,
@@ -221021,5 +221070,112 @@
     ],
     "registered": "2026-12-14T00:46:19.104741",
     "last_seen": "2026-12-14T09:01:16.122290"
+  },
+  "1263978418": {
+    "id": 1263978418,
+    "first_name": "наська",
+    "username": "nastulllkaaa",
+    "language_code": "ru",
+    "is_premium": true,
+    "visit_count": 1,
+    "ips": [
+      {
+        "ip": "2a00:808:132:a382:9ca0:444f:f2b6:4f4a",
+        "country": "LV",
+        "city": "Riga",
+        "region": "Riga",
+        "isp": "Tele2 Latvia",
+        "asn": 1257,
+        "lat": 56.946,
+        "lon": 24.10589,
+        "first_seen": "2026-12-14T12:19:10.698Z",
+        "last_seen": "2026-12-14T12:19:10.698Z",
+        "visits": 1
+      }
+    ],
+    "visits": [
+      {
+        "timestamp": "2026-12-14T12:19:10.698Z",
+        "ip": "2a00:808:132:a382:9ca0:444f:f2b6:4f4a",
+        "country": "LV",
+        "city": "Riga",
+        "region": "Riga",
+        "url": "https://paradiseminiapp.pages.dev/app",
+        "referrer": null,
+        "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148",
+        "device": "iPhone",
+        "browser": "unknown",
+        "browser_version": null,
+        "os": "iOS",
+        "os_version": "18.7",
+        "language": "ru",
+        "cf_ray": "a69d27c7b816e4ce",
+        "screen": "402x874@3",
+        "tz_client": "Europe/Riga",
+        "color_depth": null,
+        "touch": 5,
+        "platform": "iPhone",
+        "memory": 0,
+        "cores": 4,
+        "connection": null,
+        "webgl_vendor": null,
+        "webgl_renderer": null,
+        "languages": [
+          "ru"
+        ],
+        "ua_platform": null,
+        "ua_platform_version": null,
+        "ua_architecture": null,
+        "ua_bitness": null,
+        "ua_model": null,
+        "ua_mobile": false
+      }
+    ],
+    "fingerprint": {
+      "screen": "402x874@3",
+      "timezone": "Europe/Riga",
+      "color_depth": 24,
+      "touch": 5,
+      "platform": "iPhone",
+      "memory": 0,
+      "cores": 4,
+      "connection": null,
+      "webgl_vendor": "Apple Inc.",
+      "webgl_renderer": "Apple GPU",
+      "languages": [
+        "ru"
+      ],
+      "ua_platform": null,
+      "ua_platform_version": null,
+      "ua_architecture": null,
+      "ua_bitness": null,
+      "ua_model": null,
+      "ua_mobile": false,
+      "device": "iPhone",
+      "browser": "unknown",
+      "os": "iOS",
+      "updated_at": "2026-12-14T12:19:10.698Z"
+    },
+    "device_keys": [
+      "3ea3106f53051adfae55fdd1a0deb7fd8b5e9756e34f1d5eb9db588e2c50be90",
+      "73a49f0c25a50dd0f851d763e6a0867cc99e57d87265fa0fdf67e0ae802a24cd"
+    ],
+    "geo": {
+      "country": "LV",
+      "city": "Riga",
+      "region": "Riga",
+      "timezone": "Europe/Riga",
+      "asn": 1257,
+      "isp": "Tele2 Latvia",
+      "lat": 56.946,
+      "lon": 24.10589
+    },
+    "source": "bot_start",
+    "sources": [
+      "bot_start",
+      "webapp"
+    ],
+    "registered": "2026-12-14T14:18:59.950650",
+    "last_seen": "2026-12-14T12:19:10.698Z"
   }
 }
