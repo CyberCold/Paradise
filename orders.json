@@ -18572,5 +18572,24 @@
     "username": "Akula geng",
     "status": "new",
     "date": "14.12.2026 15:24"
+  },
+  "#0889": {
+    "oid": "#0889",
+    "items": [
+      {
+        "pid": "vozolnew",
+        "product_name": "Vozol",
+        "flavor": "Watermelon bubble gum",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nVozol, вкус: Watermelon bubble gum, количество: 1",
+    "source_key": "2103329309:37435",
+    "source_chat_id": 2103329309,
+    "source_message_id": 37435,
+    "user_id": 2103329309,
+    "username": "Nonemad",
+    "status": "new",
+    "date": "14.12.2026 15:49"
   }
 }
