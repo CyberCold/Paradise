@@ -222958,10 +222958,11 @@
     "source": "bot_start",
     "sources": [
       "bot_start",
-      "webapp"
+      "webapp",
+      "chat"
     ],
     "registered": "2026-12-15T10:41:41.894293",
-    "last_seen": "2026-12-15T13:00:21.212Z"
+    "last_seen": "2026-12-15T15:01:42.468882"
   },
   "8873083339": {
     "id": 8873083339,
