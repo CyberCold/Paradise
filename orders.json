@@ -18591,5 +18591,24 @@
     "username": "Nonemad",
     "status": "new",
     "date": "14.12.2026 15:49"
+  },
+  "#0890": {
+    "oid": "#0890",
+    "items": [
+      {
+        "pid": "vozolnew",
+        "product_name": "Vozol",
+        "flavor": "Mixed berries",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел бы уточнить информацию по товару:\nVozol, вкус: Mixed berries, количество: 1",
+    "source_key": "1192130057:37538",
+    "source_chat_id": 1192130057,
+    "source_message_id": 37538,
+    "user_id": 1192130057,
+    "username": "СЫН",
+    "status": "new",
+    "date": "15.12.2026 11:51"
   }
 }
