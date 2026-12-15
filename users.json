@@ -223605,9 +223605,10 @@
     "first_name": "g.",
     "source": "chat",
     "sources": [
-      "chat"
+      "chat",
+      "bot_start"
     ],
     "registered": "2026-12-15T17:48:01.834353",
-    "last_seen": "2026-12-15T17:48:01.834854"
+    "last_seen": "2026-12-15T18:21:14.131799"
   }
 }
