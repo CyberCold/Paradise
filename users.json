@@ -223342,9 +223342,10 @@
     "source": "bot_start",
     "sources": [
       "bot_start",
-      "webapp"
+      "webapp",
+      "chat"
     ],
     "registered": "2026-12-15T17:25:58.528430",
-    "last_seen": "2026-12-15T15:26:29.415Z"
+    "last_seen": "2026-12-15T17:27:39.563104"
   }
 }
