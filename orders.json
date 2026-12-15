@@ -18648,5 +18648,36 @@
     "username": "ariana",
     "status": "new",
     "date": "15.12.2026 13:51"
+  },
+  "#0893": {
+    "oid": "#0893",
+    "items": [
+      {
+        "pid": "vozolnew",
+        "product_name": "Vozol",
+        "flavor": "Blue raspberry",
+        "qty": 1
+      },
+      {
+        "pid": "vozolnew",
+        "product_name": "Vozol",
+        "flavor": "Berry peach",
+        "qty": 1
+      },
+      {
+        "pid": "vozolnew",
+        "product_name": "Vozol",
+        "flavor": "Purple candy",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nVozol, вкус: Blue raspberry, количество: 1\nVozol, вкус: Berry peach, количество: 1\nVozol, вкус: Purple candy, количество: 1",
+    "source_key": "860490040:37588",
+    "source_chat_id": 860490040,
+    "source_message_id": 37588,
+    "user_id": 860490040,
+    "username": "?",
+    "status": "new",
+    "date": "15.12.2026 15:17"
   }
 }
