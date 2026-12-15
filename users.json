@@ -223886,5 +223886,16 @@
     ],
     "registered": "2026-12-15T16:56:28.327Z",
     "last_seen": "2026-12-15T16:57:45.088Z"
+  },
+  "1327589289": {
+    "id": 1327589289,
+    "first_name": "Дарина",
+    "username": "ddarinka_V",
+    "source": "bot_start",
+    "sources": [
+      "bot_start"
+    ],
+    "registered": "2026-12-15T19:02:20.378374",
+    "last_seen": "2026-12-15T19:02:20.378374"
   }
 }
