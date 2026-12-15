@@ -18774,5 +18774,24 @@
     "username": "Зеффир",
     "status": "new",
     "date": "15.12.2026 18:33"
+  },
+  "#0899": {
+    "oid": "#0899",
+    "items": [
+      {
+        "pid": "vozolnew",
+        "product_name": "Vozol",
+        "flavor": "Peach Ice",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nVozol, вкус: Peach Ice, количество: 1",
+    "source_key": "1027661184:37683",
+    "source_chat_id": 1027661184,
+    "source_message_id": 37683,
+    "user_id": 1027661184,
+    "username": "Лиза ×>×",
+    "status": "new",
+    "date": "15.12.2026 19:13"
   }
 }
