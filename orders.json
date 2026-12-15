@@ -18755,5 +18755,24 @@
     "username": "Arcibaldt",
     "status": "new",
     "date": "15.12.2026 17:50"
+  },
+  "#0898": {
+    "oid": "#0898",
+    "items": [
+      {
+        "pid": "yami",
+        "product_name": "Yami",
+        "flavor": "Lemon Lime",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nYami, вкус: Lemon Lime, количество: 1",
+    "source_key": "5029785088:37628",
+    "source_chat_id": 5029785088,
+    "source_message_id": 37628,
+    "user_id": 5029785088,
+    "username": "Зеффир",
+    "status": "new",
+    "date": "15.12.2026 18:33"
   }
 }
