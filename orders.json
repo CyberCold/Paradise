@@ -18793,5 +18793,24 @@
     "username": "Лиза ×>×",
     "status": "new",
     "date": "15.12.2026 19:13"
+  },
+  "#0900": {
+    "oid": "#0900",
+    "items": [
+      {
+        "pid": "crystalbar20k",
+        "product_name": "Crystal Bar 20K",
+        "flavor": "Mixed Berries",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nCrystal Bar 20K, вкус: Mixed Berries, количество: 1",
+    "source_key": "5581672715:37694",
+    "source_chat_id": 5581672715,
+    "source_message_id": 37694,
+    "user_id": 5581672715,
+    "username": "Valerij",
+    "status": "new",
+    "date": "15.12.2026 19:28"
   }
 }
