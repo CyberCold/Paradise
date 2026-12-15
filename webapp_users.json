@@ -209624,8 +209624,8 @@
     "is_premium": false,
     "source": "webapp",
     "registered": "2026-12-15T15:26:29.415Z",
-    "last_seen": "2026-12-15T15:28:16.765Z",
-    "visit_count": 2,
+    "last_seen": "2026-12-15T16:33:18.436Z",
+    "visit_count": 3,
     "ips": [
       {
         "ip": "84.15.216.84",
@@ -209637,11 +209637,48 @@
         "lat": 56.946,
         "lon": 24.1059,
         "first_seen": "2026-12-15T15:26:29.415Z",
-        "last_seen": "2026-12-15T15:28:16.765Z",
-        "visits": 2
+        "last_seen": "2026-12-15T16:33:18.436Z",
+        "visits": 3
       }
     ],
     "visits": [
+      {
+        "timestamp": "2026-12-15T16:33:18.436Z",
+        "ip": "84.15.216.84",
+        "country": "LV",
+        "city": "Riga",
+        "region": "Riga",
+        "url": "https://paradiseminiapp.pages.dev/app",
+        "referrer": null,
+        "user_agent": "Mozilla/5.0 (Linux; Android 15; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.8127.94 Mobile Safari/537.36 Telegram-Android/13.4.6 (Xiaomi 23124RA7EO; Android 15; SDK 35; HIGH)",
+        "device": "Android Phone",
+        "browser": "Chrome",
+        "browser_version": "158.0.8127.94",
+        "os": "Android",
+        "os_version": "15",
+        "language": "ru-RU",
+        "cf_ray": "a6a6d969df0bcc3b",
+        "screen": "393x873@2.75",
+        "tz_client": "Europe/Riga",
+        "color_depth": null,
+        "touch": 5,
+        "platform": "Linux aarch64",
+        "memory": 4,
+        "cores": 8,
+        "connection": "4g",
+        "webgl_vendor": null,
+        "webgl_renderer": null,
+        "languages": [
+          "ru-RU",
+          "en-US"
+        ],
+        "ua_platform": null,
+        "ua_platform_version": null,
+        "ua_architecture": null,
+        "ua_bitness": null,
+        "ua_model": null,
+        "ua_mobile": false
+      },
       {
         "timestamp": "2026-12-15T15:28:16.765Z",
         "ip": "84.15.216.84",
@@ -209731,7 +209768,6 @@
       "webgl_vendor": "Qualcomm",
       "webgl_renderer": "Adreno (TM) 610",
       "languages": [
-        "ru",
         "ru-RU",
         "en-US"
       ],
@@ -209744,10 +209780,11 @@
       "device": "Android Phone",
       "browser": "Chrome",
       "os": "Android",
-      "updated_at": "2026-12-15T15:28:16.765Z"
+      "updated_at": "2026-12-15T16:33:18.436Z"
     },
     "device_keys": [
       "3e526b3f0ee7f26b54a2e089e4df8c020faadcd5bc35b793a5ac04d166734e7d",
+      "d95d9861c00cf3f584c1ce14ac54d62414a5f0e23e148dbe9a1403a33718a774",
       "38f304a780582ab9c88af145d78194126f1efc0fea6ad1a7a4fe41fce3763672"
     ],
     "geo": {
@@ -209806,7 +209843,7 @@
         "cf_ray": "a6a6c7e61aace4d5",
         "screen": "402x874@3",
         "tz_client": "Europe/Riga",
-        "color_depth": null,
+        "color_depth": 0,
         "touch": 5,
         "platform": "iPhone",
         "memory": 0,
