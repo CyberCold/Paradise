@@ -18894,9 +18894,22 @@
     "is_premium": false,
     "source": "webapp",
     "registered": "2026-05-23T04:31:39.517Z",
-    "last_seen": "2026-12-13T09:30:40.392Z",
-    "visit_count": 59,
+    "last_seen": "2026-12-16T10:45:11.080Z",
+    "visit_count": 60,
     "ips": [
+      {
+        "ip": "2a03:ec00:b979:d674:11cf:5347:14e4:ddd8",
+        "country": "LV",
+        "city": "Sigulda",
+        "region": "Sigulda Municipality",
+        "isp": "Latvijas Mobilais Telefons SIA",
+        "asn": 24921,
+        "lat": 57.15375,
+        "lon": 24.85953,
+        "first_seen": "2026-12-16T10:45:11.080Z",
+        "last_seen": "2026-12-16T10:45:11.080Z",
+        "visits": 1
+      },
       {
         "ip": "2a03:ec00:b95a:4296:70da:b7be:5bda:27fa",
         "country": "LV",
@@ -19143,22 +19156,45 @@
         "first_seen": "2026-08-15T18:12:19.854Z",
         "last_seen": "2026-08-15T18:12:19.854Z",
         "visits": 1
-      },
-      {
-        "ip": "2a03:ec00:b97c:36e5:48e:f34c:a9d3:1bc",
-        "country": "LV",
-        "city": "Riga",
-        "region": "Riga",
-        "isp": "Latvijas Mobilais Telefons SIA",
-        "asn": 24921,
-        "lat": 56.946,
-        "lon": 24.1059,
-        "first_seen": "2026-08-14T06:02:09.482Z",
-        "last_seen": "2026-08-14T06:02:09.482Z",
-        "visits": 1
       }
     ],
     "visits": [
+      {
+        "timestamp": "2026-12-16T10:45:11.080Z",
+        "ip": "2a03:ec00:b979:d674:11cf:5347:14e4:ddd8",
+        "country": "LV",
+        "city": "Sigulda",
+        "region": "Sigulda Municipality",
+        "url": "https://paradiseminiapp.pages.dev/app",
+        "referrer": null,
+        "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148",
+        "device": "iPhone",
+        "browser": "unknown",
+        "browser_version": null,
+        "os": "iOS",
+        "os_version": "18.7",
+        "language": "ru",
+        "cf_ray": "a6ad18d80c0db804",
+        "screen": "393x852@3",
+        "tz_client": "Europe/Riga",
+        "color_depth": null,
+        "touch": 5,
+        "platform": "iPhone",
+        "memory": 0,
+        "cores": 4,
+        "connection": null,
+        "webgl_vendor": null,
+        "webgl_renderer": null,
+        "languages": [
+          "ru"
+        ],
+        "ua_platform": null,
+        "ua_platform_version": null,
+        "ua_architecture": null,
+        "ua_bitness": null,
+        "ua_model": null,
+        "ua_mobile": false
+      },
       {
         "timestamp": "2026-12-13T09:30:40.392Z",
         "ip": "77.38.199.115",
@@ -20202,42 +20238,6 @@
         "ua_bitness": null,
         "ua_model": null,
         "ua_mobile": false
-      },
-      {
-        "timestamp": "2026-09-26T04:18:31.552Z",
-        "ip": "77.38.199.115",
-        "country": "LV",
-        "city": "Riga",
-        "region": "Riga",
-        "url": "https://paradiseminiapp.pages.dev/app",
-        "referrer": null,
-        "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148",
-        "device": "iPhone",
-        "browser": "unknown",
-        "browser_version": null,
-        "os": "iOS",
-        "os_version": "18.7",
-        "language": "ru",
-        "cf_ray": "a40f77131dd8dd68",
-        "screen": "393x852@3",
-        "tz_client": "Europe/Riga",
-        "color_depth": 0,
-        "touch": 5,
-        "platform": "iPhone",
-        "memory": 0,
-        "cores": 4,
-        "connection": null,
-        "webgl_vendor": null,
-        "webgl_renderer": null,
-        "languages": [
-          "ru"
-        ],
-        "ua_platform": null,
-        "ua_platform_version": null,
-        "ua_architecture": null,
-        "ua_bitness": null,
-        "ua_model": null,
-        "ua_mobile": false
       }
     ],
     "fingerprint": {
@@ -20263,7 +20263,7 @@
       "device": "iPhone",
       "browser": "unknown",
       "os": "iOS",
-      "updated_at": "2026-12-13T09:30:40.392Z"
+      "updated_at": "2026-12-16T10:45:11.080Z"
     },
     "device_keys": [
       "73f1f03761f640865c8addfc4cfb9b8bb1889a3069c0ae8137918fc0dc1c2d3b",
@@ -20272,13 +20272,13 @@
     ],
     "geo": {
       "country": "LV",
-      "city": "Riga",
-      "region": "Riga",
+      "city": "Sigulda",
+      "region": "Sigulda Municipality",
       "timezone": "Europe/Riga",
-      "asn": 20910,
-      "isp": "BALTCOM Broadband Customers",
-      "lat": 56.946,
-      "lon": 24.10589
+      "asn": 24921,
+      "isp": "Latvijas Mobilais Telefons SIA",
+      "lat": 57.15375,
+      "lon": 24.85953
     }
   },
   "766584545": {
@@ -192373,7 +192373,7 @@
         "cf_ray": "a6ad13d1eac7c7e7",
         "screen": "384x832@2.8125",
         "tz_client": "Europe/Riga",
-        "color_depth": null,
+        "color_depth": 0,
         "touch": 5,
         "platform": "Linux aarch64",
         "memory": 8,
