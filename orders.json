@@ -18850,5 +18850,24 @@
     "username": "rob4ik",
     "status": "new",
     "date": "16.12.2026 12:56"
+  },
+  "#0903": {
+    "oid": "#0903",
+    "items": [
+      {
+        "pid": "vozolnew",
+        "product_name": "Vozol",
+        "flavor": "Kiwi passion fruit guava",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Vozol, вкус: Kiwi passion fruit guava, количество: 1 хочу взять, со скольки сегодня работаете?",
+    "source_key": "946275127:37781",
+    "source_chat_id": 946275127,
+    "source_message_id": 37781,
+    "user_id": 946275127,
+    "username": "Terty",
+    "status": "new",
+    "date": "16.12.2026 14:20"
   }
 }
