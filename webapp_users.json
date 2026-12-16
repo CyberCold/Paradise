@@ -136668,7 +136668,7 @@
         "cf_ray": "a6aee5844fb2e4cc",
         "screen": "1080x1920@1",
         "tz_client": "Europe/Riga",
-        "color_depth": null,
+        "color_depth": 0,
         "touch": 0,
         "platform": "Win32",
         "memory": 32,
@@ -149842,8 +149842,8 @@
     "is_premium": false,
     "source": "webapp",
     "registered": "2026-07-22T03:58:04.430Z",
-    "last_seen": "2026-08-26T03:30:05.731Z",
-    "visit_count": 19,
+    "last_seen": "2026-12-16T16:04:31.263Z",
+    "visit_count": 20,
     "ips": [
       {
         "ip": "84.15.188.84",
@@ -149881,8 +149881,8 @@
         "lat": 55.59678,
         "lon": 26.43984,
         "first_seen": "2026-07-29T14:48:50.394Z",
-        "last_seen": "2026-08-20T15:01:39.456Z",
-        "visits": 7
+        "last_seen": "2026-12-16T16:04:31.263Z",
+        "visits": 8
       },
       {
         "ip": "84.15.187.54",
@@ -149912,6 +149912,44 @@
       }
     ],
     "visits": [
+      {
+        "timestamp": "2026-12-16T16:04:31.263Z",
+        "ip": "5.20.25.161",
+        "country": "LT",
+        "city": "Vilnius",
+        "region": "Vilnius",
+        "url": "https://paradiseminiapp.pages.dev/app",
+        "referrer": null,
+        "user_agent": "Mozilla/5.0 (Linux; Android 16; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.58 Mobile Safari/537.36 Telegram-Android/13.4.6 (Xiaomi 23090RA98G; Android 16; SDK 36; HIGH)",
+        "device": "Android Phone",
+        "browser": "Chrome",
+        "browser_version": "159.0.8154.58",
+        "os": "Android",
+        "os_version": "16",
+        "language": "ru",
+        "cf_ray": "a6aeec9f4d51e4e4",
+        "screen": "407x904@3",
+        "tz_client": "Europe/Vilnius",
+        "color_depth": null,
+        "touch": 5,
+        "platform": "Linux aarch64",
+        "memory": 8,
+        "cores": 8,
+        "connection": "4g",
+        "webgl_vendor": null,
+        "webgl_renderer": null,
+        "languages": [
+          "ru",
+          "ru-RU",
+          "en-US"
+        ],
+        "ua_platform": null,
+        "ua_platform_version": null,
+        "ua_architecture": null,
+        "ua_bitness": null,
+        "ua_model": null,
+        "ua_mobile": false
+      },
       {
         "timestamp": "2026-08-26T03:30:05.731Z",
         "ip": "84.15.188.84",
@@ -150659,7 +150697,7 @@
       "device": "Android Phone",
       "browser": "Chrome",
       "os": "Android",
-      "updated_at": "2026-08-26T03:30:05.731Z"
+      "updated_at": "2026-12-16T16:04:31.263Z"
     },
     "device_keys": [
       "a482344889474fa6765661bbc17120fe105e2b9c5a8807acda7fe26f63bda35e",
@@ -150671,8 +150709,8 @@
       "city": "Vilnius",
       "region": "Vilnius",
       "timezone": "Europe/Vilnius",
-      "asn": 13194,
-      "isp": "Bite Lietuva",
+      "asn": 21412,
+      "isp": "Cgates, UAB",
       "lat": 54.68916,
       "lon": 25.2798
     }
