@@ -18949,7 +18949,8 @@
     "source_message_id": 37842,
     "user_id": 890560841,
     "username": "Dark_Tom",
-    "status": "new",
-    "date": "16.12.2026 18:08"
+    "status": "done",
+    "date": "16.12.2026 18:08",
+    "done_at": "2026-12-16T19:05:55.025860"
   }
 }
