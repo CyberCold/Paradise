@@ -18831,5 +18831,24 @@
     "username": "rob4ik",
     "status": "new",
     "date": "16.12.2026 12:49"
+  },
+  "#0902": {
+    "oid": "#0902",
+    "items": [
+      {
+        "pid": "vozolnew",
+        "product_name": "Vozol",
+        "flavor": "Blue cotton candy",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nVozol, вкус: Blue cotton candy, количество: 1",
+    "source_key": "9298807442:37743",
+    "source_chat_id": 9298807442,
+    "source_message_id": 37743,
+    "user_id": 9298807442,
+    "username": "rob4ik",
+    "status": "new",
+    "date": "16.12.2026 12:56"
   }
 }
