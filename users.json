@@ -46818,8 +46818,21 @@
     "username": "karmaa178",
     "language_code": "ru",
     "is_premium": false,
-    "visit_count": 44,
+    "visit_count": 45,
     "ips": [
+      {
+        "ip": "150.228.123.39",
+        "country": "LV",
+        "city": "Riga",
+        "region": "Riga",
+        "isp": "SpaceX Services, Inc.",
+        "asn": 14593,
+        "lat": 56.946,
+        "lon": 24.10589,
+        "first_seen": "2026-12-16T12:45:38.042Z",
+        "last_seen": "2026-12-16T12:45:38.042Z",
+        "visits": 1
+      },
       {
         "ip": "150.228.123.218",
         "country": "LV",
@@ -47066,22 +47079,45 @@
         "first_seen": "2026-09-01T10:28:04.171Z",
         "last_seen": "2026-09-01T10:28:04.171Z",
         "visits": 1
-      },
-      {
-        "ip": "150.228.123.21",
-        "country": "LV",
-        "city": "Riga",
-        "region": "Riga",
-        "isp": "SpaceX Services, Inc.",
-        "asn": 14593,
-        "lat": 56.946,
-        "lon": 24.10589,
-        "first_seen": "2026-08-26T20:20:47.345Z",
-        "last_seen": "2026-08-26T20:21:18.110Z",
-        "visits": 3
       }
     ],
     "visits": [
+      {
+        "timestamp": "2026-12-16T12:45:38.042Z",
+        "ip": "150.228.123.39",
+        "country": "LV",
+        "city": "Riga",
+        "region": "Riga",
+        "url": "https://paradiseminiapp.pages.dev/app",
+        "referrer": null,
+        "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148",
+        "device": "iPhone",
+        "browser": "unknown",
+        "browser_version": null,
+        "os": "iOS",
+        "os_version": "18.7",
+        "language": "ru",
+        "cf_ray": "a6adc9486e751b0b",
+        "screen": "393x852@3",
+        "tz_client": "Europe/Riga",
+        "color_depth": null,
+        "touch": 5,
+        "platform": "iPhone",
+        "memory": 0,
+        "cores": 4,
+        "connection": null,
+        "webgl_vendor": null,
+        "webgl_renderer": null,
+        "languages": [
+          "ru"
+        ],
+        "ua_platform": null,
+        "ua_platform_version": null,
+        "ua_architecture": null,
+        "ua_bitness": null,
+        "ua_model": null,
+        "ua_mobile": false
+      },
       {
         "timestamp": "2026-12-14T14:45:42.119Z",
         "ip": "150.228.123.218",
@@ -48125,42 +48161,6 @@
         "ua_bitness": null,
         "ua_model": null,
         "ua_mobile": false
-      },
-      {
-        "timestamp": "2026-09-12T19:41:45.144Z",
-        "ip": "2a00:f503:151:1380:a97a:2e9e:f2b4:89e6",
-        "country": "LV",
-        "city": "Riga",
-        "region": "Riga",
-        "url": "https://paradiseminiapp.pages.dev/app",
-        "referrer": null,
-        "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148",
-        "device": "iPhone",
-        "browser": "unknown",
-        "browser_version": null,
-        "os": "iOS",
-        "os_version": "18.7",
-        "language": "ru",
-        "cf_ray": "a3a16434f8c0c5d3",
-        "screen": "393x852@3",
-        "tz_client": "Europe/Riga",
-        "color_depth": 0,
-        "touch": 5,
-        "platform": "iPhone",
-        "memory": 0,
-        "cores": 4,
-        "connection": null,
-        "webgl_vendor": null,
-        "webgl_renderer": null,
-        "languages": [
-          "ru"
-        ],
-        "ua_platform": null,
-        "ua_platform_version": null,
-        "ua_architecture": null,
-        "ua_bitness": null,
-        "ua_model": null,
-        "ua_mobile": false
       }
     ],
     "fingerprint": {
@@ -48186,7 +48186,7 @@
       "device": "iPhone",
       "browser": "unknown",
       "os": "iOS",
-      "updated_at": "2026-12-14T14:45:42.119Z"
+      "updated_at": "2026-12-16T12:45:38.042Z"
     },
     "geo": {
       "country": "LV",
@@ -48209,7 +48209,7 @@
       "bot_start"
     ],
     "registered": "2026-05-23T20:07:31.654Z",
-    "last_seen": "2026-12-14T17:21:10.945075"
+    "last_seen": "2026-12-16T12:45:38.042Z"
   },
   "1790910230": {
     "id": 1790910230,
@@ -149830,7 +149830,7 @@
         "cf_ray": "a6adbcd7daaec6b0",
         "screen": "385x833@3.75",
         "tz_client": "Europe/Riga",
-        "color_depth": null,
+        "color_depth": 0,
         "touch": 5,
         "platform": "Linux aarch64",
         "memory": 8,
