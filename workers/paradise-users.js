@@ -495,7 +495,7 @@ function decideGeoAccess(geo, env = {}, fingerprint = {}) {
   const marker = [...VPN_OR_HOSTING_MARKERS, ...extraMarkers].find((value) => organisation.includes(value));
   if (marker) return { access: false, reason: "vpn_or_hosting" };
 
-  if (country === "LV") return { access: true, reason: "allowed" };
+  if (["LV", "LT", "EE"].includes(country)) return { access: true, reason: "allowed" };
   if (country === "T1" || country === "UNKNOWN" || !country) return { access: false, reason: "country" };
 
   const clientTimezone = String(fingerprint?.timezone || "").trim();
