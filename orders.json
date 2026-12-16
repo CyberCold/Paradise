@@ -18952,5 +18952,24 @@
     "status": "done",
     "date": "16.12.2026 18:08",
     "done_at": "2026-12-16T19:05:55.025860"
+  },
+  "#0908": {
+    "oid": "#0908",
+    "items": [
+      {
+        "pid": "vozolnew",
+        "product_name": "Vozol",
+        "flavor": "Peach mango watermelon",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nVozol, вкус: Peach mango watermelon, количество: 1",
+    "source_key": "402481717:37922",
+    "source_chat_id": 402481717,
+    "source_message_id": 37922,
+    "user_id": 402481717,
+    "username": "Murder",
+    "status": "new",
+    "date": "16.12.2026 20:23"
   }
 }
