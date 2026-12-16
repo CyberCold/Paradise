@@ -256,13 +256,9 @@
       "price": "10€",
       "image": "https://i.postimg.cc/FsFRDQPD/image.png",
       "flavors": [
-        "Watermelon Lychee Ice",
         "Banana Kiwi Ice",
         "Red Grape Cranberry",
-        "Dragonfruit Banana Cherry",
-        "Apple Blackcurrant",
-        "Wild Berries Lemonade",
-        "Cherry Dr. Pepper"
+        "Dragonfruit Banana Cherry"
       ],
       "stock": "in",
       "badge": "new",
