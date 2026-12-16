@@ -18926,5 +18926,30 @@
     "username": "?",
     "status": "new",
     "date": "16.12.2026 17:13"
+  },
+  "#0907": {
+    "oid": "#0907",
+    "items": [
+      {
+        "pid": "vozolnew",
+        "product_name": "Vozol",
+        "flavor": "Grape Ice",
+        "qty": 1
+      },
+      {
+        "pid": "vozolnew",
+        "product_name": "Vozol",
+        "flavor": "Kiwi passion fruit guava",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nVozol, вкус: Grape Ice, количество: 1\nVozol, вкус: Kiwi passion fruit guava, количество: 1",
+    "source_key": "890560841:37842",
+    "source_chat_id": 890560841,
+    "source_message_id": 37842,
+    "user_id": 890560841,
+    "username": "Dark_Tom",
+    "status": "new",
+    "date": "16.12.2026 18:08"
   }
 }
