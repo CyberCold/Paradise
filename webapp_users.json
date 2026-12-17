@@ -27408,7 +27408,7 @@
         "cf_ray": "a6b9a44fef26ec3e",
         "screen": "402x874@3",
         "tz_client": "Europe/Riga",
-        "color_depth": null,
+        "color_depth": 0,
         "touch": 5,
         "platform": "iPhone",
         "memory": 0,
@@ -137211,8 +137211,8 @@
     "is_premium": true,
     "source": "webapp",
     "registered": "2026-07-18T03:05:22.603Z",
-    "last_seen": "2026-12-17T23:09:38.003Z",
-    "visit_count": 271,
+    "last_seen": "2026-12-17T23:17:56.833Z",
+    "visit_count": 272,
     "ips": [
       {
         "ip": "2a00:808:13b:dcb2:98a3:3fbc:32dd:3cbb",
@@ -137406,8 +137406,8 @@
         "lat": 56.946,
         "lon": 24.10589,
         "first_seen": "2026-09-27T08:41:55.715Z",
-        "last_seen": "2026-12-17T23:09:38.003Z",
-        "visits": 30
+        "last_seen": "2026-12-17T23:17:56.833Z",
+        "visits": 31
       },
       {
         "ip": "5.241.128.2",
@@ -137476,6 +137476,45 @@
       }
     ],
     "visits": [
+      {
+        "timestamp": "2026-12-17T23:17:56.833Z",
+        "ip": "94.30.253.210",
+        "country": "LV",
+        "city": "Riga",
+        "region": "Riga",
+        "url": "https://paradiseminiapp.pages.dev/app",
+        "referrer": null,
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+        "device": "Desktop",
+        "browser": "Edge",
+        "browser_version": "159.0.0.0",
+        "os": "Windows",
+        "os_version": null,
+        "language": "ru",
+        "cf_ray": "a6b9a4e61ce4e4d4",
+        "screen": "1080x1920@1",
+        "tz_client": "Europe/Riga",
+        "color_depth": null,
+        "touch": 0,
+        "platform": "Win32",
+        "memory": 32,
+        "cores": 16,
+        "connection": "4g",
+        "webgl_vendor": null,
+        "webgl_renderer": null,
+        "languages": [
+          "ru",
+          "en",
+          "en-GB",
+          "en-US"
+        ],
+        "ua_platform": null,
+        "ua_platform_version": null,
+        "ua_architecture": null,
+        "ua_bitness": null,
+        "ua_model": null,
+        "ua_mobile": false
+      },
       {
         "timestamp": "2026-12-17T23:09:38.003Z",
         "ip": "94.30.253.210",
@@ -138543,42 +138582,6 @@
         "ua_bitness": null,
         "ua_model": null,
         "ua_mobile": false
-      },
-      {
-        "timestamp": "2026-10-24T09:34:11.845Z",
-        "ip": "2a00:808:126:fe58:d19e:4b8c:dfbb:a09b",
-        "country": "LV",
-        "city": "Riga",
-        "region": "Riga",
-        "url": "https://paradiseminiapp.pages.dev/app",
-        "referrer": null,
-        "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148",
-        "device": "iPhone",
-        "browser": "unknown",
-        "browser_version": null,
-        "os": "iOS",
-        "os_version": "18.7",
-        "language": "en-GB",
-        "cf_ray": "a4f7fbfbd8ee13ba",
-        "screen": "420x912@3",
-        "tz_client": "Europe/Vilnius",
-        "color_depth": 0,
-        "touch": 5,
-        "platform": "iPhone",
-        "memory": 0,
-        "cores": 4,
-        "connection": null,
-        "webgl_vendor": null,
-        "webgl_renderer": null,
-        "languages": [
-          "en-GB"
-        ],
-        "ua_platform": null,
-        "ua_platform_version": null,
-        "ua_architecture": null,
-        "ua_bitness": null,
-        "ua_model": null,
-        "ua_mobile": false
       }
     ],
     "fingerprint": {
@@ -138607,7 +138610,7 @@
       "device": "Desktop",
       "browser": "Edge",
       "os": "Windows",
-      "updated_at": "2026-12-17T23:09:38.003Z"
+      "updated_at": "2026-12-17T23:17:56.833Z"
     },
     "device_keys": [
       "751689c92adb670e17b8e7cc10bd811ec7d10ac531248f9f14c2a5a4863bf2f6",
