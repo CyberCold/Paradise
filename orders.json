@@ -18971,5 +18971,24 @@
     "username": "Murder",
     "status": "new",
     "date": "16.12.2026 20:23"
+  },
+  "#0909": {
+    "oid": "#0909",
+    "items": [
+      {
+        "pid": "vozolnew",
+        "product_name": "Vozol",
+        "flavor": "Blue cotton candy",
+        "qty": 2
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nVozol, вкус: Blue cotton candy, количество: 2",
+    "source_key": "797355997:38032",
+    "source_chat_id": 797355997,
+    "source_message_id": 38032,
+    "user_id": 797355997,
+    "username": "Дима",
+    "status": "new",
+    "date": "17.12.2026 17:27"
   }
 }
