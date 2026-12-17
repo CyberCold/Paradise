@@ -18990,5 +18990,36 @@
     "username": "Дима",
     "status": "new",
     "date": "17.12.2026 17:27"
+  },
+  "#0910": {
+    "oid": "#0910",
+    "items": [
+      {
+        "pid": "vozolnew",
+        "product_name": "Vozol",
+        "flavor": "Strawberry kiwi",
+        "qty": 2
+      },
+      {
+        "pid": "vozolnew",
+        "product_name": "Vozol",
+        "flavor": "Watermelon bubble gum",
+        "qty": 2
+      },
+      {
+        "pid": "vozolnew",
+        "product_name": "Vozol",
+        "flavor": "Blue cotton candy",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nVozol, вкус: Strawberry kiwi, количество: 2\nVozol, вкус: Watermelon bubble gum, количество: 2\nVozol, вкус: Blue cotton candy, количество: 1",
+    "source_key": "797355997:38033",
+    "source_chat_id": 797355997,
+    "source_message_id": 38033,
+    "user_id": 797355997,
+    "username": "Дима",
+    "status": "new",
+    "date": "17.12.2026 17:28"
   }
 }
