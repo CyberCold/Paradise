@@ -19040,5 +19040,24 @@
     "username": "Лера",
     "status": "new",
     "date": "17.12.2026 18:02"
+  },
+  "#0912": {
+    "oid": "#0912",
+    "items": [
+      {
+        "pid": "moon30ml",
+        "product_name": "Moon",
+        "flavor": "Red Grape Cranberry",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nMoon, вкус: Red Grape Cranberry, количество: 1\nDual, вкус: Малиновый йогурт, количество: 1",
+    "source_key": "1418201672:38152",
+    "source_chat_id": 1418201672,
+    "source_message_id": 38152,
+    "user_id": 1418201672,
+    "username": "Howtokeepgoing.coM",
+    "status": "new",
+    "date": "17.12.2026 18:42"
   }
 }
