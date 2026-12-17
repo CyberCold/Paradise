@@ -175364,7 +175364,7 @@
         "cf_ray": "a6b458de9825e4d5",
         "screen": "393x852@3",
         "tz_client": "Europe/Riga",
-        "color_depth": null,
+        "color_depth": 0,
         "touch": 5,
         "platform": "iPhone",
         "memory": 0,
@@ -207784,9 +207784,22 @@
     "is_premium": false,
     "source": "webapp",
     "registered": "2026-11-24T13:12:31.807Z",
-    "last_seen": "2026-12-15T09:32:52.262Z",
-    "visit_count": 6,
+    "last_seen": "2026-12-17T08:34:26.576Z",
+    "visit_count": 7,
     "ips": [
+      {
+        "ip": "2a00:f503:260:2a81:bd7a:aca7:bfb7:c024",
+        "country": "LV",
+        "city": "Riga",
+        "region": "Riga",
+        "isp": "Bite Latvija    users",
+        "asn": 13194,
+        "lat": 56.91205,
+        "lon": 24.1858,
+        "first_seen": "2026-12-17T08:34:26.576Z",
+        "last_seen": "2026-12-17T08:34:26.576Z",
+        "visits": 1
+      },
       {
         "ip": "2a00:f503:160:1140:c4fa:ac5c:eac4:5c95",
         "country": "LV",
@@ -207841,6 +207854,42 @@
       }
     ],
     "visits": [
+      {
+        "timestamp": "2026-12-17T08:34:26.576Z",
+        "ip": "2a00:f503:260:2a81:bd7a:aca7:bfb7:c024",
+        "country": "LV",
+        "city": "Riga",
+        "region": "Riga",
+        "url": "https://paradiseminiapp.pages.dev/app",
+        "referrer": null,
+        "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148",
+        "device": "iPhone",
+        "browser": "unknown",
+        "browser_version": null,
+        "os": "iOS",
+        "os_version": "18.7",
+        "language": "en-GB",
+        "cf_ray": "a6b496b3ec62c5d3",
+        "screen": "440x956@3",
+        "tz_client": "Europe/Riga",
+        "color_depth": null,
+        "touch": 5,
+        "platform": "iPhone",
+        "memory": 0,
+        "cores": 4,
+        "connection": null,
+        "webgl_vendor": null,
+        "webgl_renderer": null,
+        "languages": [
+          "en-GB"
+        ],
+        "ua_platform": null,
+        "ua_platform_version": null,
+        "ua_architecture": null,
+        "ua_bitness": null,
+        "ua_model": null,
+        "ua_mobile": false
+      },
       {
         "timestamp": "2026-12-15T09:32:52.262Z",
         "ip": "2a00:f503:160:1140:c4fa:ac5c:eac4:5c95",
@@ -208081,7 +208130,7 @@
       "device": "iPhone",
       "browser": "unknown",
       "os": "iOS",
-      "updated_at": "2026-12-15T09:32:52.262Z"
+      "updated_at": "2026-12-17T08:34:26.576Z"
     },
     "device_keys": [
       "01ac3b9777dccc339c6957ed1e815021947f66e074fd0f7ae2b07868e303a771",
@@ -208094,8 +208143,8 @@
       "timezone": "Europe/Riga",
       "asn": 13194,
       "isp": "Bite Latvija    users",
-      "lat": 56.946,
-      "lon": 24.10589
+      "lat": 56.91205,
+      "lon": 24.1858
     }
   },
   "5156990940": {
