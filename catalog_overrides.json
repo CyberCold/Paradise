@@ -246,7 +246,7 @@
       ],
       "stock": "in",
       "badge": "new",
-      "hidden": false
+      "hidden": true
     },
     {
       "id": "moon30ml",
