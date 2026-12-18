@@ -19097,5 +19097,24 @@
     "username": "Аря🫠❤️",
     "status": "new",
     "date": "18.12.2026 12:53"
+  },
+  "#0915": {
+    "oid": "#0915",
+    "items": [
+      {
+        "pid": "elfbarbc45k",
+        "product_name": "ELFBAR BC 45k puffs",
+        "flavor": "Watermelon Ice",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел бы уточнить информацию по товару:\nELFBAR BC 45k puffs, вкус: Watermelon Ice, количество: 1",
+    "source_key": "1497974867:38213",
+    "source_chat_id": 1497974867,
+    "source_message_id": 38213,
+    "user_id": 1497974867,
+    "username": "okosov",
+    "status": "new",
+    "date": "18.12.2026 14:11"
   }
 }
