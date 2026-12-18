@@ -228205,5 +228205,16 @@
     ],
     "registered": "2026-12-18T20:50:22.357697",
     "last_seen": "2026-12-18T20:50:22.357697"
+  },
+  "1547189985": {
+    "id": 1547189985,
+    "first_name": "MrRezistors",
+    "username": "MrRezistors",
+    "source": "bot_start",
+    "sources": [
+      "bot_start"
+    ],
+    "registered": "2026-12-18T22:06:28.252911",
+    "last_seen": "2026-12-18T22:06:28.252911"
   }
 }
