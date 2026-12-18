@@ -19059,5 +19059,24 @@
     "username": "Howtokeepgoing.coM",
     "status": "new",
     "date": "17.12.2026 18:42"
+  },
+  "#0913": {
+    "oid": "#0913",
+    "items": [
+      {
+        "pid": "vozolnew",
+        "product_name": "Vozol",
+        "flavor": "Purple candy",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nVozol, вкус: Purple candy, количество: 1",
+    "source_key": "5704178591:38188",
+    "source_chat_id": 5704178591,
+    "source_message_id": 38188,
+    "user_id": 5704178591,
+    "username": "terumikami",
+    "status": "new",
+    "date": "18.12.2026 05:39"
   }
 }
