@@ -19135,5 +19135,30 @@
     "username": "Laskova_ja",
     "status": "new",
     "date": "18.12.2026 14:45"
+  },
+  "#0917": {
+    "oid": "#0917",
+    "items": [
+      {
+        "pid": "vozolnew",
+        "product_name": "Vozol",
+        "flavor": "не указан",
+        "qty": 1
+      },
+      {
+        "pid": "vozolnew",
+        "product_name": "Vozol",
+        "flavor": "не указан",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте можно заказать vozol blue cotton\nVozol watermelon bubble gum",
+    "source_key": "1867304968:38270",
+    "source_chat_id": 1867304968,
+    "source_message_id": 38270,
+    "user_id": 1867304968,
+    "username": "Nikita",
+    "status": "new",
+    "date": "18.12.2026 15:56"
   }
 }
