@@ -19236,5 +19236,30 @@
     "username": "диана",
     "status": "new",
     "date": "18.12.2026 19:28"
+  },
+  "#0922": {
+    "oid": "#0922",
+    "items": [
+      {
+        "pid": "vozolnew",
+        "product_name": "Vozol",
+        "flavor": "Love 777",
+        "qty": 1
+      },
+      {
+        "pid": "vozolnew",
+        "product_name": "Vozol",
+        "flavor": "Pineapple passion fruit lime",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nVozol, вкус: Love 777, количество: 1\nVozol, вкус: Pineapple passion fruit lime, количество: 1",
+    "source_key": "1380966145:38405",
+    "source_chat_id": 1380966145,
+    "source_message_id": 38405,
+    "user_id": 1380966145,
+    "username": "Виталий",
+    "status": "new",
+    "date": "18.12.2026 19:36"
   }
 }
