@@ -151004,7 +151004,7 @@
         "cf_ray": "a6bef6f2da6f5426",
         "screen": "385x833@3.75",
         "tz_client": "Europe/Riga",
-        "color_depth": null,
+        "color_depth": 0,
         "touch": 5,
         "platform": "Linux aarch64",
         "memory": 8,
@@ -204908,8 +204908,21 @@
     "username": "qqwerfa4",
     "language_code": "ru",
     "is_premium": false,
-    "visit_count": 6,
+    "visit_count": 7,
     "ips": [
+      {
+        "ip": "2a03:ec00:b97c:9fc9::bfe4:97a9",
+        "country": "LV",
+        "city": "Riga",
+        "region": "Riga",
+        "isp": "Latvijas Mobilais Telefons SIA",
+        "asn": 24921,
+        "lat": 56.946,
+        "lon": 24.10589,
+        "first_seen": "2026-12-18T15:29:10.090Z",
+        "last_seen": "2026-12-18T15:29:10.090Z",
+        "visits": 1
+      },
       {
         "ip": "2a03:ec00:b958:d230::cb8d:e455",
         "country": "LV",
@@ -204977,6 +204990,44 @@
       }
     ],
     "visits": [
+      {
+        "timestamp": "2026-12-18T15:29:10.090Z",
+        "ip": "2a03:ec00:b97c:9fc9::bfe4:97a9",
+        "country": "LV",
+        "city": "Riga",
+        "region": "Riga",
+        "url": "https://paradiseminiapp.pages.dev/app",
+        "referrer": null,
+        "user_agent": "Mozilla/5.0 (Linux; Android 15; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.107 Mobile Safari/537.36 Telegram-Android/12.10.6 (Xiaomi 2311DRK48G; Android 15; SDK 35; HIGH)",
+        "device": "Android Phone",
+        "browser": "Chrome",
+        "browser_version": "159.0.8154.107",
+        "os": "Android",
+        "os_version": "15",
+        "language": "ru",
+        "cf_ray": "a6bf3395ee465d64",
+        "screen": "407x904@3",
+        "tz_client": "Europe/Riga",
+        "color_depth": null,
+        "touch": 5,
+        "platform": "Linux aarch64",
+        "memory": 8,
+        "cores": 8,
+        "connection": "4g",
+        "webgl_vendor": null,
+        "webgl_renderer": null,
+        "languages": [
+          "ru",
+          "ru-RU",
+          "en-US"
+        ],
+        "ua_platform": null,
+        "ua_platform_version": null,
+        "ua_architecture": null,
+        "ua_bitness": null,
+        "ua_model": null,
+        "ua_mobile": false
+      },
       {
         "timestamp": "2026-12-01T23:28:55.341Z",
         "ip": "80.232.189.35",
@@ -205209,46 +205260,45 @@
       }
     ],
     "fingerprint": {
-      "screen": "1920x1080@1",
+      "screen": "407x904@3",
       "timezone": "Europe/Riga",
       "color_depth": 24,
-      "touch": 0,
-      "platform": "Win32",
-      "memory": 16,
-      "cores": 12,
+      "touch": 5,
+      "platform": "Linux aarch64",
+      "memory": 8,
+      "cores": 8,
       "connection": "4g",
-      "webgl_vendor": "Google Inc. (NVIDIA)",
-      "webgl_renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 (0x00002504) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "webgl_vendor": "ARM",
+      "webgl_renderer": "Mali-G615 MC6",
       "languages": [
         "ru",
-        "en",
-        "en-GB",
+        "ru-RU",
         "en-US"
       ],
-      "ua_platform": "Windows",
-      "ua_platform_version": "19.0.0",
-      "ua_architecture": "x86",
-      "ua_bitness": "64",
+      "ua_platform": "Android",
+      "ua_platform_version": null,
+      "ua_architecture": null,
+      "ua_bitness": null,
       "ua_model": null,
-      "ua_mobile": false,
-      "device": "Desktop",
-      "browser": "Edge",
-      "os": "Windows",
-      "updated_at": "2026-12-01T23:28:55.341Z"
+      "ua_mobile": true,
+      "device": "Android Phone",
+      "browser": "Chrome",
+      "os": "Android",
+      "updated_at": "2026-12-18T15:29:10.090Z"
     },
     "device_keys": [
-      "ca9ebeda2fdad8164c5efecb97380a5b86c55ebb50fdf4683f7148e33f74af57",
-      "d37c9d26c28a6b149033036f658a7c20ad33954e599a79e11a8f8d0525eb8b05",
       "cd04aa483eebe422cfaa8a7064e18de7410627b6227271d84f2ebba06bde0549",
-      "b89e552d0f95ed27809d613c14ca0c180e60fdbb016a27fa0793f9cd9a24f3fd"
+      "b89e552d0f95ed27809d613c14ca0c180e60fdbb016a27fa0793f9cd9a24f3fd",
+      "ca9ebeda2fdad8164c5efecb97380a5b86c55ebb50fdf4683f7148e33f74af57",
+      "d37c9d26c28a6b149033036f658a7c20ad33954e599a79e11a8f8d0525eb8b05"
     ],
     "geo": {
       "country": "LV",
       "city": "Riga",
       "region": "Riga",
       "timezone": "Europe/Riga",
-      "asn": 12578,
-      "isp": "LINK",
+      "asn": 24921,
+      "isp": "Latvijas Mobilais Telefons SIA",
       "lat": 56.946,
       "lon": 24.10589
     },
@@ -205259,7 +205309,7 @@
       "chat"
     ],
     "registered": "2026-11-10T01:50:32.699797",
-    "last_seen": "2026-12-01T23:28:55.341Z"
+    "last_seen": "2026-12-18T15:29:10.090Z"
   },
   "1662930612": {
     "id": 1662930612,
