@@ -19078,5 +19078,24 @@
     "username": "terumikami",
     "status": "new",
     "date": "18.12.2026 05:39"
+  },
+  "#0914": {
+    "oid": "#0914",
+    "items": [
+      {
+        "pid": "vozolnew",
+        "product_name": "Vozol",
+        "flavor": "Lavafire",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nVozol, вкус: Lavafire, количество: 1",
+    "source_key": "5175559473:38189",
+    "source_chat_id": 5175559473,
+    "source_message_id": 38189,
+    "user_id": 5175559473,
+    "username": "Аря🫠❤️",
+    "status": "new",
+    "date": "18.12.2026 12:53"
   }
 }
