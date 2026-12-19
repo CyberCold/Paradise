@@ -19299,5 +19299,24 @@
     "username": "No name",
     "status": "new",
     "date": "19.12.2026 07:58"
+  },
+  "#0925": {
+    "oid": "#0925",
+    "items": [
+      {
+        "pid": "dualextreme",
+        "product_name": "Dual Extreme",
+        "flavor": "Кислый лимон лайм",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nDual Extreme, вкус: Кислый лимон лайм, количество: 1",
+    "source_key": "973082265:38515",
+    "source_chat_id": 973082265,
+    "source_message_id": 38515,
+    "user_id": 973082265,
+    "username": "Даниил",
+    "status": "new",
+    "date": "19.12.2026 13:47"
   }
 }
