@@ -19318,5 +19318,24 @@
     "username": "Даниил",
     "status": "new",
     "date": "19.12.2026 13:47"
+  },
+  "#0926": {
+    "oid": "#0926",
+    "items": [
+      {
+        "pid": "bjorn20mg",
+        "product_name": "Bjorn",
+        "flavor": "Кислое яблоко",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nBjorn, вкус: Кислое яблоко, количество: 1",
+    "source_key": "5571733345:38550",
+    "source_chat_id": 5571733345,
+    "source_message_id": 38550,
+    "user_id": 5571733345,
+    "username": "Turik",
+    "status": "new",
+    "date": "19.12.2026 17:44"
   }
 }
