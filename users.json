@@ -228525,5 +228525,16 @@
     ],
     "registered": "2026-12-19T07:31:24.101448",
     "last_seen": "2026-12-19T07:31:24.101448"
+  },
+  "8623089261": {
+    "id": 8623089261,
+    "first_name": "YBN BeeKilla",
+    "username": "RealAssBlood",
+    "source": "bot_start",
+    "sources": [
+      "bot_start"
+    ],
+    "registered": "2026-12-19T11:24:40.244846",
+    "last_seen": "2026-12-19T11:24:40.244846"
   }
 }
