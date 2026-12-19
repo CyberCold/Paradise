@@ -16992,7 +16992,7 @@
       "webapp"
     ],
     "registered": "2026-05-27T11:37:40.588430",
-    "last_seen": "2026-12-19T18:45:09.927943"
+    "last_seen": "2026-12-19T22:26:13.573107"
   },
   "978673335": {
     "id": 978673335,
@@ -222425,7 +222425,7 @@
       "webapp"
     ],
     "registered": "2026-12-08T17:38:24.882497",
-    "last_seen": "2026-12-19T18:21:53.695442"
+    "last_seen": "2026-12-19T22:26:13.825629"
   },
   "1256464357": {
     "id": 1256464357,
@@ -223630,8 +223630,21 @@
     "first_name": "Svetlana",
     "language_code": "ru",
     "is_premium": false,
-    "visit_count": 2,
+    "visit_count": 3,
     "ips": [
+      {
+        "ip": "84.15.219.57",
+        "country": "LV",
+        "city": "Riga",
+        "region": "Riga",
+        "isp": "Bite Latvija",
+        "asn": 13194,
+        "lat": 56.946,
+        "lon": 24.1059,
+        "first_seen": "2026-12-19T20:26:48.635Z",
+        "last_seen": "2026-12-19T20:26:48.635Z",
+        "visits": 1
+      },
       {
         "ip": "2a00:f503:150:ef5d:8522:aca9:a835:521b",
         "country": "LV",
@@ -223647,6 +223660,44 @@
       }
     ],
     "visits": [
+      {
+        "timestamp": "2026-12-19T20:26:48.635Z",
+        "ip": "84.15.219.57",
+        "country": "LV",
+        "city": "Riga",
+        "region": "Riga",
+        "url": "https://paradiseminiapp.pages.dev/app",
+        "referrer": null,
+        "user_agent": "Mozilla/5.0 (Linux; Android 17; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.58 Mobile Safari/537.36 Telegram-Android/12.10.5 (Samsung SM-S948B; Android 17; SDK 37; HIGH)",
+        "device": "Android Phone",
+        "browser": "Chrome",
+        "browser_version": "159.0.8154.58",
+        "os": "Android",
+        "os_version": "17",
+        "language": "ru",
+        "cf_ray": "a6c924f5da8bcc2f",
+        "screen": "384x832@2.8125",
+        "tz_client": "Europe/Riga",
+        "color_depth": null,
+        "touch": 5,
+        "platform": "Linux aarch64",
+        "memory": 8,
+        "cores": 8,
+        "connection": "4g",
+        "webgl_vendor": null,
+        "webgl_renderer": null,
+        "languages": [
+          "ru",
+          "ru-RU",
+          "en-US"
+        ],
+        "ua_platform": null,
+        "ua_platform_version": null,
+        "ua_architecture": null,
+        "ua_bitness": null,
+        "ua_model": null,
+        "ua_mobile": false
+      },
       {
         "timestamp": "2026-12-09T15:33:17.287Z",
         "ip": "2a00:f503:150:ef5d:8522:aca9:a835:521b",
@@ -223734,6 +223785,7 @@
       "webgl_vendor": "Qualcomm",
       "webgl_renderer": "Adreno (TM) 840",
       "languages": [
+        "ru",
         "ru-RU",
         "en-US"
       ],
@@ -223746,10 +223798,11 @@
       "device": "Android Phone",
       "browser": "Chrome",
       "os": "Android",
-      "updated_at": "2026-12-09T15:33:17.287Z"
+      "updated_at": "2026-12-19T20:26:48.635Z"
     },
     "device_keys": [
       "dce53ac71fc3ae5c2979294c559e4e60ab974b370581586445be9c08e943bf94",
+      "e7e841fa875946425d410eb3395223dfae6b3068ac8d1a6ef74a31ccc1736f71",
       "516fc2b6d738922f5875e2d2a9f6dfbb694bf90e74ce3bdf91a1fa2764521ebb"
     ],
     "geo": {
@@ -223758,9 +223811,9 @@
       "region": "Riga",
       "timezone": "Europe/Riga",
       "asn": 13194,
-      "isp": "Bite Latvija    users",
+      "isp": "Bite Latvija",
       "lat": 56.946,
-      "lon": 24.10589
+      "lon": 24.1059
     },
     "source": "chat",
     "sources": [
@@ -223769,7 +223822,7 @@
       "webapp"
     ],
     "registered": "2026-12-09T15:48:58.536965",
-    "last_seen": "2026-12-09T15:33:17.287Z"
+    "last_seen": "2026-12-19T20:26:48.635Z"
   },
   "5216506678": {
     "id": 5216506678,
@@ -229255,7 +229308,7 @@
         "cf_ray": "a6c8eace78baa89f",
         "screen": "428x926@3",
         "tz_client": "Europe/Riga",
-        "color_depth": null,
+        "color_depth": 0,
         "touch": 5,
         "platform": "iPhone",
         "memory": 0,
