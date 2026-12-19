@@ -229034,10 +229034,11 @@
     "source": "bot_start",
     "sources": [
       "bot_start",
-      "webapp"
+      "webapp",
+      "chat"
     ],
     "registered": "2026-12-19T09:24:39.553Z",
-    "last_seen": "2026-12-19T12:52:47.562Z"
+    "last_seen": "2026-12-19T17:42:05.330905"
   },
   "879527273": {
     "id": 879527273,
