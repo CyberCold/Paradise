@@ -88349,7 +88349,7 @@
         "cf_ray": "a6c97f28ca2babf3",
         "screen": "412x892@2.625",
         "tz_client": "Europe/Riga",
-        "color_depth": null,
+        "color_depth": 0,
         "touch": 5,
         "platform": "Linux aarch64",
         "memory": 8,
@@ -201363,8 +201363,8 @@
     "is_premium": false,
     "source": "webapp",
     "registered": "2026-10-25T17:10:06.516Z",
-    "last_seen": "2026-12-17T15:34:10.035Z",
-    "visit_count": 47,
+    "last_seen": "2026-12-19T21:59:25.972Z",
+    "visit_count": 48,
     "ips": [
       {
         "ip": "2a00:808:110:ee59:2062:367b:cb18:5cc8",
@@ -201610,8 +201610,8 @@
         "lat": 56.946,
         "lon": 24.10589,
         "first_seen": "2026-11-01T11:27:15.051Z",
-        "last_seen": "2026-11-29T11:15:55.238Z",
-        "visits": 7
+        "last_seen": "2026-12-19T21:59:25.972Z",
+        "visits": 8
       },
       {
         "ip": "2a00:808:139:f964:4ca7:b7a3:608a:8799",
@@ -201628,6 +201628,42 @@
       }
     ],
     "visits": [
+      {
+        "timestamp": "2026-12-19T21:59:25.972Z",
+        "ip": "78.84.248.137",
+        "country": "LV",
+        "city": "Riga",
+        "region": "Riga",
+        "url": "https://paradiseminiapp.pages.dev/app",
+        "referrer": null,
+        "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148",
+        "device": "iPhone",
+        "browser": "unknown",
+        "browser_version": null,
+        "os": "iOS",
+        "os_version": "18.7",
+        "language": "ru",
+        "cf_ray": "a6c9aca33e6fe4ce",
+        "screen": "390x844@3",
+        "tz_client": "Europe/Riga",
+        "color_depth": null,
+        "touch": 5,
+        "platform": "iPhone",
+        "memory": 0,
+        "cores": 4,
+        "connection": null,
+        "webgl_vendor": null,
+        "webgl_renderer": null,
+        "languages": [
+          "ru"
+        ],
+        "ua_platform": null,
+        "ua_platform_version": null,
+        "ua_architecture": null,
+        "ua_bitness": null,
+        "ua_model": null,
+        "ua_mobile": false
+      },
       {
         "timestamp": "2026-12-17T15:34:10.035Z",
         "ip": "2a00:808:110:ee59:2062:367b:cb18:5cc8",
@@ -202671,42 +202707,6 @@
         "ua_bitness": null,
         "ua_model": null,
         "ua_mobile": false
-      },
-      {
-        "timestamp": "2026-11-09T14:02:55.713Z",
-        "ip": "2a00:808:10e:a308:494c:210d:4f0b:1ae6",
-        "country": "LV",
-        "city": "Riga",
-        "region": "Riga",
-        "url": "https://paradiseminiapp.pages.dev/app",
-        "referrer": null,
-        "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148",
-        "device": "iPhone",
-        "browser": "unknown",
-        "browser_version": null,
-        "os": "iOS",
-        "os_version": "18.7",
-        "language": "ru",
-        "cf_ray": "a57d5ba1ba28c7da",
-        "screen": "390x844@3",
-        "tz_client": "Europe/Riga",
-        "color_depth": 0,
-        "touch": 5,
-        "platform": "iPhone",
-        "memory": 0,
-        "cores": 4,
-        "connection": null,
-        "webgl_vendor": null,
-        "webgl_renderer": null,
-        "languages": [
-          "ru"
-        ],
-        "ua_platform": null,
-        "ua_platform_version": null,
-        "ua_architecture": null,
-        "ua_bitness": null,
-        "ua_model": null,
-        "ua_mobile": false
       }
     ],
     "fingerprint": {
@@ -202732,7 +202732,7 @@
       "device": "iPhone",
       "browser": "unknown",
       "os": "iOS",
-      "updated_at": "2026-12-17T15:34:10.035Z"
+      "updated_at": "2026-12-19T21:59:25.972Z"
     },
     "device_keys": [
       "e0dd9bc0d563b8064b3391d4bb4bf3a4420422ade9b5981973aecc99db19a3d8",
@@ -202744,10 +202744,10 @@
       "city": "Riga",
       "region": "Riga",
       "timezone": "Europe/Riga",
-      "asn": 1257,
-      "isp": "Tele2 Latvia",
-      "lat": 56.91205,
-      "lon": 24.1858
+      "asn": 12578,
+      "isp": "Address pool for LTC-HOME customers",
+      "lat": 56.946,
+      "lon": 24.10589
     }
   },
   "6887505650": {
