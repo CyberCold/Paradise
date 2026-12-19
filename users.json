@@ -228489,10 +228489,11 @@
     "source": "bot_start",
     "sources": [
       "bot_start",
-      "webapp"
+      "webapp",
+      "chat"
     ],
     "registered": "2026-12-18T22:06:28.252911",
-    "last_seen": "2026-12-19T08:05:52.855Z"
+    "last_seen": "2026-12-19T10:06:48.779110"
   },
   "5550615868": {
     "id": 5550615868,
