@@ -32023,7 +32023,7 @@
         "cf_ray": "a6c8226c3eb1e4d2",
         "screen": "360x780@3",
         "tz_client": "Europe/Riga",
-        "color_depth": null,
+        "color_depth": 0,
         "touch": 5,
         "platform": "Linux aarch64",
         "memory": 8,
@@ -68488,8 +68488,21 @@
     "username": "blooddbladee",
     "language_code": "ru",
     "is_premium": true,
-    "visit_count": 49,
+    "visit_count": 50,
     "ips": [
+      {
+        "ip": "2a00:f503:160:d7c:19a5:1470:3632:54e7",
+        "country": "LV",
+        "city": "Riga",
+        "region": "Riga",
+        "isp": "Bite Latvija    users",
+        "asn": 13194,
+        "lat": 56.946,
+        "lon": 24.10589,
+        "first_seen": "2026-12-19T17:31:14.500Z",
+        "last_seen": "2026-12-19T17:31:14.500Z",
+        "visits": 1
+      },
       {
         "ip": "2a00:f503:160:5adc:d0f3:9aa1:279b:eaa6",
         "country": "LV",
@@ -68736,22 +68749,45 @@
         "first_seen": "2026-10-11T14:18:43.850Z",
         "last_seen": "2026-10-11T14:18:43.850Z",
         "visits": 1
-      },
-      {
-        "ip": "2a00:f503:160:7cd7:7cc9:da04:94f1:a501",
-        "country": "LV",
-        "city": "Riga",
-        "region": "Riga",
-        "isp": "Bite Latvija    users",
-        "asn": 13194,
-        "lat": 56.946,
-        "lon": 24.10589,
-        "first_seen": "2026-10-07T16:46:14.330Z",
-        "last_seen": "2026-10-07T16:46:14.330Z",
-        "visits": 1
       }
     ],
     "visits": [
+      {
+        "timestamp": "2026-12-19T17:31:14.500Z",
+        "ip": "2a00:f503:160:d7c:19a5:1470:3632:54e7",
+        "country": "LV",
+        "city": "Riga",
+        "region": "Riga",
+        "url": "https://paradiseminiapp.pages.dev/app",
+        "referrer": null,
+        "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148",
+        "device": "iPhone",
+        "browser": "unknown",
+        "browser_version": null,
+        "os": "iOS",
+        "os_version": "18.7",
+        "language": "en-GB",
+        "cf_ray": "a6c823c67924cc37",
+        "screen": "402x874@3",
+        "tz_client": "Europe/Riga",
+        "color_depth": null,
+        "touch": 5,
+        "platform": "iPhone",
+        "memory": 0,
+        "cores": 4,
+        "connection": null,
+        "webgl_vendor": null,
+        "webgl_renderer": null,
+        "languages": [
+          "en-GB"
+        ],
+        "ua_platform": null,
+        "ua_platform_version": null,
+        "ua_architecture": null,
+        "ua_bitness": null,
+        "ua_model": null,
+        "ua_mobile": false
+      },
       {
         "timestamp": "2026-12-02T10:58:51.772Z",
         "ip": "2a00:f503:160:5adc:d0f3:9aa1:279b:eaa6",
@@ -69795,42 +69831,6 @@
         "ua_bitness": null,
         "ua_model": null,
         "ua_mobile": false
-      },
-      {
-        "timestamp": "2026-10-01T06:33:16.927Z",
-        "ip": "2a03:ec00:b191:f6f6:6cc1:34e4:5970:2c1b",
-        "country": "LV",
-        "city": "Riga",
-        "region": "Riga",
-        "url": "https://paradiseminiapp.pages.dev/app",
-        "referrer": null,
-        "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148",
-        "device": "iPhone",
-        "browser": "unknown",
-        "browser_version": null,
-        "os": "iOS",
-        "os_version": "18.7",
-        "language": "en-GB",
-        "cf_ray": "a4396f58b8efe4d4",
-        "screen": "402x874@3",
-        "tz_client": "Europe/Riga",
-        "color_depth": 0,
-        "touch": 5,
-        "platform": "iPhone",
-        "memory": 0,
-        "cores": 4,
-        "connection": null,
-        "webgl_vendor": null,
-        "webgl_renderer": null,
-        "languages": [
-          "en-GB"
-        ],
-        "ua_platform": null,
-        "ua_platform_version": null,
-        "ua_architecture": null,
-        "ua_bitness": null,
-        "ua_model": null,
-        "ua_mobile": false
       }
     ],
     "fingerprint": {
@@ -69856,7 +69856,7 @@
       "device": "iPhone",
       "browser": "unknown",
       "os": "iOS",
-      "updated_at": "2026-12-02T10:58:51.772Z"
+      "updated_at": "2026-12-19T17:31:14.500Z"
     },
     "geo": {
       "country": "LV",
@@ -69880,7 +69880,7 @@
       "webapp"
     ],
     "registered": "2026-05-27T12:19:09.893223",
-    "last_seen": "2026-12-02T10:58:51.772Z"
+    "last_seen": "2026-12-19T17:31:14.500Z"
   },
   "5187563254": {
     "id": 5187563254,
