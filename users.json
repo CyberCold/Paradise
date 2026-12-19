@@ -77208,10 +77208,11 @@
     "username": "mariiagr9416",
     "source": "bot_start",
     "sources": [
-      "bot_start"
+      "bot_start",
+      "chat"
     ],
     "registered": "2026-06-02T10:33:12.715957",
-    "last_seen": "2026-06-02T10:35:52.002629"
+    "last_seen": "2026-12-19T17:49:56.223509"
   },
   "5343367585": {
     "id": 5343367585,
