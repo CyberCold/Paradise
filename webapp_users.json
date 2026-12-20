@@ -98627,7 +98627,7 @@
         "cf_ray": "a6cfac24ba2cc7eb",
         "screen": "384x854@2.8125",
         "tz_client": "Europe/Riga",
-        "color_depth": null,
+        "color_depth": 0,
         "touch": 5,
         "platform": "Linux aarch64",
         "memory": 4,
@@ -173289,8 +173289,8 @@
     "is_premium": false,
     "source": "webapp",
     "registered": "2026-08-09T10:55:11.724Z",
-    "last_seen": "2026-12-20T15:24:40.293Z",
-    "visit_count": 35,
+    "last_seen": "2026-12-20T15:52:36.968Z",
+    "visit_count": 36,
     "ips": [
       {
         "ip": "2a00:f503:151:262a:cc38:3cc0:5131:6ab0",
@@ -173302,8 +173302,8 @@
         "lat": 56.946,
         "lon": 24.10589,
         "first_seen": "2026-12-20T15:23:49.001Z",
-        "last_seen": "2026-12-20T15:24:40.293Z",
-        "visits": 2
+        "last_seen": "2026-12-20T15:52:36.968Z",
+        "visits": 3
       },
       {
         "ip": "2a00:f503:251:1ed0:5ced:444a:db27:665b",
@@ -173476,6 +173476,44 @@
       }
     ],
     "visits": [
+      {
+        "timestamp": "2026-12-20T15:52:36.968Z",
+        "ip": "2a00:f503:151:262a:cc38:3cc0:5131:6ab0",
+        "country": "LV",
+        "city": "Riga",
+        "region": "Riga",
+        "url": "https://paradiseminiapp.pages.dev/app",
+        "referrer": null,
+        "user_agent": "Mozilla/5.0 (Linux; Android 12; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.107 Mobile Safari/537.36 Telegram-Android/13.1.1 (Xiaomi M2007J20CG; Android 12; SDK 31; AVERAGE)",
+        "device": "Android Phone",
+        "browser": "Chrome",
+        "browser_version": "159.0.8154.107",
+        "os": "Android",
+        "os_version": "12",
+        "language": "ru",
+        "cf_ray": "a6cfd0aef8d90429",
+        "screen": "393x873@2.75",
+        "tz_client": "Europe/Riga",
+        "color_depth": null,
+        "touch": 5,
+        "platform": "Linux aarch64",
+        "memory": 4,
+        "cores": 8,
+        "connection": "4g",
+        "webgl_vendor": null,
+        "webgl_renderer": null,
+        "languages": [
+          "ru",
+          "ru-RU",
+          "en-US"
+        ],
+        "ua_platform": null,
+        "ua_platform_version": null,
+        "ua_architecture": null,
+        "ua_bitness": null,
+        "ua_model": null,
+        "ua_mobile": false
+      },
       {
         "timestamp": "2026-12-20T15:24:40.293Z",
         "ip": "2a00:f503:151:262a:cc38:3cc0:5131:6ab0",
@@ -174576,44 +174614,6 @@
         "ua_bitness": null,
         "ua_model": null,
         "ua_mobile": false
-      },
-      {
-        "timestamp": "2026-08-25T13:42:02.057Z",
-        "ip": "2a00:f503:150:3c6b:3ccb:12ab:b4db:87b7",
-        "country": "LV",
-        "city": "Riga",
-        "region": "Riga",
-        "url": "https://paradiseminiapp.pages.dev/app",
-        "referrer": null,
-        "user_agent": "Mozilla/5.0 (Linux; Android 12; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.85 Mobile Safari/537.36 Telegram-Android/12.9.2 (Xiaomi M2007J20CG; Android 12; SDK 31; AVERAGE)",
-        "device": "Android Phone",
-        "browser": "Chrome",
-        "browser_version": "151.0.7922.85",
-        "os": "Android",
-        "os_version": "12",
-        "language": "ru",
-        "cf_ray": "a30b0486aa1bcc33",
-        "screen": "393x873@2.75",
-        "tz_client": "Europe/Riga",
-        "color_depth": 0,
-        "touch": 5,
-        "platform": "Linux aarch64",
-        "memory": 4,
-        "cores": 8,
-        "connection": "4g",
-        "webgl_vendor": null,
-        "webgl_renderer": null,
-        "languages": [
-          "ru",
-          "ru-RU",
-          "en-US"
-        ],
-        "ua_platform": null,
-        "ua_platform_version": null,
-        "ua_architecture": null,
-        "ua_bitness": null,
-        "ua_model": null,
-        "ua_mobile": false
       }
     ],
     "fingerprint": {
@@ -174625,8 +174625,8 @@
       "memory": 4,
       "cores": 8,
       "connection": "4g",
-      "webgl_vendor": "Google Inc. (Qualcomm)",
-      "webgl_renderer": "ANGLE (Qualcomm, Adreno (TM) 618, OpenGL ES 3.2)",
+      "webgl_vendor": "Qualcomm",
+      "webgl_renderer": "Adreno (TM) 618",
       "languages": [
         "ru",
         "ru-RU",
@@ -174641,12 +174641,12 @@
       "device": "Android Phone",
       "browser": "Chrome",
       "os": "Android",
-      "updated_at": "2026-12-20T15:24:40.293Z"
+      "updated_at": "2026-12-20T15:52:36.968Z"
     },
     "device_keys": [
       "57631d96ba2a0adab448cd02fa91f3873d7d7075c36e659b3ce3a6895c5b6821",
-      "6818414ca60f7772f9173ffc355e8d286a99d1a0c1024d3464b6c124f0464ebd",
       "b7174f21a73e7d59795055a3d7928dbac50dc4dc0160d290ab9ff3badc81b10d",
+      "6818414ca60f7772f9173ffc355e8d286a99d1a0c1024d3464b6c124f0464ebd",
       "1d4b1bb79246c0450b2b994e296416b81934d9b8d0702ebaad5e8443fe49b9e9"
     ],
     "geo": {
