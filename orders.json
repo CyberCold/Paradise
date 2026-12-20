@@ -19413,5 +19413,24 @@
     "username": "Максим",
     "status": "new",
     "date": "20.12.2026 13:58"
+  },
+  "#0931": {
+    "oid": "#0931",
+    "items": [
+      {
+        "pid": "dualextreme",
+        "product_name": "Dual Extreme",
+        "flavor": "Лимон Холс.",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Привет. Хочу жижку взять Dual Extreme, вкус: Лимон Холс.",
+    "source_key": "1243391170:38794",
+    "source_chat_id": 1243391170,
+    "source_message_id": 38794,
+    "user_id": 1243391170,
+    "username": "МАРС🔞Н",
+    "status": "new",
+    "date": "20.12.2026 15:05"
   }
 }
