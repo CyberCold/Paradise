@@ -145,11 +145,13 @@
       "price": "20€",
       "image": "https://i.postimg.cc/hPn2KzV5/F0C6525B-86A8-4006-A782-5B008E394DDA.png",
       "flavors": [
-        "Blue Razz Ice"
+        "Sour Apple B-POP",
+        "Sour Gush",
+        "White Gummy"
       ],
       "stock": "in",
       "badge": "new",
-      "hidden": true
+      "hidden": false
     },
     {
       "id": "vozolmagic500000",
