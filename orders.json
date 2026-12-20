@@ -19451,5 +19451,24 @@
     "username": "Тина🍷💸",
     "status": "new",
     "date": "20.12.2026 15:58"
+  },
+  "#0933": {
+    "oid": "#0933",
+    "items": [
+      {
+        "pid": "vozolnew",
+        "product_name": "Vozol",
+        "flavor": "Love 777",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nVozol, вкус: Love 777, количество: 1",
+    "source_key": "7054710004:38827",
+    "source_chat_id": 7054710004,
+    "source_message_id": 38827,
+    "user_id": 7054710004,
+    "username": "wrath",
+    "status": "new",
+    "date": "20.12.2026 16:55"
   }
 }
