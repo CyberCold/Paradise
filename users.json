@@ -217119,10 +217119,11 @@
     "source": "bot_start",
     "sources": [
       "bot_start",
-      "webapp"
+      "webapp",
+      "chat"
     ],
     "registered": "2026-11-24T13:12:31.807Z",
-    "last_seen": "2026-12-19T17:42:34.668Z"
+    "last_seen": "2026-12-20T16:55:53.612308"
   },
   "8836814324": {
     "id": 8836814324,
