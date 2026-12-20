@@ -161,11 +161,16 @@
       "price": "20€",
       "image": "https://i.postimg.cc/BQbRYqQV/D8289CB9-A48C-41B3-A2D1-715BD529CB35.png",
       "flavors": [
-        "Blue Razz Ice"
+        "Vzbull",
+        "Watermelon bubblegum",
+        "Chery strazz",
+        "Cherry cola",
+        "Blue razz ice",
+        "Grape ice"
       ],
       "stock": "in",
       "badge": "new",
-      "hidden": true
+      "hidden": false
     },
     {
       "id": "yami",
