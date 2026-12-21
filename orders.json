@@ -19660,5 +19660,24 @@
     "username": "Valerij",
     "status": "new",
     "date": "21.12.2026 16:15"
+  },
+  "#0944": {
+    "oid": "#0944",
+    "items": [
+      {
+        "pid": "dualextreme",
+        "product_name": "Dual Extreme",
+        "flavor": "Кислые цитрусы",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nDual Extreme, вкус: Кислые цитрусы, количество: 1",
+    "source_key": "6347638514:39162",
+    "source_chat_id": 6347638514,
+    "source_message_id": 39162,
+    "user_id": 6347638514,
+    "username": "Кристофер",
+    "status": "new",
+    "date": "21.12.2026 16:23"
   }
 }
