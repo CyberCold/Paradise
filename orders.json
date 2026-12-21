@@ -19742,5 +19742,30 @@
     "username": "Yesn't",
     "status": "new",
     "date": "21.12.2026 17:15"
+  },
+  "#0948": {
+    "oid": "#0948",
+    "items": [
+      {
+        "pid": "vozolnew",
+        "product_name": "Vozol",
+        "flavor": "Strawberry kiwi",
+        "qty": 1
+      },
+      {
+        "pid": "vozolnew",
+        "product_name": "Vozol",
+        "flavor": "Lavafire",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nVozol, вкус: Strawberry kiwi, количество: 1\nVozol, вкус: Lavafire, количество: 1",
+    "source_key": "716818681:39263",
+    "source_chat_id": 716818681,
+    "source_message_id": 39263,
+    "user_id": 716818681,
+    "username": "Анджей",
+    "status": "new",
+    "date": "21.12.2026 17:48"
   }
 }
