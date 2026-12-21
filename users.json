@@ -232204,5 +232204,16 @@
     ],
     "registered": "2026-12-20T22:04:05.617Z",
     "last_seen": "2026-12-21T11:41:54.321423"
+  },
+  "2123401609": {
+    "id": 2123401609,
+    "first_name": "##",
+    "username": "ari100kraat",
+    "source": "bot_start",
+    "sources": [
+      "bot_start"
+    ],
+    "registered": "2026-12-21T19:22:54.938135",
+    "last_seen": "2026-12-21T19:22:54.938135"
   }
 }
