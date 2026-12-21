@@ -232789,9 +232789,10 @@
     "source": "bot_start",
     "sources": [
       "bot_start",
-      "webapp"
+      "webapp",
+      "chat"
     ],
     "registered": "2026-12-21T19:32:15.442580",
-    "last_seen": "2026-12-21T21:32:38.213Z"
+    "last_seen": "2026-12-21T23:34:19.821757"
   }
 }
