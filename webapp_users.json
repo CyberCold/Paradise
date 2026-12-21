@@ -141862,7 +141862,7 @@
         "cf_ray": "a6d7be8deec4a863",
         "screen": "376x835@3.25",
         "tz_client": "Europe/Riga",
-        "color_depth": null,
+        "color_depth": 0,
         "touch": 5,
         "platform": "Linux aarch64",
         "memory": 8,
@@ -217787,6 +217787,112 @@
       "isp": "BALTCOM Broadband Customers",
       "lat": 56.946,
       "lon": 24.10589
+    }
+  },
+  "8445069163": {
+    "id": 8445069163,
+    "first_name": "Дмитрий",
+    "last_name": "",
+    "username": "flndqq44",
+    "language_code": "ru",
+    "is_premium": false,
+    "source": "webapp",
+    "registered": "2026-12-21T15:10:40.096Z",
+    "last_seen": "2026-12-21T15:10:40.096Z",
+    "visit_count": 1,
+    "ips": [
+      {
+        "ip": "2a03:ec00:b989:e397:de95:f9d2:eae8:c3c0",
+        "country": "LV",
+        "city": "Kaive",
+        "region": "Tukums Municipality",
+        "isp": "Latvijas Mobilais Telefons SIA",
+        "asn": 24921,
+        "lat": 57.06037,
+        "lon": 23.02823,
+        "first_seen": "2026-12-21T15:10:40.096Z",
+        "last_seen": "2026-12-21T15:10:40.096Z",
+        "visits": 1
+      }
+    ],
+    "visits": [
+      {
+        "timestamp": "2026-12-21T15:10:40.096Z",
+        "ip": "2a03:ec00:b989:e397:de95:f9d2:eae8:c3c0",
+        "country": "LV",
+        "city": "Kaive",
+        "region": "Tukums Municipality",
+        "url": "https://paradiseminiapp.pages.dev/app",
+        "referrer": null,
+        "user_agent": "Mozilla/5.0 (Linux; Android 14; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.107 Mobile Safari/537.36 Telegram-Android/13.4.6 (Xiaomi 24094RAD4G; Android 14; SDK 34; HIGH)",
+        "device": "Android Phone",
+        "browser": "Chrome",
+        "browser_version": "159.0.8154.107",
+        "os": "Android",
+        "os_version": "14",
+        "language": "ru-RU",
+        "cf_ray": "a6d7d09c8a58e4d3",
+        "screen": "384x854@2.8125",
+        "tz_client": "Europe/Riga",
+        "color_depth": null,
+        "touch": 5,
+        "platform": "Linux aarch64",
+        "memory": 4,
+        "cores": 8,
+        "connection": "4g",
+        "webgl_vendor": null,
+        "webgl_renderer": null,
+        "languages": [
+          "ru-RU",
+          "en-US"
+        ],
+        "ua_platform": null,
+        "ua_platform_version": null,
+        "ua_architecture": null,
+        "ua_bitness": null,
+        "ua_model": null,
+        "ua_mobile": false
+      }
+    ],
+    "fingerprint": {
+      "screen": "384x854@2.8125",
+      "timezone": "Europe/Riga",
+      "color_depth": 24,
+      "touch": 5,
+      "platform": "Linux aarch64",
+      "memory": 4,
+      "cores": 8,
+      "connection": "4g",
+      "webgl_vendor": "Google Inc. (Imagination Technologies)",
+      "webgl_renderer": "ANGLE (Imagination Technologies, PowerVR SGX Maca, OpenGL ES 3.2)",
+      "languages": [
+        "ru-RU",
+        "en-US"
+      ],
+      "ua_platform": "Android",
+      "ua_platform_version": null,
+      "ua_architecture": null,
+      "ua_bitness": null,
+      "ua_model": null,
+      "ua_mobile": true,
+      "device": "Android Phone",
+      "browser": "Chrome",
+      "os": "Android",
+      "updated_at": "2026-12-21T15:10:40.096Z"
+    },
+    "device_keys": [
+      "81993232107915931037a0a92ddf177b3694901c965fd4950e8c2691e83fe242",
+      "0747449a023b5dce9e3b55a39954f6b0d5098d8ce90ff5738328761df1720e6f"
+    ],
+    "geo": {
+      "country": "LV",
+      "city": "Kaive",
+      "region": "Tukums Municipality",
+      "timezone": "Europe/Riga",
+      "asn": 24921,
+      "isp": "Latvijas Mobilais Telefons SIA",
+      "lat": 57.06037,
+      "lon": 23.02823
     }
   }
 }
