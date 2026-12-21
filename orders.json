@@ -19767,5 +19767,24 @@
     "username": "Анджей",
     "status": "new",
     "date": "21.12.2026 17:48"
+  },
+  "#0949": {
+    "oid": "#0949",
+    "items": [
+      {
+        "pid": "vozolnew",
+        "product_name": "Vozol",
+        "flavor": "Kiwi passion fruit guava",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nVozol, вкус: Kiwi passion fruit guava, количество: 1",
+    "source_key": "5923754131:39288",
+    "source_chat_id": 5923754131,
+    "source_message_id": 39288,
+    "user_id": 5923754131,
+    "username": "ariana",
+    "status": "new",
+    "date": "21.12.2026 18:57"
   }
 }
