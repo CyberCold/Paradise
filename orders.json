@@ -19698,5 +19698,30 @@
     "username": "ゼロツー𒉭",
     "status": "new",
     "date": "21.12.2026 16:47"
+  },
+  "#0946": {
+    "oid": "#0946",
+    "items": [
+      {
+        "pid": "vozolmagic500000",
+        "product_name": "Vozol Magic 50000",
+        "flavor": "Cherry cola",
+        "qty": 1
+      },
+      {
+        "pid": "vozolnew",
+        "product_name": "Vozol",
+        "flavor": "Watermelon bubble gum",
+        "qty": 3
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nVozol Magic 50000, вкус: Cherry cola, количество: 1\nVozol, вкус: Watermelon bubble gum, количество: 3",
+    "source_key": "8202961738:39232",
+    "source_chat_id": 8202961738,
+    "source_message_id": 39232,
+    "user_id": 8202961738,
+    "username": "Portul",
+    "status": "new",
+    "date": "21.12.2026 17:07"
   }
 }
