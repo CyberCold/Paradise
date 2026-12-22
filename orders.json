@@ -19824,5 +19824,24 @@
     "username": ".",
     "status": "new",
     "date": "22.12.2026 06:24"
+  },
+  "#0952": {
+    "oid": "#0952",
+    "items": [
+      {
+        "pid": "dojo",
+        "product_name": "Dojo Sphere X",
+        "flavor": "White Gummy",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nDojo Sphere X, вкус: White Gummy, количество: 1\nможно купить утром до 12?",
+    "source_key": "7582173672:39379",
+    "source_chat_id": 7582173672,
+    "source_message_id": 39379,
+    "user_id": 7582173672,
+    "username": ".",
+    "status": "new",
+    "date": "22.12.2026 07:07"
   }
 }
