@@ -19937,5 +19937,42 @@
     "username": "Тина🍷💸",
     "status": "new",
     "date": "22.12.2026 14:50"
+  },
+  "#0957": {
+    "oid": "#0957",
+    "items": [
+      {
+        "pid": "vozolnew",
+        "product_name": "Vozol",
+        "flavor": "Cherry cola",
+        "qty": 1
+      },
+      {
+        "pid": "vozolnew",
+        "product_name": "Vozol",
+        "flavor": "Kiwi passion fruit guava",
+        "qty": 1
+      },
+      {
+        "pid": "vozolnew",
+        "product_name": "Vozol",
+        "flavor": "Blue raspberry",
+        "qty": 1
+      },
+      {
+        "pid": "vozolnew",
+        "product_name": "Vozol",
+        "flavor": "Blueberry watermelon",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nVozol, вкус: Cherry cola, количество: 1\nVozol, вкус: Kiwi passion fruit guava, количество: 1\nVozol, вкус: Blue raspberry, количество: 1\nVozol, вкус: Blueberry watermelon, количество: 1",
+    "source_key": "260688351:39442",
+    "source_chat_id": 260688351,
+    "source_message_id": 39442,
+    "user_id": 260688351,
+    "username": "Айвар",
+    "status": "new",
+    "date": "22.12.2026 15:12"
   }
 }
