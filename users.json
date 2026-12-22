@@ -223133,10 +223133,11 @@
     "username": "Anatoljevna_a",
     "source": "chat",
     "sources": [
-      "chat"
+      "chat",
+      "bot_start"
     ],
     "registered": "2026-11-30T17:30:10.459093",
-    "last_seen": "2026-11-30T17:30:10.459093"
+    "last_seen": "2026-12-22T15:48:50.932563"
   },
   "7724096355": {
     "id": 7724096355,
