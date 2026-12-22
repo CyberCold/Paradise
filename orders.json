@@ -19880,5 +19880,24 @@
     "username": "Айвар",
     "status": "new",
     "date": "22.12.2026 11:50"
+  },
+  "#0954": {
+    "oid": "#0954",
+    "items": [
+      {
+        "pid": "vozolnew",
+        "product_name": "Vozol",
+        "flavor": "Frozen grape soda",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nVozol, вкус: Frozen grape soda, количество: 1",
+    "source_key": "5281843803:39399",
+    "source_chat_id": 5281843803,
+    "source_message_id": 39399,
+    "user_id": 5281843803,
+    "username": "v1rzon",
+    "status": "new",
+    "date": "22.12.2026 14:01"
   }
 }
