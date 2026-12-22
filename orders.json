@@ -19843,5 +19843,42 @@
     "username": ".",
     "status": "new",
     "date": "22.12.2026 07:07"
+  },
+  "#0953": {
+    "oid": "#0953",
+    "items": [
+      {
+        "pid": "vozolnew",
+        "product_name": "Vozol",
+        "flavor": "Cherry cola",
+        "qty": 1
+      },
+      {
+        "pid": "vozolnew",
+        "product_name": "Vozol",
+        "flavor": "Strawberry kiwi",
+        "qty": 1
+      },
+      {
+        "pid": "bjorn20mg",
+        "product_name": "Bjorn",
+        "flavor": "Энергетик",
+        "qty": 1
+      },
+      {
+        "pid": "bjorn20mg",
+        "product_name": "Bjorn",
+        "flavor": "Кислая черника и малина",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nVozol, вкус: Cherry cola, количество: 1\nVozol, вкус: Strawberry kiwi, количество: 1\nBjorn, вкус: Энергетик, количество: 1\nBjorn, вкус: Кислая черника и малина, количество: 1",
+    "source_key": "260688351:39391",
+    "source_chat_id": 260688351,
+    "source_message_id": 39391,
+    "user_id": 260688351,
+    "username": "Айвар",
+    "status": "new",
+    "date": "22.12.2026 11:50"
   }
 }
