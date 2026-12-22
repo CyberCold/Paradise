@@ -50733,7 +50733,7 @@
         "cf_ray": "a6e2218e7df0cc2d",
         "screen": "402x874@3",
         "tz_client": "Europe/Riga",
-        "color_depth": null,
+        "color_depth": 0,
         "touch": 5,
         "platform": "iPhone",
         "memory": 0,
@@ -128746,9 +128746,22 @@
     "is_premium": false,
     "source": "webapp",
     "registered": "2026-08-04T17:41:52.866Z",
-    "last_seen": "2026-08-04T17:43:24.270Z",
-    "visit_count": 3,
+    "last_seen": "2026-12-22T22:55:54.809Z",
+    "visit_count": 4,
     "ips": [
+      {
+        "ip": "78.84.39.215",
+        "country": "LV",
+        "city": "Riga",
+        "region": "Riga",
+        "isp": "Address pool for LTC-HOME customers",
+        "asn": 12578,
+        "lat": 56.946,
+        "lon": 24.1059,
+        "first_seen": "2026-12-22T22:55:54.809Z",
+        "last_seen": "2026-12-22T22:55:54.809Z",
+        "visits": 1
+      },
       {
         "ip": "84.15.216.167",
         "country": "LV",
@@ -128764,6 +128777,45 @@
       }
     ],
     "visits": [
+      {
+        "timestamp": "2026-12-22T22:55:54.809Z",
+        "ip": "78.84.39.215",
+        "country": "LV",
+        "city": "Riga",
+        "region": "Riga",
+        "url": "https://paradiseminiapp.pages.dev/app",
+        "referrer": null,
+        "user_agent": "Mozilla/5.0 (Linux; Android 16; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.107 Mobile Safari/537.36 Telegram-Android/13.4.4 (Samsung SM-S926B; Android 16; SDK 36; HIGH)",
+        "device": "Android Phone",
+        "browser": "Chrome",
+        "browser_version": "159.0.8154.107",
+        "os": "Android",
+        "os_version": "16",
+        "language": "en-GB",
+        "cf_ray": "a6e2b77f6bdda878",
+        "screen": "384x832@2.8125",
+        "tz_client": "Europe/Riga",
+        "color_depth": null,
+        "touch": 5,
+        "platform": "Linux aarch64",
+        "memory": 8,
+        "cores": 10,
+        "connection": "4g",
+        "webgl_vendor": null,
+        "webgl_renderer": null,
+        "languages": [
+          "en-GB",
+          "ru-RU",
+          "lv-LV",
+          "en-US"
+        ],
+        "ua_platform": null,
+        "ua_platform_version": null,
+        "ua_architecture": null,
+        "ua_bitness": null,
+        "ua_model": null,
+        "ua_mobile": false
+      },
       {
         "timestamp": "2026-08-04T17:43:24.270Z",
         "ip": "84.15.216.167",
@@ -128897,7 +128949,6 @@
       "webgl_vendor": "Samsung Electronics Co., Ltd.",
       "webgl_renderer": "ANGLE ((Samsung Xclipse 940) on Vulkan 1.3.279)",
       "languages": [
-        "en",
         "en-GB",
         "ru-RU",
         "lv-LV",
@@ -128912,10 +128963,11 @@
       "device": "Android Phone",
       "browser": "Chrome",
       "os": "Android",
-      "updated_at": "2026-08-04T17:43:24.270Z"
+      "updated_at": "2026-12-22T22:55:54.809Z"
     },
     "device_keys": [
       "9c0a06c8df750ff4d21218c6364929bf6df18c5b8234559d9273c5e6d782e7a9",
+      "4279b2ff7c61d28d400c735c0c9789394fb4c2233ca3842e3e08687f2f224b3e",
       "16517b8b4e2ac1d12412ffb32401fa1bf1d5cedf1dcb9448f7238a139f4d0805"
     ],
     "geo": {
@@ -128923,8 +128975,8 @@
       "city": "Riga",
       "region": "Riga",
       "timezone": "Europe/Riga",
-      "asn": 13194,
-      "isp": "Bite Latvija",
+      "asn": 12578,
+      "isp": "Address pool for LTC-HOME customers",
       "lat": 56.946,
       "lon": 24.1059
     }
