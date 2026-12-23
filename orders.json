@@ -20175,5 +20175,30 @@
     "username": "Эвелина",
     "status": "new",
     "date": "23.12.2026 17:49"
+  },
+  "#0967": {
+    "oid": "#0967",
+    "items": [
+      {
+        "pid": "vozolnew",
+        "product_name": "Vozol",
+        "flavor": "Strawberry watermelon",
+        "qty": 1
+      },
+      {
+        "pid": "vozolnew",
+        "product_name": "Vozol",
+        "flavor": "Cherry lemon peach",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nVozol, вкус: Strawberry watermelon, количество: 1\nVozol, вкус: Cherry lemon peach, количество: 1",
+    "source_key": "1380966145:39781",
+    "source_chat_id": 1380966145,
+    "source_message_id": 39781,
+    "user_id": 1380966145,
+    "username": "Виталий",
+    "status": "new",
+    "date": "23.12.2026 18:39"
   }
 }
