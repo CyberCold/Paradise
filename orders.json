@@ -20100,5 +20100,42 @@
     "username": "⛔️ُ εвяσσđ̉ • ͚ ∞",
     "status": "new",
     "date": "23.12.2026 12:50"
+  },
+  "#0964": {
+    "oid": "#0964",
+    "items": [
+      {
+        "pid": "bjorn20mg",
+        "product_name": "Bjorn",
+        "flavor": "Ледяная клубника личи",
+        "qty": 1
+      },
+      {
+        "pid": "bjorn20mg",
+        "product_name": "Bjorn",
+        "flavor": "Яблоко персик",
+        "qty": 1
+      },
+      {
+        "pid": "dualextreme",
+        "product_name": "Dual Extreme",
+        "flavor": "Кислые цитрусы",
+        "qty": 1
+      },
+      {
+        "pid": "dualextreme",
+        "product_name": "Dual Extreme",
+        "flavor": "Арбуз Холс",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nBjorn, вкус: Ледяная клубника личи, количество: 1\nBjorn, вкус: Яблоко персик, количество: 1\nDual Extreme, вкус: Кислые цитрусы, количество: 1\nDual Extreme, вкус: Арбуз Холс, количество: 1",
+    "source_key": "7872473935:39610",
+    "source_chat_id": 7872473935,
+    "source_message_id": 39610,
+    "user_id": 7872473935,
+    "username": "Artur🪽🌛",
+    "status": "new",
+    "date": "23.12.2026 12:58"
   }
 }
