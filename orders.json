@@ -20062,5 +20062,24 @@
     "username": "Erik",
     "status": "new",
     "date": "23.12.2026 08:58"
+  },
+  "#0962": {
+    "oid": "#0962",
+    "items": [
+      {
+        "pid": "vozolnew",
+        "product_name": "Vozol",
+        "flavor": "Blue cotton candy",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте можно заказать жыжу вкус Blue cotton candy и вы сможете привисти до 14:00 я скину метку или сегодня не бесплатно доставка",
+    "source_key": "9158833773:39520",
+    "source_chat_id": 9158833773,
+    "source_message_id": 39520,
+    "user_id": 9158833773,
+    "username": "Deniss_$",
+    "status": "new",
+    "date": "23.12.2026 10:30"
   }
 }
