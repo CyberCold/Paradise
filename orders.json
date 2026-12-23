@@ -20031,5 +20031,36 @@
     "username": "Танюшка 🧸",
     "status": "new",
     "date": "22.12.2026 23:14"
+  },
+  "#0961": {
+    "oid": "#0961",
+    "items": [
+      {
+        "pid": "vozolnew",
+        "product_name": "Vozol",
+        "flavor": "Mixed berries",
+        "qty": 1
+      },
+      {
+        "pid": "vozolnew",
+        "product_name": "Vozol",
+        "flavor": "Blue raspberry",
+        "qty": 1
+      },
+      {
+        "pid": "bjorn20mg",
+        "product_name": "Bjorn",
+        "flavor": "Вишня",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nVozol, вкус: Mixed berries, количество: 1\nVozol, вкус: Blue raspberry, количество: 1\nBjorn, вкус: Вишня, количество: 1",
+    "source_key": "741818530:39513",
+    "source_chat_id": 741818530,
+    "source_message_id": 39513,
+    "user_id": 741818530,
+    "username": "Erik",
+    "status": "new",
+    "date": "23.12.2026 08:58"
   }
 }
