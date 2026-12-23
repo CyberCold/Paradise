@@ -20137,5 +20137,24 @@
     "username": "Artur🪽🌛",
     "status": "new",
     "date": "23.12.2026 12:58"
+  },
+  "#0965": {
+    "oid": "#0965",
+    "items": [
+      {
+        "pid": "vozolmagic500000",
+        "product_name": "Vozol Magic 50000",
+        "flavor": "Grape ice",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nVozol Magic 50000, вкус: Grape ice, количество: 1",
+    "source_key": "402481717:39668",
+    "source_chat_id": 402481717,
+    "source_message_id": 39668,
+    "user_id": 402481717,
+    "username": "Murder",
+    "status": "new",
+    "date": "23.12.2026 14:43"
   }
 }
