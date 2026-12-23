@@ -235243,5 +235243,16 @@
     ],
     "registered": "2026-12-23T17:19:43.783581",
     "last_seen": "2026-12-23T17:19:43.783581"
+  },
+  "1099892774": {
+    "id": 1099892774,
+    "first_name": "nupoliiiinaa",
+    "username": "spi_dder",
+    "source": "bot_start",
+    "sources": [
+      "bot_start"
+    ],
+    "registered": "2026-12-23T17:43:12.742185",
+    "last_seen": "2026-12-23T17:43:12.742185"
   }
 }
