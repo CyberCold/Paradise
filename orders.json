@@ -20081,5 +20081,24 @@
     "username": "Deniss_$",
     "status": "new",
     "date": "23.12.2026 10:30"
+  },
+  "#0963": {
+    "oid": "#0963",
+    "items": [
+      {
+        "pid": "vozolmagic500000",
+        "product_name": "Vozol Magic 50000",
+        "flavor": "Watermelon bubblegum",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nVozol Magic 50000, вкус: Watermelon bubblegum, количество: 1",
+    "source_key": "5010534024:39609",
+    "source_chat_id": 5010534024,
+    "source_message_id": 39609,
+    "user_id": 5010534024,
+    "username": "⛔️ُ εвяσσđ̉ • ͚ ∞",
+    "status": "new",
+    "date": "23.12.2026 12:50"
   }
 }
