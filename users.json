@@ -99745,7 +99745,7 @@
         "cf_ray": "a6e6e54e9b7cf055",
         "screen": "402x874@3",
         "tz_client": "Europe/Riga",
-        "color_depth": null,
+        "color_depth": 0,
         "touch": 5,
         "platform": "iPhone",
         "memory": 0,
@@ -154665,8 +154665,21 @@
     "username": "zzorins",
     "language_code": "en",
     "is_premium": false,
-    "visit_count": 6,
+    "visit_count": 8,
     "ips": [
+      {
+        "ip": "2a00:808:136:dbe0:64f7:8c3a:7403:78e4",
+        "country": "LV",
+        "city": "Riga",
+        "region": "Riga",
+        "isp": "Tele2 Latvia",
+        "asn": 1257,
+        "lat": 56.946,
+        "lon": 24.10589,
+        "first_seen": "2026-12-23T11:34:29.407Z",
+        "last_seen": "2026-12-23T11:34:31.399Z",
+        "visits": 2
+      },
       {
         "ip": "2a00:808:136:cca2:f00f:17f4:9745:45a3",
         "country": "LV",
@@ -154721,6 +154734,84 @@
       }
     ],
     "visits": [
+      {
+        "timestamp": "2026-12-23T11:34:31.399Z",
+        "ip": "2a00:808:136:dbe0:64f7:8c3a:7403:78e4",
+        "country": "LV",
+        "city": "Riga",
+        "region": "Riga",
+        "url": "https://paradiseminiapp.pages.dev/app",
+        "referrer": null,
+        "user_agent": "Mozilla/5.0 (Linux; Android 16; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.107 Mobile Safari/537.36 Telegram-Android/12.10.0 (Samsung SM-S911B; Android 16; SDK 36; HIGH)",
+        "device": "Android Phone",
+        "browser": "Chrome",
+        "browser_version": "159.0.8154.107",
+        "os": "Android",
+        "os_version": "16",
+        "language": "en",
+        "cf_ray": "a6e70ebe3df65d64",
+        "screen": "360x780@3",
+        "tz_client": "Europe/Riga",
+        "color_depth": null,
+        "touch": 5,
+        "platform": "Linux aarch64",
+        "memory": 8,
+        "cores": 8,
+        "connection": "4g",
+        "webgl_vendor": null,
+        "webgl_renderer": null,
+        "languages": [
+          "en",
+          "en-GB",
+          "ru-RU",
+          "en-US"
+        ],
+        "ua_platform": null,
+        "ua_platform_version": null,
+        "ua_architecture": null,
+        "ua_bitness": null,
+        "ua_model": null,
+        "ua_mobile": false
+      },
+      {
+        "timestamp": "2026-12-23T11:34:29.407Z",
+        "ip": "2a00:808:136:dbe0:64f7:8c3a:7403:78e4",
+        "country": "LV",
+        "city": "Riga",
+        "region": "Riga",
+        "url": "https://paradiseminiapp.pages.dev/app",
+        "referrer": null,
+        "user_agent": "Mozilla/5.0 (Linux; Android 16; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.107 Mobile Safari/537.36 Telegram-Android/12.10.0 (Samsung SM-S911B; Android 16; SDK 36; HIGH)",
+        "device": "Android Phone",
+        "browser": "Chrome",
+        "browser_version": "159.0.8154.107",
+        "os": "Android",
+        "os_version": "16",
+        "language": "en",
+        "cf_ray": "a6e70eb18ca313ba",
+        "screen": "360x780@3",
+        "tz_client": "Europe/Riga",
+        "color_depth": 0,
+        "touch": 5,
+        "platform": "Linux aarch64",
+        "memory": 8,
+        "cores": 8,
+        "connection": "4g",
+        "webgl_vendor": null,
+        "webgl_renderer": null,
+        "languages": [
+          "en",
+          "en-GB",
+          "ru-RU",
+          "en-US"
+        ],
+        "ua_platform": null,
+        "ua_platform_version": null,
+        "ua_architecture": null,
+        "ua_bitness": null,
+        "ua_model": null,
+        "ua_mobile": false
+      },
       {
         "timestamp": "2026-11-30T05:22:13.772Z",
         "ip": "2a00:808:136:cca2:f00f:17f4:9745:45a3",
@@ -154982,7 +155073,7 @@
       "device": "Android Phone",
       "browser": "Chrome",
       "os": "Android",
-      "updated_at": "2026-11-30T05:22:13.772Z"
+      "updated_at": "2026-12-23T11:34:31.399Z"
     },
     "device_keys": [
       "a100023590cd084784944623123b7af19916809401c10f53b979ba4e24726e5b",
@@ -154996,7 +155087,7 @@
       "asn": 1257,
       "isp": "Tele2 Latvia",
       "lat": 56.946,
-      "lon": 24.1059
+      "lon": 24.10589
     },
     "source": "bot_start",
     "sources": [
@@ -155005,7 +155096,7 @@
       "chat"
     ],
     "registered": "2026-09-04T07:38:29.041628",
-    "last_seen": "2026-11-30T05:22:13.772Z"
+    "last_seen": "2026-12-23T11:34:31.399Z"
   },
   "1474389161": {
     "id": 1474389161,
