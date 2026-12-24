@@ -20288,5 +20288,24 @@
     "username": "Artur🪽🌛",
     "status": "new",
     "date": "24.12.2026 13:22"
+  },
+  "#0972": {
+    "oid": "#0972",
+    "items": [
+      {
+        "pid": "vozolmagic500000",
+        "product_name": "Vozol Magic 50000",
+        "flavor": "Chery strazz",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nVozol Magic 50000, вкус: Chery strazz, количество: 1",
+    "source_key": "8781260574:39835",
+    "source_chat_id": 8781260574,
+    "source_message_id": 39835,
+    "user_id": 8781260574,
+    "username": "Ks",
+    "status": "new",
+    "date": "24.12.2026 13:44"
   }
 }
