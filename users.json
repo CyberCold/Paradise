@@ -236061,5 +236061,16 @@
     ],
     "registered": "2026-12-24T07:21:11.658393",
     "last_seen": "2026-12-24T07:21:11.658393"
+  },
+  "1812943073": {
+    "id": 1812943073,
+    "first_name": "a",
+    "username": "aaabbbcccddd999",
+    "source": "bot_start",
+    "sources": [
+      "bot_start"
+    ],
+    "registered": "2026-12-24T07:26:03.911893",
+    "last_seen": "2026-12-24T07:26:03.911893"
   }
 }
