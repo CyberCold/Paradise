@@ -20345,5 +20345,24 @@
     "username": "Андрик",
     "status": "new",
     "date": "24.12.2026 14:51"
+  },
+  "#0975": {
+    "oid": "#0975",
+    "items": [
+      {
+        "pid": "vozolnew",
+        "product_name": "Vozol",
+        "flavor": "Purple candy",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотела бы уточнить информацию по товару:\nVozol, вкус: Purple candy, количество: 1",
+    "source_key": "7840609568:39897",
+    "source_chat_id": 7840609568,
+    "source_message_id": 39897,
+    "user_id": 7840609568,
+    "username": "𝓜. 𝓣",
+    "status": "new",
+    "date": "24.12.2026 15:46"
   }
 }
