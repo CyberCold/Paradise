@@ -20200,5 +20200,24 @@
     "username": "Виталий",
     "status": "new",
     "date": "23.12.2026 18:39"
+  },
+  "#0968": {
+    "oid": "#0968",
+    "items": [
+      {
+        "pid": "vozolnew",
+        "product_name": "Vozol",
+        "flavor": "Pomegranate Lemonade",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nVozol, вкус: Pomegranate Lemonade, количество: 1",
+    "source_key": "1195443186:39827",
+    "source_chat_id": 1195443186,
+    "source_message_id": 39827,
+    "user_id": 1195443186,
+    "username": "Вика",
+    "status": "new",
+    "date": "24.12.2026 11:21"
   }
 }
