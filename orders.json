@@ -20219,5 +20219,24 @@
     "username": "Вика",
     "status": "new",
     "date": "24.12.2026 11:21"
+  },
+  "#0969": {
+    "oid": "#0969",
+    "items": [
+      {
+        "pid": "vozolnew",
+        "product_name": "Vozol",
+        "flavor": "Strawberry kiwi",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nVozol, вкус: Strawberry kiwi, количество: 1",
+    "source_key": "9298807442:39829",
+    "source_chat_id": 9298807442,
+    "source_message_id": 39829,
+    "user_id": 9298807442,
+    "username": "rob4ik",
+    "status": "new",
+    "date": "24.12.2026 12:09"
   }
 }
