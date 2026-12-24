@@ -20238,5 +20238,24 @@
     "username": "rob4ik",
     "status": "new",
     "date": "24.12.2026 12:09"
+  },
+  "#0970": {
+    "oid": "#0970",
+    "items": [
+      {
+        "pid": "vozolnew",
+        "product_name": "Vozol",
+        "flavor": "Strawberry watermelon",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nVozol, вкус: Strawberry watermelon, количество: 1",
+    "source_key": "9298807442:39830",
+    "source_chat_id": 9298807442,
+    "source_message_id": 39830,
+    "user_id": 9298807442,
+    "username": "rob4ik",
+    "status": "new",
+    "date": "24.12.2026 12:10"
   }
 }
