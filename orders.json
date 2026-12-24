@@ -20364,5 +20364,30 @@
     "username": "𝓜. 𝓣",
     "status": "new",
     "date": "24.12.2026 15:46"
+  },
+  "#0976": {
+    "oid": "#0976",
+    "items": [
+      {
+        "pid": "vozolnew",
+        "product_name": "Vozol",
+        "flavor": "Berry peach",
+        "qty": 1
+      },
+      {
+        "pid": "dualextreme",
+        "product_name": "Dual Extreme",
+        "flavor": "Арбуз Холс",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nVozol, вкус: Berry peach, количество: 1\nDual Extreme, вкус: Арбуз Холс, количество: 1",
+    "source_key": "1192130057:39991",
+    "source_chat_id": 1192130057,
+    "source_message_id": 39991,
+    "user_id": 1192130057,
+    "username": "СЫН",
+    "status": "new",
+    "date": "24.12.2026 17:33"
   }
 }
