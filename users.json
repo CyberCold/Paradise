@@ -198488,12 +198488,25 @@
   },
   "8129594031": {
     "id": 8129594031,
-    "first_name": "🍭𝔀𝓪𝓴𝓪𝓪𝓪𝓪",
+    "first_name": "𝔀𝓪𝓴𝓪𝓪𝓪𝓪",
     "username": "wakagucci",
     "language_code": "ru",
-    "is_premium": false,
-    "visit_count": 50,
+    "is_premium": true,
+    "visit_count": 51,
     "ips": [
+      {
+        "ip": "2a00:808:10f:b070:d35:fa8a:be7f:b39b",
+        "country": "LV",
+        "city": "Riga",
+        "region": "Riga",
+        "isp": "Tele2 Latvia",
+        "asn": 1257,
+        "lat": 56.946,
+        "lon": 24.10589,
+        "first_seen": "2026-12-25T23:32:00.608Z",
+        "last_seen": "2026-12-25T23:32:00.608Z",
+        "visits": 1
+      },
       {
         "ip": "2a00:808:13a:d52f:21fc:4f13:6b1:3879",
         "country": "LV",
@@ -198740,22 +198753,45 @@
         "first_seen": "2026-11-03T16:43:13.740Z",
         "last_seen": "2026-11-03T16:43:13.740Z",
         "visits": 1
-      },
-      {
-        "ip": "78.84.248.137",
-        "country": "LV",
-        "city": "Riga",
-        "region": "Riga",
-        "isp": "Address pool for LTC-HOME customers",
-        "asn": 12578,
-        "lat": 56.946,
-        "lon": 24.10589,
-        "first_seen": "2026-11-01T11:27:15.051Z",
-        "last_seen": "2026-12-19T22:34:29.969Z",
-        "visits": 9
       }
     ],
     "visits": [
+      {
+        "timestamp": "2026-12-25T23:32:00.608Z",
+        "ip": "2a00:808:10f:b070:d35:fa8a:be7f:b39b",
+        "country": "LV",
+        "city": "Riga",
+        "region": "Riga",
+        "url": "https://paradiseminiapp.pages.dev/app",
+        "referrer": null,
+        "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148",
+        "device": "iPhone",
+        "browser": "unknown",
+        "browser_version": null,
+        "os": "iOS",
+        "os_version": "18.7",
+        "language": "ru",
+        "cf_ray": "a6fba47e7b0a542d",
+        "screen": "390x844@3",
+        "tz_client": "Europe/Riga",
+        "color_depth": null,
+        "touch": 5,
+        "platform": "iPhone",
+        "memory": 0,
+        "cores": 4,
+        "connection": null,
+        "webgl_vendor": null,
+        "webgl_renderer": null,
+        "languages": [
+          "ru"
+        ],
+        "ua_platform": null,
+        "ua_platform_version": null,
+        "ua_architecture": null,
+        "ua_bitness": null,
+        "ua_model": null,
+        "ua_mobile": false
+      },
       {
         "timestamp": "2026-12-20T10:18:06.109Z",
         "ip": "2a00:808:13a:d52f:21fc:4f13:6b1:3879",
@@ -199799,42 +199835,6 @@
         "ua_bitness": null,
         "ua_model": null,
         "ua_mobile": false
-      },
-      {
-        "timestamp": "2026-11-11T13:36:54.808Z",
-        "ip": "2a00:808:122:c6d0:e51e:d024:37c7:2c4d",
-        "country": "LV",
-        "city": "Riga",
-        "region": "Riga",
-        "url": "https://paradiseminiapp.pages.dev/app",
-        "referrer": null,
-        "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148",
-        "device": "iPhone",
-        "browser": "unknown",
-        "browser_version": null,
-        "os": "iOS",
-        "os_version": "18.7",
-        "language": "ru",
-        "cf_ray": "a58db0468c32e4dd",
-        "screen": "390x844@3",
-        "tz_client": "Europe/Riga",
-        "color_depth": 0,
-        "touch": 5,
-        "platform": "iPhone",
-        "memory": 0,
-        "cores": 4,
-        "connection": null,
-        "webgl_vendor": null,
-        "webgl_renderer": null,
-        "languages": [
-          "ru"
-        ],
-        "ua_platform": null,
-        "ua_platform_version": null,
-        "ua_architecture": null,
-        "ua_bitness": null,
-        "ua_model": null,
-        "ua_mobile": false
       }
     ],
     "fingerprint": {
@@ -199860,12 +199860,12 @@
       "device": "iPhone",
       "browser": "unknown",
       "os": "iOS",
-      "updated_at": "2026-12-20T10:18:06.109Z"
+      "updated_at": "2026-12-25T23:32:00.608Z"
     },
     "device_keys": [
-      "e0dd9bc0d563b8064b3391d4bb4bf3a4420422ade9b5981973aecc99db19a3d8",
+      "40442ce74321d4dfc004d832168decd6b20ead3304418c8f497eede164feb63e",
       "b93fe0a4ff9c7fc5084870b4edf7ff3cba087359d6c39d2a6318a8bfc989adf1",
-      "40442ce74321d4dfc004d832168decd6b20ead3304418c8f497eede164feb63e"
+      "e0dd9bc0d563b8064b3391d4bb4bf3a4420422ade9b5981973aecc99db19a3d8"
     ],
     "geo": {
       "country": "LV",
@@ -199885,7 +199885,7 @@
       "webapp"
     ],
     "registered": "2026-10-25T14:49:22.420793",
-    "last_seen": "2026-12-20T12:52:31.952663"
+    "last_seen": "2026-12-25T23:32:00.608Z"
   },
   "674731189": {
     "id": 674731189,
@@ -236998,7 +236998,7 @@
         "cf_ray": "a6fb516959685d64",
         "screen": "402x874@3",
         "tz_client": "Europe/Riga",
-        "color_depth": null,
+        "color_depth": 0,
         "touch": 5,
         "platform": "iPhone",
         "memory": 0,
