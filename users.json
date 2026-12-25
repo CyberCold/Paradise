@@ -237100,5 +237100,16 @@
     ],
     "registered": "2026-12-24T21:14:25.300659",
     "last_seen": "2026-12-24T21:14:25.300659"
+  },
+  "1688871409": {
+    "id": 1688871409,
+    "first_name": "Harry’s.Jr",
+    "username": "TZ_Junior",
+    "source": "bot_start",
+    "sources": [
+      "bot_start"
+    ],
+    "registered": "2026-12-25T05:53:03.509617",
+    "last_seen": "2026-12-25T05:53:03.509617"
   }
 }
