@@ -65165,8 +65165,8 @@
     "is_premium": false,
     "source": "webapp",
     "registered": "2026-07-19T15:39:42.819Z",
-    "last_seen": "2026-12-25T21:10:18.537Z",
-    "visit_count": 10,
+    "last_seen": "2026-12-25T21:10:45.078Z",
+    "visit_count": 11,
     "ips": [
       {
         "ip": "77.38.253.62",
@@ -65178,8 +65178,8 @@
         "lat": 56.946,
         "lon": 24.10589,
         "first_seen": "2026-12-25T21:08:01.037Z",
-        "last_seen": "2026-12-25T21:10:18.537Z",
-        "visits": 3
+        "last_seen": "2026-12-25T21:10:45.078Z",
+        "visits": 4
       },
       {
         "ip": "2a00:f503:150:96b2:545:e2a0:e8f9:918d",
@@ -65210,6 +65210,42 @@
     ],
     "visits": [
       {
+        "timestamp": "2026-12-25T21:10:45.078Z",
+        "ip": "77.38.253.62",
+        "country": "LV",
+        "city": "Riga",
+        "region": "Riga",
+        "url": "https://paradiseminiapp.pages.dev/app",
+        "referrer": null,
+        "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148",
+        "device": "iPhone",
+        "browser": "unknown",
+        "browser_version": null,
+        "os": "iOS",
+        "os_version": "18.7",
+        "language": "en-US",
+        "cf_ray": "a6fad59399aea899",
+        "screen": "402x874@3",
+        "tz_client": "Europe/Riga",
+        "color_depth": null,
+        "touch": 5,
+        "platform": "iPhone",
+        "memory": 0,
+        "cores": 4,
+        "connection": null,
+        "webgl_vendor": null,
+        "webgl_renderer": null,
+        "languages": [
+          "en-US"
+        ],
+        "ua_platform": null,
+        "ua_platform_version": null,
+        "ua_architecture": null,
+        "ua_bitness": null,
+        "ua_model": null,
+        "ua_mobile": false
+      },
+      {
         "timestamp": "2026-12-25T21:10:18.537Z",
         "ip": "77.38.253.62",
         "country": "LV",
@@ -65227,7 +65263,7 @@
         "cf_ray": "a6fad4edb91ae4e9",
         "screen": "402x874@3",
         "tz_client": "Europe/Riga",
-        "color_depth": null,
+        "color_depth": 0,
         "touch": 5,
         "platform": "iPhone",
         "memory": 0,
@@ -65593,7 +65629,7 @@
       "device": "iPhone",
       "browser": "unknown",
       "os": "iOS",
-      "updated_at": "2026-12-25T21:10:18.537Z"
+      "updated_at": "2026-12-25T21:10:45.078Z"
     },
     "device_keys": [
       "7f8707f4c0f0e5c0aaea564306b3732fc86dbcf2661b0d30d8fab23020b482bf",
