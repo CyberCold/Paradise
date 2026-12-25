@@ -238051,5 +238051,16 @@
     ],
     "registered": "2026-12-25T18:47:49.146767",
     "last_seen": "2026-12-25T18:47:49.146767"
+  },
+  "5230545406": {
+    "id": 5230545406,
+    "first_name": "Ringo",
+    "username": "RingoMingo",
+    "source": "bot_start",
+    "sources": [
+      "bot_start"
+    ],
+    "registered": "2026-12-25T20:39:59.782342",
+    "last_seen": "2026-12-25T20:39:59.782342"
   }
 }
