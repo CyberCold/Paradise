@@ -237656,5 +237656,16 @@
     ],
     "registered": "2026-12-25T05:53:03.509617",
     "last_seen": "2026-12-25T05:53:03.509617"
+  },
+  "1456374127": {
+    "id": 1456374127,
+    "first_name": "Gojo",
+    "username": "lonelyzai123",
+    "source": "bot_start",
+    "sources": [
+      "bot_start"
+    ],
+    "registered": "2026-12-25T16:38:43.011409",
+    "last_seen": "2026-12-25T16:38:43.011409"
   }
 }
