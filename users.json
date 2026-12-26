@@ -238336,5 +238336,16 @@
     ],
     "registered": "2026-12-26T09:40:09.500148",
     "last_seen": "2026-12-26T09:40:09.500148"
+  },
+  "1857268946": {
+    "id": 1857268946,
+    "first_name": "TIKARAM",
+    "username": "TikaramDakal",
+    "source": "bot_start",
+    "sources": [
+      "bot_start"
+    ],
+    "registered": "2026-12-26T10:13:48.743817",
+    "last_seen": "2026-12-26T10:13:48.743817"
   }
 }
