@@ -238325,5 +238325,16 @@
     ],
     "registered": "2026-12-25T23:30:33.119541",
     "last_seen": "2026-12-25T23:30:33.119541"
+  },
+  "7132390565": {
+    "id": 7132390565,
+    "first_name": "Nay Zaw",
+    "username": "Kabaluthar",
+    "source": "bot_start",
+    "sources": [
+      "bot_start"
+    ],
+    "registered": "2026-12-26T09:40:09.500148",
+    "last_seen": "2026-12-26T09:40:09.500148"
   }
 }
