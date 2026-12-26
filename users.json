@@ -19235,10 +19235,11 @@
     "username": "Violetta0q",
     "source": "bot_start",
     "sources": [
-      "bot_start"
+      "bot_start",
+      "chat"
     ],
     "registered": "2026-05-29T16:07:40.624829",
-    "last_seen": "2026-05-29T16:07:40.624842"
+    "last_seen": "2026-12-27T00:49:46.981025"
   },
   "1000856952": {
     "id": 1000856952,
