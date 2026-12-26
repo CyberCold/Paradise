@@ -239436,5 +239436,16 @@
     ],
     "registered": "2026-12-26T20:13:05.440647",
     "last_seen": "2026-12-26T20:13:05.440647"
+  },
+  "1818602773": {
+    "id": 1818602773,
+    "first_name": "Mike",
+    "username": "Mikemk2486",
+    "source": "bot_start",
+    "sources": [
+      "bot_start"
+    ],
+    "registered": "2026-12-26T22:57:44.038178",
+    "last_seen": "2026-12-26T22:57:44.038178"
   }
 }
