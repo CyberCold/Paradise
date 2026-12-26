@@ -20627,5 +20627,24 @@
     "username": "Tomass",
     "status": "new",
     "date": "26.12.2026 17:40"
+  },
+  "#0986": {
+    "oid": "#0986",
+    "items": [
+      {
+        "pid": "vozolnew",
+        "product_name": "Vozol",
+        "flavor": "Love 777",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nVozol, вкус: Love 777, количество: 1",
+    "source_key": "5741391309:40350",
+    "source_chat_id": 5741391309,
+    "source_message_id": 40350,
+    "user_id": 5741391309,
+    "username": "Sadness",
+    "status": "new",
+    "date": "26.12.2026 19:39"
   }
 }
