@@ -20440,5 +20440,36 @@
     "status": "done",
     "date": "26.12.2026 11:47",
     "done_at": "2026-12-26T12:17:02.400187"
+  },
+  "#0979": {
+    "oid": "#0979",
+    "items": [
+      {
+        "pid": "vozolnew",
+        "product_name": "Vozol",
+        "flavor": "Frozen grape soda",
+        "qty": 1
+      },
+      {
+        "pid": "vozolnew",
+        "product_name": "Vozol",
+        "flavor": "Grape Ice",
+        "qty": 1
+      },
+      {
+        "pid": "vozolnew",
+        "product_name": "Vozol",
+        "flavor": "Cherry cola",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nVozol, вкус: Frozen grape soda, количество: 1\nVozol, вкус: Grape Ice, количество: 1\nVozol, вкус: Cherry cola, количество: 1",
+    "source_key": "506114356:40180",
+    "source_chat_id": 506114356,
+    "source_message_id": 40180,
+    "user_id": 506114356,
+    "username": "Vlad",
+    "status": "new",
+    "date": "26.12.2026 12:23"
   }
 }
