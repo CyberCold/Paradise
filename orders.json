@@ -20584,5 +20584,48 @@
     "username": "𝖘𝖕𝖊𝖊𝖉_𝖉𝖗𝖎𝖛𝖊𝖊",
     "status": "new",
     "date": "26.12.2026 16:56"
+  },
+  "#0985": {
+    "oid": "#0985",
+    "items": [
+      {
+        "pid": "vozolnew",
+        "product_name": "Vozol",
+        "flavor": "Kiwi passion fruit guava",
+        "qty": 1
+      },
+      {
+        "pid": "vozolnew",
+        "product_name": "Vozol",
+        "flavor": "Pomegranate Lemonade",
+        "qty": 1
+      },
+      {
+        "pid": "bjorn20mg",
+        "product_name": "Bjorn",
+        "flavor": "Кислая черника и малина",
+        "qty": 1
+      },
+      {
+        "pid": "bjorn20mg",
+        "product_name": "Bjorn",
+        "flavor": "Энергетик",
+        "qty": 1
+      },
+      {
+        "pid": "bjorn20mg",
+        "product_name": "Bjorn",
+        "flavor": "Черника грейпфрут",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел бы уточнить информацию по товару:\nVozol, вкус: Kiwi passion fruit guava, количество: 1\nVozol, вкус: Pomegranate Lemonade, количество: 1\nBjorn, вкус: Кислая черника и малина, количество: 1\nBjorn, вкус: Энергетик, количество: 1\nBjorn, вкус: Черника грейпфрут, количество: 1",
+    "source_key": "5035724495:40300",
+    "source_chat_id": 5035724495,
+    "source_message_id": 40300,
+    "user_id": 5035724495,
+    "username": "Tomass",
+    "status": "new",
+    "date": "26.12.2026 17:40"
   }
 }
