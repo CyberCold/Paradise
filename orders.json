@@ -20540,5 +20540,24 @@
     "username": "Veronika",
     "status": "new",
     "date": "26.12.2026 15:40"
+  },
+  "#0983": {
+    "oid": "#0983",
+    "items": [
+      {
+        "pid": "bjorn20mg",
+        "product_name": "Bjorn",
+        "flavor": "Ледяная клубника личи",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nBjorn, вкус: Ледяная клубника личи, количество: 1",
+    "source_key": "5581672715:40273",
+    "source_chat_id": 5581672715,
+    "source_message_id": 40273,
+    "user_id": 5581672715,
+    "username": "Valerij",
+    "status": "new",
+    "date": "26.12.2026 16:40"
   }
 }
