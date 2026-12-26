@@ -239322,9 +239322,10 @@
     "username": "m4l1nk4",
     "source": "bot_start",
     "sources": [
-      "bot_start"
+      "bot_start",
+      "chat"
     ],
     "registered": "2026-12-26T19:55:33.026640",
-    "last_seen": "2026-12-26T19:55:33.026640"
+    "last_seen": "2026-12-26T19:56:31.306744"
   }
 }
