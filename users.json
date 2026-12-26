@@ -181696,8 +181696,21 @@
     "username": "getn3737",
     "language_code": "ru",
     "is_premium": false,
-    "visit_count": 24,
+    "visit_count": 25,
     "ips": [
+      {
+        "ip": "2a00:808:115:f8b2::178b:a845",
+        "country": "LV",
+        "city": "Riga",
+        "region": "Riga",
+        "isp": "Tele2 Latvia",
+        "asn": 1257,
+        "lat": 56.946,
+        "lon": 24.10589,
+        "first_seen": "2026-12-26T09:59:23.576Z",
+        "last_seen": "2026-12-26T09:59:23.576Z",
+        "visits": 1
+      },
       {
         "ip": "2a00:808:135:cf8c::1242:32e8",
         "country": "LV",
@@ -181869,6 +181882,43 @@
       }
     ],
     "visits": [
+      {
+        "timestamp": "2026-12-26T09:59:23.576Z",
+        "ip": "2a00:808:115:f8b2::178b:a845",
+        "country": "LV",
+        "city": "Riga",
+        "region": "Riga",
+        "url": "https://paradiseminiapp.pages.dev/app",
+        "referrer": null,
+        "user_agent": "Mozilla/5.0 (Linux; Android 16; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.107 Mobile Safari/537.36 Telegram-Android/13.4.6 (Samsung SM-S926B; Android 16; SDK 36; HIGH)",
+        "device": "Android Phone",
+        "browser": "Chrome",
+        "browser_version": "159.0.8154.107",
+        "os": "Android",
+        "os_version": "16",
+        "language": "ru-RU",
+        "cf_ray": "a6ff3b84196f3469",
+        "screen": "384x832@2.8125",
+        "tz_client": "Europe/Riga",
+        "color_depth": null,
+        "touch": 5,
+        "platform": "Linux aarch64",
+        "memory": 8,
+        "cores": 10,
+        "connection": "4g",
+        "webgl_vendor": null,
+        "webgl_renderer": null,
+        "languages": [
+          "ru-RU",
+          "en-US"
+        ],
+        "ua_platform": null,
+        "ua_platform_version": null,
+        "ua_architecture": null,
+        "ua_bitness": null,
+        "ua_model": null,
+        "ua_mobile": false
+      },
       {
         "timestamp": "2026-12-25T09:55:18.318Z",
         "ip": "2a00:808:135:cf8c::1242:32e8",
@@ -182796,7 +182846,7 @@
       "device": "Android Phone",
       "browser": "Chrome",
       "os": "Android",
-      "updated_at": "2026-12-25T09:55:18.318Z"
+      "updated_at": "2026-12-26T09:59:23.576Z"
     },
     "device_keys": [
       "db73d4d3cd87ee3f70f748efd9567345f05f1ebdc5065edfa237a175b0a18502",
@@ -182805,13 +182855,13 @@
     ],
     "geo": {
       "country": "LV",
-      "city": "Ulbroka",
-      "region": "Ropaži Municipality",
+      "city": "Riga",
+      "region": "Riga",
       "timezone": "Europe/Riga",
       "asn": 1257,
       "isp": "Tele2 Latvia",
-      "lat": 56.9363,
-      "lon": 24.30387
+      "lat": 56.946,
+      "lon": 24.10589
     },
     "source": "bot_start",
     "sources": [
@@ -182819,7 +182869,7 @@
       "webapp"
     ],
     "registered": "2026-10-04T20:16:41.000739",
-    "last_seen": "2026-12-25T09:55:18.318Z"
+    "last_seen": "2026-12-26T09:59:23.576Z"
   },
   "7627218264": {
     "id": 7627218264,
@@ -189863,7 +189913,7 @@
         "cf_ray": "a6ff29215bbdef85",
         "screen": "393x852@3",
         "tz_client": "Europe/Riga",
-        "color_depth": null,
+        "color_depth": 0,
         "touch": 5,
         "platform": "iPhone",
         "memory": 0,
