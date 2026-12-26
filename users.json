@@ -239327,5 +239327,16 @@
     ],
     "registered": "2026-12-26T19:55:33.026640",
     "last_seen": "2026-12-26T20:02:35.918303"
+  },
+  "1996233091": {
+    "id": 1996233091,
+    "first_name": "Zaw Min",
+    "username": "zawminlatt105",
+    "source": "bot_start",
+    "sources": [
+      "bot_start"
+    ],
+    "registered": "2026-12-26T20:13:05.440647",
+    "last_seen": "2026-12-26T20:13:05.440647"
   }
 }
