@@ -20408,5 +20408,36 @@
     "username": "Artjoms Ivanovs",
     "status": "new",
     "date": "25.12.2026 18:57"
+  },
+  "#0978": {
+    "oid": "#0978",
+    "items": [
+      {
+        "pid": "dualextreme",
+        "product_name": "Dual Extreme",
+        "flavor": "Кислые цитрусы",
+        "qty": 1
+      },
+      {
+        "pid": "dual20mg",
+        "product_name": "Dual",
+        "flavor": "Ледяная черника",
+        "qty": 1
+      },
+      {
+        "pid": "moon30ml",
+        "product_name": "Moon",
+        "flavor": "Banana Kiwi Ice",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nDual Extreme, вкус: Кислые цитрусы, количество: 1\nDual, вкус: Ледяная черника, количество: 1\nMoon, вкус: Banana Kiwi Ice, количество: 1",
+    "source_key": "7872473935:40144",
+    "source_chat_id": 7872473935,
+    "source_message_id": 40144,
+    "user_id": 7872473935,
+    "username": "Artur🪽🌛",
+    "status": "new",
+    "date": "26.12.2026 11:47"
   }
 }
