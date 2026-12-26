@@ -5651,9 +5651,22 @@
     "is_premium": false,
     "source": "webapp",
     "registered": "2026-08-27T07:11:53.846Z",
-    "last_seen": "2026-12-13T13:45:27.280Z",
-    "visit_count": 16,
+    "last_seen": "2026-12-26T08:19:07.463Z",
+    "visit_count": 17,
     "ips": [
+      {
+        "ip": "2a00:808:11e:e420::12ac:53a3",
+        "country": "LV",
+        "city": "Riga",
+        "region": "Riga",
+        "isp": "Tele2 Latvia",
+        "asn": 1257,
+        "lat": 56.946,
+        "lon": 24.10589,
+        "first_seen": "2026-12-26T08:19:07.463Z",
+        "last_seen": "2026-12-26T08:19:07.463Z",
+        "visits": 1
+      },
       {
         "ip": "2a00:808:13a:f05e::338:4d92",
         "country": "LV",
@@ -5708,6 +5721,44 @@
       }
     ],
     "visits": [
+      {
+        "timestamp": "2026-12-26T08:19:07.463Z",
+        "ip": "2a00:808:11e:e420::12ac:53a3",
+        "country": "LV",
+        "city": "Riga",
+        "region": "Riga",
+        "url": "https://paradiseminiapp.pages.dev/app",
+        "referrer": null,
+        "user_agent": "Mozilla/5.0 (Linux; Android 16; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.107 Mobile Safari/537.36 Telegram-Android/13.4.6 (Samsung SM-S908B; Android 16; SDK 36; HIGH)",
+        "device": "Android Phone",
+        "browser": "Chrome",
+        "browser_version": "159.0.8154.107",
+        "os": "Android",
+        "os_version": "16",
+        "language": "ru",
+        "cf_ray": "a6fea8a36dd332d6",
+        "screen": "384x824@2.8125",
+        "tz_client": "Europe/Riga",
+        "color_depth": null,
+        "touch": 5,
+        "platform": "Linux aarch64",
+        "memory": 8,
+        "cores": 8,
+        "connection": "4g",
+        "webgl_vendor": null,
+        "webgl_renderer": null,
+        "languages": [
+          "ru",
+          "ru-RU",
+          "en-US"
+        ],
+        "ua_platform": null,
+        "ua_platform_version": null,
+        "ua_architecture": null,
+        "ua_bitness": null,
+        "ua_model": null,
+        "ua_mobile": false
+      },
       {
         "timestamp": "2026-12-13T13:45:27.280Z",
         "ip": "87.110.78.111",
@@ -6317,8 +6368,8 @@
       "memory": 8,
       "cores": 8,
       "connection": "4g",
-      "webgl_vendor": "Google Inc. (Samsung Electronics Co., Ltd.)",
-      "webgl_renderer": "ANGLE (Samsung Electronics Co. Ltd., ANGLE ((Samsung Xclipse 920) on Vulkan 1.3.279), OpenGL ES 3.2)",
+      "webgl_vendor": "Samsung Electronics Co., Ltd.",
+      "webgl_renderer": "ANGLE ((Samsung Xclipse 920) on Vulkan 1.3.279)",
       "languages": [
         "ru",
         "ru-RU",
@@ -6333,13 +6384,13 @@
       "device": "Android Phone",
       "browser": "Chrome",
       "os": "Android",
-      "updated_at": "2026-12-13T13:45:27.280Z"
+      "updated_at": "2026-12-26T08:19:07.463Z"
     },
     "device_keys": [
       "2f5b7bc6cfee96e7f3f3f271cce98969afbbf0f5d61ccfaadc78a13aa496edbf",
+      "8ea94f381bb5a5fd8def16429d48781376524fd4edd3d989088c05b836bb796d",
       "073f7f20319a0d2b0ec72bfc0d7907485d609e8e5f55417549891fd73a20d074",
       "72ccc45061a2ed2acf35ddf7fffb084219b78d03dfcd4e48fe1f16d361ed4d39",
-      "8ea94f381bb5a5fd8def16429d48781376524fd4edd3d989088c05b836bb796d",
       "7aaaa4e363cb9664a0ec9e46c201dedc97dc7be747df8d0caa1b9e9a47719798"
     ],
     "geo": {
@@ -6347,10 +6398,10 @@
       "city": "Riga",
       "region": "Riga",
       "timezone": "Europe/Riga",
-      "asn": 12578,
-      "isp": "Address pool for LTC-HOME customers",
+      "asn": 1257,
+      "isp": "Tele2 Latvia",
       "lat": 56.946,
-      "lon": 24.1059
+      "lon": 24.10589
     }
   },
   "507865869": {
@@ -7844,7 +7895,7 @@
         "cf_ray": "a6fc4834d9d8c7ef",
         "screen": "402x874@3",
         "tz_client": "Europe/Riga",
-        "color_depth": null,
+        "color_depth": 0,
         "touch": 5,
         "platform": "iPhone",
         "memory": 0,
