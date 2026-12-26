@@ -20490,5 +20490,30 @@
     "username": "™🐻🐻مرحبا أيتها الدمية🐻🐻 ™",
     "status": "new",
     "date": "26.12.2026 15:05"
+  },
+  "#0981": {
+    "oid": "#0981",
+    "items": [
+      {
+        "pid": "vozolnew",
+        "product_name": "Vozol",
+        "flavor": "Mixed berries",
+        "qty": 1
+      },
+      {
+        "pid": "vozolmagic500000",
+        "product_name": "Vozol Magic 50000",
+        "flavor": "Chery strazz",
+        "qty": 1
+      }
+    ],
+    "raw_text": "привет, можно жижку на завтра заказать?\nжижа возол mixed berries, cherry cola, peach ice, grape ice\nоднаразка возол chery strazz",
+    "source_key": "1127665425:40254",
+    "source_chat_id": 1127665425,
+    "source_message_id": 40254,
+    "user_id": 1127665425,
+    "username": "nstx",
+    "status": "new",
+    "date": "26.12.2026 15:18"
   }
 }
