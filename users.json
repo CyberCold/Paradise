@@ -238675,5 +238675,16 @@
     ],
     "registered": "2026-12-26T11:14:44.035643",
     "last_seen": "2026-12-26T11:14:44.035643"
+  },
+  "1699107556": {
+    "id": 1699107556,
+    "first_name": "Mercus🦴",
+    "username": "Mercus12",
+    "source": "bot_start",
+    "sources": [
+      "bot_start"
+    ],
+    "registered": "2026-12-26T12:11:58.003975",
+    "last_seen": "2026-12-26T12:11:58.003975"
   }
 }
