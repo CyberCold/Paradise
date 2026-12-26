@@ -20515,5 +20515,30 @@
     "username": "nstx",
     "status": "new",
     "date": "26.12.2026 15:18"
+  },
+  "#0982": {
+    "oid": "#0982",
+    "items": [
+      {
+        "pid": "dualextreme",
+        "product_name": "Dual Extreme",
+        "flavor": "Арбуз Холс",
+        "qty": 1
+      },
+      {
+        "pid": "vozolnew",
+        "product_name": "Vozol",
+        "flavor": "Strawberry kiwi",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nDual Extreme, вкус: Арбуз Холс, количество: 1\nVozol, вкус: Strawberry kiwi, количество: 1",
+    "source_key": "1331893889:40255",
+    "source_chat_id": 1331893889,
+    "source_message_id": 40255,
+    "user_id": 1331893889,
+    "username": "Veronika",
+    "status": "new",
+    "date": "26.12.2026 15:40"
   }
 }
