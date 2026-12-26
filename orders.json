@@ -20684,5 +20684,24 @@
     "username": "онтон",
     "status": "new",
     "date": "26.12.2026 20:34"
+  },
+  "#0989": {
+    "oid": "#0989",
+    "items": [
+      {
+        "pid": "moon30ml",
+        "product_name": "Moon",
+        "flavor": "Strawberry Cherry Raspberry",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nMoon, вкус: Strawberry Cherry Raspberry, количество: 1",
+    "source_key": "872778084:40437",
+    "source_chat_id": 872778084,
+    "source_message_id": 40437,
+    "user_id": 872778084,
+    "username": "Алёна",
+    "status": "new",
+    "date": "26.12.2026 23:55"
   }
 }
