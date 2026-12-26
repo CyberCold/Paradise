@@ -103293,7 +103293,7 @@
         "cf_ray": "a6ffd18cec630429",
         "screen": "391x849@3.25",
         "tz_client": "Europe/Riga",
-        "color_depth": null,
+        "color_depth": 0,
         "touch": 5,
         "platform": "Linux aarch64",
         "memory": 8,
@@ -112895,9 +112895,22 @@
     "is_premium": true,
     "source": "webapp",
     "registered": "2026-10-29T14:23:00.587Z",
-    "last_seen": "2026-12-08T15:05:32.314Z",
-    "visit_count": 7,
+    "last_seen": "2026-12-26T11:52:27.585Z",
+    "visit_count": 8,
     "ips": [
+      {
+        "ip": "2a03:ec00:b958:90f9:d0bb:395c:b52c:c357",
+        "country": "LV",
+        "city": "Ķekava",
+        "region": "Ķekava",
+        "isp": "Latvijas Mobilais Telefons SIA",
+        "asn": 24921,
+        "lat": 56.82662,
+        "lon": 24.23,
+        "first_seen": "2026-12-26T11:52:27.585Z",
+        "last_seen": "2026-12-26T11:52:27.585Z",
+        "visits": 1
+      },
       {
         "ip": "78.84.40.238",
         "country": "LV",
@@ -112952,6 +112965,42 @@
       }
     ],
     "visits": [
+      {
+        "timestamp": "2026-12-26T11:52:27.585Z",
+        "ip": "2a03:ec00:b958:90f9:d0bb:395c:b52c:c357",
+        "country": "LV",
+        "city": "Ķekava",
+        "region": "Ķekava",
+        "url": "https://paradiseminiapp.pages.dev/app",
+        "referrer": null,
+        "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148",
+        "device": "iPhone",
+        "browser": "unknown",
+        "browser_version": null,
+        "os": "iOS",
+        "os_version": "18.7",
+        "language": "ru",
+        "cf_ray": "a6ffe12429fbe4e7",
+        "screen": "430x932@3",
+        "tz_client": "Europe/Riga",
+        "color_depth": null,
+        "touch": 5,
+        "platform": "iPhone",
+        "memory": 0,
+        "cores": 4,
+        "connection": null,
+        "webgl_vendor": null,
+        "webgl_renderer": null,
+        "languages": [
+          "ru"
+        ],
+        "ua_platform": null,
+        "ua_platform_version": null,
+        "ua_architecture": null,
+        "ua_bitness": null,
+        "ua_model": null,
+        "ua_mobile": false
+      },
       {
         "timestamp": "2026-12-08T15:05:32.314Z",
         "ip": "78.84.40.238",
@@ -113228,7 +113277,7 @@
       "device": "iPhone",
       "browser": "unknown",
       "os": "iOS",
-      "updated_at": "2026-12-08T15:05:32.314Z"
+      "updated_at": "2026-12-26T11:52:27.585Z"
     },
     "device_keys": [
       "1980394638471355e1cd4805041ef0846ad101e7aed439c3ccb1fc35f66f0a8a",
@@ -113236,13 +113285,13 @@
     ],
     "geo": {
       "country": "LV",
-      "city": "Riga",
-      "region": "Riga",
+      "city": "Ķekava",
+      "region": "Ķekava",
       "timezone": "Europe/Riga",
-      "asn": 12578,
-      "isp": "Address pool for LTC-HOME customers",
-      "lat": 56.946,
-      "lon": 24.1059
+      "asn": 24921,
+      "isp": "Latvijas Mobilais Telefons SIA",
+      "lat": 56.82662,
+      "lon": 24.23
     }
   },
   "1540448832": {
