@@ -238457,5 +238457,16 @@
     ],
     "registered": "2026-12-26T10:26:16.196219",
     "last_seen": "2026-12-26T10:26:16.196219"
+  },
+  "5296346484": {
+    "id": 5296346484,
+    "first_name": "Hlaing Myint",
+    "username": "aziii201",
+    "source": "bot_start",
+    "sources": [
+      "bot_start"
+    ],
+    "registered": "2026-12-26T11:14:44.035643",
+    "last_seen": "2026-12-26T11:14:44.035643"
   }
 }
