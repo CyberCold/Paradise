@@ -20734,5 +20734,30 @@
     "username": "F@CE£E$$",
     "status": "new",
     "date": "27.12.2026 13:51"
+  },
+  "#0991": {
+    "oid": "#0991",
+    "items": [
+      {
+        "pid": "bjorn20mg",
+        "product_name": "Bjorn",
+        "flavor": "Яблоко персик",
+        "qty": 1
+      },
+      {
+        "pid": "vozolnew",
+        "product_name": "Vozol",
+        "flavor": "Pineapple passion fruit lime",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nBjorn, вкус: Яблоко персик, количество: 1\nVozol, вкус: Pineapple passion fruit lime, количество: 1",
+    "source_key": "6623819066:40457",
+    "source_chat_id": 6623819066,
+    "source_message_id": 40457,
+    "user_id": 6623819066,
+    "username": "Котэ",
+    "status": "new",
+    "date": "27.12.2026 15:13"
   }
 }
