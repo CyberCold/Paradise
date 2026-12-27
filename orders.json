@@ -20759,5 +20759,24 @@
     "username": "Котэ",
     "status": "new",
     "date": "27.12.2026 15:13"
+  },
+  "#0992": {
+    "oid": "#0992",
+    "items": [
+      {
+        "pid": "vozolnew",
+        "product_name": "Vozol",
+        "flavor": "grape ice. 2 штуки таких",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Привет. Хочу взять vozol, вкус: grape ice. 2 штуки таких",
+    "source_key": "1243391170:40510",
+    "source_chat_id": 1243391170,
+    "source_message_id": 40510,
+    "user_id": 1243391170,
+    "username": "МАРС🔞Н",
+    "status": "new",
+    "date": "27.12.2026 20:37"
   }
 }
