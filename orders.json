@@ -20778,5 +20778,24 @@
     "username": "МАРС🔞Н",
     "status": "new",
     "date": "27.12.2026 20:37"
+  },
+  "#0993": {
+    "oid": "#0993",
+    "items": [
+      {
+        "pid": "moon30ml",
+        "product_name": "Moon",
+        "flavor": "Cherry Dr.Pepper",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nMoon, вкус: Cherry Dr.Pepper, количество: 1",
+    "source_key": "325400266:40515",
+    "source_chat_id": 325400266,
+    "source_message_id": 40515,
+    "user_id": 325400266,
+    "username": "𝕵𝖊𝖛𝖌𝖊𝖓𝖎𝖏",
+    "status": "new",
+    "date": "27.12.2026 20:56"
   }
 }
