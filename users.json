@@ -23589,10 +23589,11 @@
     "source": "bot_start",
     "sources": [
       "bot_start",
-      "webapp"
+      "webapp",
+      "chat"
     ],
     "registered": "2026-07-18T08:56:29.019386",
-    "last_seen": "2026-07-18T05:57:56.449Z"
+    "last_seen": "2026-12-27T17:46:29.713549"
   },
   "1120601971": {
     "id": 1120601971,
