@@ -20816,5 +20816,24 @@
     "username": "𝕵𝖊𝖛𝖌𝖊𝖓𝖎𝖏",
     "status": "new",
     "date": "27.12.2026 20:58"
+  },
+  "#0995": {
+    "oid": "#0995",
+    "items": [
+      {
+        "pid": "vozolnew",
+        "product_name": "Vozol",
+        "flavor": "Blueberry watermelon",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Привет, хочу купить жижку, vozol blueberry watermelon",
+    "source_key": "6069639634:40531",
+    "source_chat_id": 6069639634,
+    "source_message_id": 40531,
+    "user_id": 6069639634,
+    "username": "СНЕ❄️АНА",
+    "status": "new",
+    "date": "27.12.2026 21:32"
   }
 }
