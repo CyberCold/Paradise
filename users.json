@@ -239643,5 +239643,16 @@
     ],
     "registered": "2026-12-27T12:35:36.204466",
     "last_seen": "2026-12-27T12:35:36.204466"
+  },
+  "947273538": {
+    "id": 947273538,
+    "first_name": "Zaw Myint",
+    "username": "ZMHt007",
+    "source": "bot_start",
+    "sources": [
+      "bot_start"
+    ],
+    "registered": "2026-12-27T13:02:54.356501",
+    "last_seen": "2026-12-27T13:02:54.356501"
   }
 }
