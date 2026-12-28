@@ -240278,5 +240278,16 @@
     ],
     "registered": "2026-12-28T07:57:57.396779",
     "last_seen": "2026-12-28T07:57:57.396779"
+  },
+  "5979130757": {
+    "id": 5979130757,
+    "first_name": "Michellemarble5795",
+    "username": "noahbaker140",
+    "source": "bot_start",
+    "sources": [
+      "bot_start"
+    ],
+    "registered": "2026-12-28T08:34:49.133194",
+    "last_seen": "2026-12-28T08:34:55.505448"
   }
 }
