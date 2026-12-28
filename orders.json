@@ -20873,5 +20873,30 @@
     "username": "Q",
     "status": "new",
     "date": "28.12.2026 17:57"
+  },
+  "#0998": {
+    "oid": "#0998",
+    "items": [
+      {
+        "pid": "dualextreme",
+        "product_name": "Dual Extreme",
+        "flavor": "Кислый лимон лайм",
+        "qty": 1
+      },
+      {
+        "pid": "vozolnew",
+        "product_name": "Vozol",
+        "flavor": "Peach Ice",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nDual Extreme, вкус: Кислый лимон лайм, количество: 1\nVozol, вкус: Peach Ice, количество: 1",
+    "source_key": "1358044268:40700",
+    "source_chat_id": 1358044268,
+    "source_message_id": 40700,
+    "user_id": 1358044268,
+    "username": "𝕃𝕒𝕤𝕥𝕠𝕧𝕤𝕜𝕒𝕪𝕒",
+    "status": "new",
+    "date": "28.12.2026 18:58"
   }
 }
