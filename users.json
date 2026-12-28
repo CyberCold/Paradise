@@ -240267,5 +240267,16 @@
     ],
     "registered": "2026-12-28T07:07:18.005333",
     "last_seen": "2026-12-28T07:07:18.005333"
+  },
+  "6076521937": {
+    "id": 6076521937,
+    "first_name": "T",
+    "username": "li_xing_yu",
+    "source": "bot_start",
+    "sources": [
+      "bot_start"
+    ],
+    "registered": "2026-12-28T07:57:57.396779",
+    "last_seen": "2026-12-28T07:57:57.396779"
   }
 }
