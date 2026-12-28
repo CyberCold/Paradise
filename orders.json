@@ -20854,5 +20854,24 @@
     "username": "ᅟᅟᅟ",
     "status": "new",
     "date": "28.12.2026 15:45"
+  },
+  "#0997": {
+    "oid": "#0997",
+    "items": [
+      {
+        "pid": "moon30ml",
+        "product_name": "Moon",
+        "flavor": "Banana Kiwi Ice",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nMoon, вкус: Banana Kiwi Ice, количество: 1",
+    "source_key": "8870079488:40663",
+    "source_chat_id": 8870079488,
+    "source_message_id": 40663,
+    "user_id": 8870079488,
+    "username": "Q",
+    "status": "new",
+    "date": "28.12.2026 17:57"
   }
 }
