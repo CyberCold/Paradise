@@ -240246,5 +240246,16 @@
     ],
     "registered": "2026-12-27T13:02:54.356501",
     "last_seen": "2026-12-27T13:02:54.356501"
+  },
+  "6640474837": {
+    "id": 6640474837,
+    "first_name": "ObiTO",
+    "username": "ObiToK11",
+    "source": "bot_start",
+    "sources": [
+      "bot_start"
+    ],
+    "registered": "2026-12-28T06:55:31.060189",
+    "last_seen": "2026-12-28T06:55:31.060189"
   }
 }
