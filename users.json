@@ -240931,5 +240931,16 @@
     ],
     "registered": "2026-12-28T19:16:18.808815",
     "last_seen": "2026-12-28T19:16:18.808815"
+  },
+  "6165775936": {
+    "id": 6165775936,
+    "first_name": "Maou",
+    "username": "Tempest1714",
+    "source": "bot_start",
+    "sources": [
+      "bot_start"
+    ],
+    "registered": "2026-12-28T21:10:51.919449",
+    "last_seen": "2026-12-28T21:10:51.919449"
   }
 }
