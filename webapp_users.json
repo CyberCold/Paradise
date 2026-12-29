@@ -24330,7 +24330,7 @@
         "cf_ray": "a71847872ab8e4e2",
         "screen": "402x874@3",
         "tz_client": "Europe/Riga",
-        "color_depth": null,
+        "color_depth": 0,
         "touch": 5,
         "platform": "iPhone",
         "memory": 0,
@@ -63278,8 +63278,8 @@
     "is_premium": true,
     "source": "webapp",
     "registered": "2026-05-25T11:44:26.878Z",
-    "last_seen": "2026-12-28T07:40:59.062Z",
-    "visit_count": 39,
+    "last_seen": "2026-12-29T11:53:33.794Z",
+    "visit_count": 40,
     "ips": [
       {
         "ip": "2a00:f503:160:3b6d:4c55:e12b:e8f1:1e4b",
@@ -63291,8 +63291,8 @@
         "lat": 56.946,
         "lon": 24.10589,
         "first_seen": "2026-12-28T07:40:59.062Z",
-        "last_seen": "2026-12-28T07:40:59.062Z",
-        "visits": 1
+        "last_seen": "2026-12-29T11:53:33.794Z",
+        "visits": 2
       },
       {
         "ip": "2a00:f503:260:5835:42e4:3958:c784:7cdb",
@@ -63543,6 +63543,44 @@
       }
     ],
     "visits": [
+      {
+        "timestamp": "2026-12-29T11:53:33.794Z",
+        "ip": "2a00:f503:160:3b6d:4c55:e12b:e8f1:1e4b",
+        "country": "LV",
+        "city": "Riga",
+        "region": "Riga",
+        "url": "https://paradiseminiapp.pages.dev/app",
+        "referrer": null,
+        "user_agent": "Mozilla/5.0 (Linux; Android 17; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.107 Mobile Safari/537.36 Telegram-Android/13.4.6 (Samsung SM-A546B; Android 17; SDK 37; HIGH)",
+        "device": "Android Phone",
+        "browser": "Chrome",
+        "browser_version": "159.0.8154.107",
+        "os": "Android",
+        "os_version": "17",
+        "language": "ru",
+        "cf_ray": "a7189ae1dd7ccc30",
+        "screen": "360x780@3",
+        "tz_client": "Europe/Riga",
+        "color_depth": null,
+        "touch": 5,
+        "platform": "Linux aarch64",
+        "memory": 8,
+        "cores": 8,
+        "connection": "4g",
+        "webgl_vendor": null,
+        "webgl_renderer": null,
+        "languages": [
+          "ru",
+          "ru-RU",
+          "en-US"
+        ],
+        "ua_platform": null,
+        "ua_platform_version": null,
+        "ua_architecture": null,
+        "ua_bitness": null,
+        "ua_model": null,
+        "ua_mobile": false
+      },
       {
         "timestamp": "2026-12-28T07:40:59.062Z",
         "ip": "2a00:f503:160:3b6d:4c55:e12b:e8f1:1e4b",
@@ -64639,43 +64677,6 @@
         "ua_bitness": null,
         "ua_model": null,
         "ua_mobile": false
-      },
-      {
-        "timestamp": "2026-09-11T12:03:36.256Z",
-        "ip": "2a00:f503:260:5837:40cc:63b3:99a3:3391",
-        "country": "LV",
-        "city": "Riga",
-        "region": "Riga",
-        "url": "https://paradiseminiapp.pages.dev/app",
-        "referrer": null,
-        "user_agent": "Mozilla/5.0 (Linux; Android 16; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36 Telegram-Android/12.10.1 (Samsung SM-A546B; Android 16; SDK 36; HIGH)",
-        "device": "Android Phone",
-        "browser": "Chrome",
-        "browser_version": "151.0.7922.199",
-        "os": "Android",
-        "os_version": "16",
-        "language": "ru-RU",
-        "cf_ray": "a39687b76d6ecc2e",
-        "screen": "360x780@3",
-        "tz_client": "Europe/Riga",
-        "color_depth": 0,
-        "touch": 5,
-        "platform": "Linux aarch64",
-        "memory": 8,
-        "cores": 8,
-        "connection": "4g",
-        "webgl_vendor": null,
-        "webgl_renderer": null,
-        "languages": [
-          "ru-RU",
-          "en-US"
-        ],
-        "ua_platform": null,
-        "ua_platform_version": null,
-        "ua_architecture": null,
-        "ua_bitness": null,
-        "ua_model": null,
-        "ua_mobile": false
       }
     ],
     "fingerprint": {
@@ -64703,7 +64704,7 @@
       "device": "Android Phone",
       "browser": "Chrome",
       "os": "Android",
-      "updated_at": "2026-12-28T07:40:59.062Z"
+      "updated_at": "2026-12-29T11:53:33.794Z"
     },
     "device_keys": [
       "cd389fba61178af02a3e2b8ff3a55ef6adf8cefc2b0e84ae2b57cd3b05caef1d",
