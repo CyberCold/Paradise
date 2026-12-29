@@ -20974,5 +20974,24 @@
     "username": "⛔️ُ εвяσσđ̉ • ͚ ∞",
     "status": "new",
     "date": "29.12.2026 16:44"
+  },
+  "#1003": {
+    "oid": "#1003",
+    "items": [
+      {
+        "pid": "vozolnew",
+        "product_name": "Vozol",
+        "flavor": "Cherry lemon peach",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nVozol, вкус: Cherry lemon peach, количество: 1",
+    "source_key": "6623819066:40784",
+    "source_chat_id": 6623819066,
+    "source_message_id": 40784,
+    "user_id": 6623819066,
+    "username": "Котэ",
+    "status": "new",
+    "date": "29.12.2026 16:54"
   }
 }
