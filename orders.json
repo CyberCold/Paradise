@@ -21075,5 +21075,30 @@
     "username": "Li",
     "status": "new",
     "date": "29.12.2026 17:39"
+  },
+  "#1008": {
+    "oid": "#1008",
+    "items": [
+      {
+        "pid": "dualextreme",
+        "product_name": "Dual Extreme",
+        "flavor": "Кислые цитрусы",
+        "qty": 1
+      },
+      {
+        "pid": "moon30ml",
+        "product_name": "Moon",
+        "flavor": "Wild Berries Lemonade",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nDual Extreme, вкус: Кислые цитрусы, количество: 1\nMoon, вкус: Wild Berries Lemonade, количество: 1",
+    "source_key": "6347638514:40956",
+    "source_chat_id": 6347638514,
+    "source_message_id": 40956,
+    "user_id": 6347638514,
+    "username": "Кристофер",
+    "status": "new",
+    "date": "29.12.2026 19:12"
   }
 }
