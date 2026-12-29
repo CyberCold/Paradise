@@ -20898,5 +20898,24 @@
     "username": "𝕃𝕒𝕤𝕥𝕠𝕧𝕤𝕜𝕒𝕪𝕒",
     "status": "new",
     "date": "28.12.2026 18:58"
+  },
+  "#0999": {
+    "oid": "#0999",
+    "items": [
+      {
+        "pid": "vozolnew",
+        "product_name": "Vozol",
+        "flavor": "Blueberry watermelon",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nVozol, вкус: Blueberry watermelon, количество: 1",
+    "source_key": "5392792527:40744",
+    "source_chat_id": 5392792527,
+    "source_message_id": 40744,
+    "user_id": 5392792527,
+    "username": "Никитос ",
+    "status": "new",
+    "date": "29.12.2026 12:01"
   }
 }
