@@ -20936,5 +20936,24 @@
     "username": "🇱🇻",
     "status": "new",
     "date": "29.12.2026 14:34"
+  },
+  "#1001": {
+    "oid": "#1001",
+    "items": [
+      {
+        "pid": "vozolnew",
+        "product_name": "Vozol",
+        "flavor": "Lavafire",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nVozol, вкус: Lavafire, количество: 1",
+    "source_key": "797019214:40778",
+    "source_chat_id": 797019214,
+    "source_message_id": 40778,
+    "user_id": 797019214,
+    "username": "yulya",
+    "status": "new",
+    "date": "29.12.2026 15:04"
   }
 }
