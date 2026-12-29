@@ -60028,7 +60028,7 @@
     "id": 6669368644,
     "first_name": "Tatjana",
     "is_premium": false,
-    "visit_count": 2,
+    "visit_count": 3,
     "fingerprint": {
       "screen": "393x873@2.75",
       "timezone": "Europe/Riga",
@@ -60054,7 +60054,7 @@
       "device": "Android Phone",
       "browser": "Chrome",
       "os": "Android",
-      "updated_at": "2026-11-15T11:45:06.831Z"
+      "updated_at": "2026-12-29T15:49:44.390Z"
     },
     "geo": {
       "country": "LV",
@@ -60070,6 +60070,19 @@
     "language_code": "ru",
     "ips": [
       {
+        "ip": "84.15.220.111",
+        "country": "LV",
+        "city": "Riga",
+        "region": "Riga",
+        "isp": "Bite Latvija",
+        "asn": 13194,
+        "lat": 56.946,
+        "lon": 24.1059,
+        "first_seen": "2026-12-29T15:49:44.390Z",
+        "last_seen": "2026-12-29T15:49:44.390Z",
+        "visits": 1
+      },
+      {
         "ip": "84.15.217.132",
         "country": "LV",
         "city": "Riga",
@@ -60084,6 +60097,44 @@
       }
     ],
     "visits": [
+      {
+        "timestamp": "2026-12-29T15:49:44.390Z",
+        "ip": "84.15.220.111",
+        "country": "LV",
+        "city": "Riga",
+        "region": "Riga",
+        "url": "https://paradiseminiapp.pages.dev/app",
+        "referrer": null,
+        "user_agent": "Mozilla/5.0 (Linux; Android 15; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.107 Mobile Safari/537.36 Telegram-Android/13.4.6 (Xiaomi 23124RA7EO; Android 15; SDK 35; HIGH)",
+        "device": "Android Phone",
+        "browser": "Chrome",
+        "browser_version": "159.0.8154.107",
+        "os": "Android",
+        "os_version": "15",
+        "language": "ru",
+        "cf_ray": "a719f4d86ebef055",
+        "screen": "393x873@2.75",
+        "tz_client": "Europe/Riga",
+        "color_depth": null,
+        "touch": 5,
+        "platform": "Linux aarch64",
+        "memory": 4,
+        "cores": 8,
+        "connection": "4g",
+        "webgl_vendor": null,
+        "webgl_renderer": null,
+        "languages": [
+          "ru",
+          "ru-RU",
+          "en-US"
+        ],
+        "ua_platform": null,
+        "ua_platform_version": null,
+        "ua_architecture": null,
+        "ua_bitness": null,
+        "ua_model": null,
+        "ua_mobile": false
+      },
       {
         "timestamp": "2026-11-15T11:45:06.831Z",
         "ip": "84.15.217.132",
@@ -60171,7 +60222,7 @@
       "chat"
     ],
     "registered": "2026-05-22T00:00:00Z",
-    "last_seen": "2026-12-29T17:49:31.809228"
+    "last_seen": "2026-12-29T15:49:44.390Z"
   },
   "8075841158": {
     "id": 8075841158,
@@ -180549,7 +180600,7 @@
         "cf_ray": "a719e467cae06386",
         "screen": "375x854@2.8812501430511475",
         "tz_client": "Europe/Riga",
-        "color_depth": null,
+        "color_depth": 0,
         "touch": 5,
         "platform": "Linux aarch64",
         "memory": 8,
