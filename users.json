@@ -241394,5 +241394,16 @@
     ],
     "registered": "2026-12-29T12:14:06.054896",
     "last_seen": "2026-12-29T12:14:06.054896"
+  },
+  "2068978059": {
+    "id": 2068978059,
+    "first_name": "Sky",
+    "username": "Skystar12345",
+    "source": "bot_start",
+    "sources": [
+      "bot_start"
+    ],
+    "registered": "2026-12-29T13:18:41.959673",
+    "last_seen": "2026-12-29T13:18:41.959673"
   }
 }
