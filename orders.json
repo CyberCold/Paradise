@@ -21050,5 +21050,30 @@
     "username": "⛔️ُ εвяσσđ̉ • ͚ ∞",
     "status": "new",
     "date": "29.12.2026 17:23"
+  },
+  "#1007": {
+    "oid": "#1007",
+    "items": [
+      {
+        "pid": "vozolnew",
+        "product_name": "Vozol",
+        "flavor": "Love 777",
+        "qty": 1
+      },
+      {
+        "pid": "vozolnew",
+        "product_name": "Vozol",
+        "flavor": "Strawberry watermelon",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nVozol, вкус: Love 777, количество: 1\nVozol, вкус: Strawberry watermelon, количество: 1",
+    "source_key": "6549209867:40817",
+    "source_chat_id": 6549209867,
+    "source_message_id": 40817,
+    "user_id": 6549209867,
+    "username": "Li",
+    "status": "new",
+    "date": "29.12.2026 17:39"
   }
 }
