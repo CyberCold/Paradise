@@ -241250,5 +241250,16 @@
     ],
     "registered": "2026-12-28T21:59:19.188415",
     "last_seen": "2026-12-28T22:31:47.164193"
+  },
+  "5907294546": {
+    "id": 5907294546,
+    "first_name": "Game Over",
+    "username": "Riezz7",
+    "source": "bot_start",
+    "sources": [
+      "bot_start"
+    ],
+    "registered": "2026-12-29T11:33:58.224426",
+    "last_seen": "2026-12-29T11:33:58.224426"
   }
 }
