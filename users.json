@@ -243162,9 +243162,10 @@
     "source": "bot_start",
     "sources": [
       "bot_start",
-      "webapp"
+      "webapp",
+      "chat"
     ],
     "registered": "2026-12-30T11:43:40.705534",
-    "last_seen": "2026-12-30T09:45:52.963Z"
+    "last_seen": "2026-12-30T11:48:40.361189"
   }
 }
