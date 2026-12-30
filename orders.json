@@ -21163,5 +21163,24 @@
     "username": "Parad",
     "status": "new",
     "date": "30.12.2026 11:09"
+  },
+  "#1012": {
+    "oid": "#1012",
+    "items": [
+      {
+        "pid": "vozolnew",
+        "product_name": "Vozol",
+        "flavor": "Cola gummies",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nVozol, вкус: Cola gummies, количество: 1",
+    "source_key": "8481733319:41029",
+    "source_chat_id": 8481733319,
+    "source_message_id": 41029,
+    "user_id": 8481733319,
+    "username": "Den",
+    "status": "new",
+    "date": "30.12.2026 11:48"
   }
 }
