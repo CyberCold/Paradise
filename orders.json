@@ -21100,5 +21100,24 @@
     "username": "Кристофер",
     "status": "new",
     "date": "29.12.2026 19:12"
+  },
+  "#1009": {
+    "oid": "#1009",
+    "items": [
+      {
+        "pid": "dualextreme",
+        "product_name": "Dual Extreme",
+        "flavor": "Шампанское персик",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nDual Extreme, вкус: Шампанское персик, количество: 1",
+    "source_key": "8530167965:41014",
+    "source_chat_id": 8530167965,
+    "source_message_id": 41014,
+    "user_id": 8530167965,
+    "username": "Parad",
+    "status": "new",
+    "date": "30.12.2026 10:12"
   }
 }
