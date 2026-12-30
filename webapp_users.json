@@ -104047,7 +104047,7 @@
         "cf_ray": "a71f7bcfb9415438",
         "screen": "384x854@2.8125",
         "tz_client": "Europe/Riga",
-        "color_depth": null,
+        "color_depth": 0,
         "touch": 5,
         "platform": "Linux aarch64",
         "memory": 4,
@@ -180589,9 +180589,22 @@
     "is_premium": false,
     "source": "webapp",
     "registered": "2026-08-08T08:55:47.825Z",
-    "last_seen": "2026-12-29T21:26:15.010Z",
-    "visit_count": 29,
+    "last_seen": "2026-12-30T08:11:29.696Z",
+    "visit_count": 30,
     "ips": [
+      {
+        "ip": "2a03:ec00:b95c:c597::d576:cb4b",
+        "country": "LV",
+        "city": "Riga",
+        "region": "Riga",
+        "isp": "Latvijas Mobilais Telefons SIA",
+        "asn": 24921,
+        "lat": 57.00043,
+        "lon": 24.24437,
+        "first_seen": "2026-12-30T08:11:29.696Z",
+        "last_seen": "2026-12-30T08:11:29.696Z",
+        "visits": 1
+      },
       {
         "ip": "2a03:ec00:b95c:c597:247e:9df3:ade:cc57",
         "country": "LV",
@@ -180750,6 +180763,44 @@
       }
     ],
     "visits": [
+      {
+        "timestamp": "2026-12-30T08:11:29.696Z",
+        "ip": "2a03:ec00:b95c:c597::d576:cb4b",
+        "country": "LV",
+        "city": "Riga",
+        "region": "Riga",
+        "url": "https://paradiseminiapp.pages.dev/app",
+        "referrer": null,
+        "user_agent": "Mozilla/5.0 (Linux; Android 14; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.107 Mobile Safari/537.36 Telegram-Android/13.4.6 (Xiaomi 22126RN91Y; Android 14; SDK 34; AVERAGE)",
+        "device": "Android Phone",
+        "browser": "Chrome",
+        "browser_version": "159.0.8154.107",
+        "os": "Android",
+        "os_version": "14",
+        "language": "ru",
+        "cf_ray": "a71f92f669f7e4cd",
+        "screen": "360x825@2",
+        "tz_client": "Europe/Riga",
+        "color_depth": null,
+        "touch": 5,
+        "platform": "Linux aarch64",
+        "memory": 4,
+        "cores": 8,
+        "connection": "4g",
+        "webgl_vendor": null,
+        "webgl_renderer": null,
+        "languages": [
+          "ru",
+          "ru-RU",
+          "en-US"
+        ],
+        "ua_platform": null,
+        "ua_platform_version": null,
+        "ua_architecture": null,
+        "ua_bitness": null,
+        "ua_model": null,
+        "ua_mobile": false
+      },
       {
         "timestamp": "2026-12-29T21:26:15.010Z",
         "ip": "2a03:ec00:b95c:c597:247e:9df3:ade:cc57",
@@ -181852,16 +181903,16 @@
       }
     ],
     "fingerprint": {
-      "screen": "385x854@1.875",
+      "screen": "360x825@2",
       "timezone": "Europe/Riga",
       "color_depth": 24,
       "touch": 5,
-      "platform": "Linux armv8l",
-      "memory": 2,
+      "platform": "Linux aarch64",
+      "memory": 4,
       "cores": 8,
       "connection": "4g",
-      "webgl_vendor": "Imagination Technologies",
-      "webgl_renderer": "PowerVR SGX Doma",
+      "webgl_vendor": "ARM",
+      "webgl_renderer": "Mali-G52 MC2",
       "languages": [
         "ru",
         "ru-RU",
@@ -181876,13 +181927,13 @@
       "device": "Android Phone",
       "browser": "Chrome",
       "os": "Android",
-      "updated_at": "2026-12-29T21:26:15.010Z"
+      "updated_at": "2026-12-30T08:11:29.696Z"
     },
     "device_keys": [
-      "e3983cc9cace5a53b5474a4614f72871e0e423209a9699556975783104829e33",
-      "d052b4e84a83ac39f8398597b9199d31cffe0cd0ae367276da142acc172df293",
       "ad970ddf570ff7340065dbe0e03680810332b97b79d7ed9ddff8e87a62ed0ffb",
       "2fc11ac453fadc83343d126f1aec66e3a56079ee85f7bbd00e894713be6cb048",
+      "e3983cc9cace5a53b5474a4614f72871e0e423209a9699556975783104829e33",
+      "d052b4e84a83ac39f8398597b9199d31cffe0cd0ae367276da142acc172df293",
       "9b3c58afb430b48da94f1f7d5823b83dc726bf81dbafaa04947a2611a2446e23"
     ],
     "geo": {
