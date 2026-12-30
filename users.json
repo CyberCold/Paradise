@@ -2862,10 +2862,11 @@
     "source": "webapp",
     "sources": [
       "webapp",
-      "bot_start"
+      "bot_start",
+      "chat"
     ],
     "registered": "2026-05-28T14:23:05.269Z",
-    "last_seen": "2026-12-30T08:47:44.399Z"
+    "last_seen": "2026-12-30T10:50:28.674979"
   },
   "568793227": {
     "id": 568793227,
