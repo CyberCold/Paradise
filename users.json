@@ -244594,5 +244594,16 @@
     ],
     "registered": "2026-12-31T10:20:17.853196",
     "last_seen": "2026-12-31T10:20:17.853196"
+  },
+  "8359473502": {
+    "id": 8359473502,
+    "first_name": "Everything logged",
+    "username": "my5487_5her43363181lock_bot",
+    "source": "chat",
+    "sources": [
+      "chat"
+    ],
+    "registered": "2026-12-31T11:41:05.774951",
+    "last_seen": "2026-12-31T11:41:05.774951"
   }
 }
