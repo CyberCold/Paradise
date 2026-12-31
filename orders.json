@@ -21340,5 +21340,24 @@
     "username": "Den",
     "status": "new",
     "date": "31.12.2026 13:57"
+  },
+  "#1021": {
+    "oid": "#1021",
+    "items": [
+      {
+        "pid": "vozolnew",
+        "product_name": "Vozol",
+        "flavor": "Cherry vanilla cream",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nVozol, вкус: Cherry vanilla cream, количество: 1",
+    "source_key": "943575960:41406",
+    "source_chat_id": 943575960,
+    "source_message_id": 41406,
+    "user_id": 943575960,
+    "username": "Kin",
+    "status": "new",
+    "date": "31.12.2026 15:36"
   }
 }
