@@ -245259,5 +245259,16 @@
     ],
     "registered": "2026-12-31T17:18:17.035Z",
     "last_seen": "2026-12-31T17:18:17.035Z"
+  },
+  "9040574965": {
+    "id": 9040574965,
+    "first_name": "Paul",
+    "username": "federico_valvarde8",
+    "source": "bot_start",
+    "sources": [
+      "bot_start"
+    ],
+    "registered": "2026-12-31T20:39:21.005449",
+    "last_seen": "2026-12-31T20:39:21.005449"
   }
 }
