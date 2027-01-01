@@ -190313,7 +190313,7 @@
     "username": "kiwowr",
     "language_code": "ru",
     "is_premium": false,
-    "visit_count": 11,
+    "visit_count": 12,
     "ips": [
       {
         "ip": "2a00:808:112:cf81:bdb6:8830:73a4:e1d4",
@@ -190338,11 +190338,47 @@
         "lat": 56.946,
         "lon": 24.10589,
         "first_seen": "2026-10-11T09:52:34.537Z",
-        "last_seen": "2027-01-01T15:02:42.447Z",
-        "visits": 7
+        "last_seen": "2027-01-01T15:03:01.219Z",
+        "visits": 8
       }
     ],
     "visits": [
+      {
+        "timestamp": "2027-01-01T15:03:01.219Z",
+        "ip": "77.38.175.187",
+        "country": "LV",
+        "city": "Riga",
+        "region": "Riga",
+        "url": "https://paradiseminiapp.pages.dev/app",
+        "referrer": null,
+        "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148",
+        "device": "iPhone",
+        "browser": "unknown",
+        "browser_version": null,
+        "os": "iOS",
+        "os_version": "18.7",
+        "language": "ru",
+        "cf_ray": "a73268889e80ef85",
+        "screen": "402x874@3",
+        "tz_client": "Europe/Riga",
+        "color_depth": null,
+        "touch": 5,
+        "platform": "iPhone",
+        "memory": 0,
+        "cores": 4,
+        "connection": null,
+        "webgl_vendor": null,
+        "webgl_renderer": null,
+        "languages": [
+          "ru"
+        ],
+        "ua_platform": null,
+        "ua_platform_version": null,
+        "ua_architecture": null,
+        "ua_bitness": null,
+        "ua_model": null,
+        "ua_mobile": false
+      },
       {
         "timestamp": "2027-01-01T15:02:42.447Z",
         "ip": "77.38.175.187",
@@ -190361,7 +190397,7 @@
         "cf_ray": "a73268132e43a881",
         "screen": "402x874@3",
         "tz_client": "Europe/Riga",
-        "color_depth": null,
+        "color_depth": 0,
         "touch": 5,
         "platform": "iPhone",
         "memory": 0,
@@ -190763,7 +190799,7 @@
       "device": "iPhone",
       "browser": "unknown",
       "os": "iOS",
-      "updated_at": "2027-01-01T15:02:42.447Z"
+      "updated_at": "2027-01-01T15:03:01.219Z"
     },
     "device_keys": [
       "2f839fb265c0f95fdcd1b29768a4a96577691be1da0cd604701383d07f5c5ed3",
@@ -190785,7 +190821,7 @@
       "webapp"
     ],
     "registered": "2026-10-09T22:44:04.439953",
-    "last_seen": "2027-01-01T15:02:42.447Z"
+    "last_seen": "2027-01-01T17:03:38.828100"
   },
   "805523810": {
     "id": 805523810,
