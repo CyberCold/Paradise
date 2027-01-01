@@ -21397,5 +21397,30 @@
     "username": "###",
     "status": "new",
     "date": "01.01.2027 13:31"
+  },
+  "#1024": {
+    "oid": "#1024",
+    "items": [
+      {
+        "pid": "dual20mg",
+        "product_name": "Dual",
+        "flavor": "Ледяная черника",
+        "qty": 1
+      },
+      {
+        "pid": "vozolnew",
+        "product_name": "Vozol",
+        "flavor": "Peach Ice",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nDual, вкус: Ледяная черника, количество: 1\nVozol, вкус: Peach Ice, количество: 1",
+    "source_key": "1027661184:41427",
+    "source_chat_id": 1027661184,
+    "source_message_id": 41427,
+    "user_id": 1027661184,
+    "username": "Лиза ×>×",
+    "status": "new",
+    "date": "01.01.2027 16:47"
   }
 }
