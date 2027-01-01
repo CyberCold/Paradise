@@ -21378,5 +21378,24 @@
     "username": "💕ɴᴀsᴛʏᴀ.ᴀᴀ🌿",
     "status": "new",
     "date": "01.01.2027 10:09"
+  },
+  "#1023": {
+    "oid": "#1023",
+    "items": [
+      {
+        "pid": "vozolnew",
+        "product_name": "Vozol",
+        "flavor": "Berry peach",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nVozol, вкус: Berry peach, количество: 1",
+    "source_key": "1357708699:41421",
+    "source_chat_id": 1357708699,
+    "source_message_id": 41421,
+    "user_id": 1357708699,
+    "username": "###",
+    "status": "new",
+    "date": "01.01.2027 13:31"
   }
 }
