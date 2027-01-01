@@ -53950,8 +53950,21 @@
     "username": "Paad23645",
     "language_code": "ru",
     "is_premium": false,
-    "visit_count": 9,
+    "visit_count": 10,
     "ips": [
+      {
+        "ip": "2a00:808:100:be41::5f40:3393",
+        "country": "LV",
+        "city": "Vecumnieki",
+        "region": "Bauska Municipality",
+        "isp": "Tele2 Latvia",
+        "asn": 1257,
+        "lat": 56.60608,
+        "lon": 24.52232,
+        "first_seen": "2027-01-01T13:35:30.897Z",
+        "last_seen": "2027-01-01T13:35:30.897Z",
+        "visits": 1
+      },
       {
         "ip": "2a00:808:13a:fff7::130b:ad70",
         "country": "LV",
@@ -54019,6 +54032,43 @@
       }
     ],
     "visits": [
+      {
+        "timestamp": "2027-01-01T13:35:30.897Z",
+        "ip": "2a00:808:100:be41::5f40:3393",
+        "country": "LV",
+        "city": "Vecumnieki",
+        "region": "Bauska Municipality",
+        "url": "https://paradiseminiapp.pages.dev/app",
+        "referrer": null,
+        "user_agent": "Mozilla/5.0 (Linux; Android 14; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.107 Mobile Safari/537.36 Telegram-Android/13.4.6 (Samsung SM-A135F; Android 14; SDK 34; LOW)",
+        "device": "Android Phone",
+        "browser": "Chrome",
+        "browser_version": "159.0.8154.107",
+        "os": "Android",
+        "os_version": "14",
+        "language": "ru-RU",
+        "cf_ray": "a731e85a097ba85d",
+        "screen": "384x857@2.8125",
+        "tz_client": "Europe/Riga",
+        "color_depth": null,
+        "touch": 5,
+        "platform": "Linux armv8l",
+        "memory": 4,
+        "cores": 8,
+        "connection": "4g",
+        "webgl_vendor": null,
+        "webgl_renderer": null,
+        "languages": [
+          "ru-RU",
+          "en-US"
+        ],
+        "ua_platform": null,
+        "ua_platform_version": null,
+        "ua_architecture": null,
+        "ua_bitness": null,
+        "ua_model": null,
+        "ua_mobile": false
+      },
       {
         "timestamp": "2026-12-01T12:31:13.697Z",
         "ip": "2a00:808:13a:fff7::130b:ad70",
@@ -54368,7 +54418,6 @@
       "webgl_vendor": "ARM",
       "webgl_renderer": "Mali-G52",
       "languages": [
-        "ru",
         "ru-RU",
         "en-US"
       ],
@@ -54381,23 +54430,23 @@
       "device": "Android Phone",
       "browser": "Chrome",
       "os": "Android",
-      "updated_at": "2026-12-01T12:31:13.697Z"
+      "updated_at": "2027-01-01T13:35:30.897Z"
     },
     "device_keys": [
       "e85f99c5240feab72e775ffc37cabc58f3f9672ffa1b331bff5d200d3567e6cf",
-      "03a22d9a0d1b0e7b7a2147361a2f24e12a57dc11332c88925f2043ad36ca7398",
       "cb1dcec528fed09c1a8160918418cffdaf88e2153b335fd67e99666cab0b100f",
+      "03a22d9a0d1b0e7b7a2147361a2f24e12a57dc11332c88925f2043ad36ca7398",
       "3657a4cfccf359df7f180b22b823c5c8ff256f9c87e3fda47132ca9452822583"
     ],
     "geo": {
       "country": "LV",
-      "city": "Jumprava",
-      "region": "Ogre",
+      "city": "Vecumnieki",
+      "region": "Bauska Municipality",
       "timezone": "Europe/Riga",
       "asn": 1257,
       "isp": "Tele2 Latvia",
-      "lat": 56.67613,
-      "lon": 24.9721
+      "lat": 56.60608,
+      "lon": 24.52232
     },
     "source": "chat",
     "sources": [
@@ -54405,7 +54454,7 @@
       "webapp"
     ],
     "registered": "2026-05-26T10:02:59.350Z",
-    "last_seen": "2026-12-01T15:14:52.462807"
+    "last_seen": "2027-01-01T13:35:30.897Z"
   },
   "2045336292": {
     "id": 2045336292,
@@ -246391,7 +246440,7 @@
         "cf_ray": "a731e2b88c55cc3b",
         "screen": "384x832@2.8125",
         "tz_client": "Europe/Riga",
-        "color_depth": null,
+        "color_depth": 0,
         "touch": 5,
         "platform": "Linux aarch64",
         "memory": 4,
