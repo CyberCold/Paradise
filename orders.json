@@ -21359,5 +21359,24 @@
     "username": "Kin",
     "status": "new",
     "date": "31.12.2026 15:36"
+  },
+  "#1022": {
+    "oid": "#1022",
+    "items": [
+      {
+        "pid": "vozolnew",
+        "product_name": "Vozol",
+        "flavor": "Grape Ice",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nVozol, вкус: Grape Ice, количество: 1",
+    "source_key": "840137114:41416",
+    "source_chat_id": 840137114,
+    "source_message_id": 41416,
+    "user_id": 840137114,
+    "username": "💕ɴᴀsᴛʏᴀ.ᴀᴀ🌿",
+    "status": "new",
+    "date": "01.01.2027 10:09"
   }
 }
