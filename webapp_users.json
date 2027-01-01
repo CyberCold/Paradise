@@ -125926,7 +125926,7 @@
         "cf_ray": "a734c5e2b8e9b807",
         "screen": "402x874@3",
         "tz_client": "Europe/Riga",
-        "color_depth": null,
+        "color_depth": 0,
         "touch": 5,
         "platform": "iPhone",
         "memory": 0,
@@ -141339,9 +141339,22 @@
     "is_premium": false,
     "source": "webapp",
     "registered": "2026-08-30T07:43:27.564Z",
-    "last_seen": "2026-10-03T11:39:35.052Z",
-    "visit_count": 4,
+    "last_seen": "2027-01-01T22:47:37.226Z",
+    "visit_count": 5,
     "ips": [
+      {
+        "ip": "2a00:808:148:f17f:e467:599:2f19:5f96",
+        "country": "LV",
+        "city": "Saldus",
+        "region": "Saldus Rajons",
+        "isp": "Tele2 Latvia",
+        "asn": 1257,
+        "lat": 56.66363,
+        "lon": 22.48807,
+        "first_seen": "2027-01-01T22:47:37.226Z",
+        "last_seen": "2027-01-01T22:47:37.226Z",
+        "visits": 1
+      },
       {
         "ip": "2a03:ec00:b97d:1899:b8b6:81ff:fecb:e295",
         "country": "LV",
@@ -141396,6 +141409,44 @@
       }
     ],
     "visits": [
+      {
+        "timestamp": "2027-01-01T22:47:37.226Z",
+        "ip": "2a00:808:148:f17f:e467:599:2f19:5f96",
+        "country": "LV",
+        "city": "Saldus",
+        "region": "Saldus Rajons",
+        "url": "https://paradiseminiapp.pages.dev/app",
+        "referrer": null,
+        "user_agent": "Mozilla/5.0 (Linux; Android 17; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/162.0.8222.0 Mobile Safari/537.36 Telegram-Android/13.5.0 (Xiaomi 25102PCBEG; Android 17; SDK 37; HIGH)",
+        "device": "Android Phone",
+        "browser": "Chrome",
+        "browser_version": "162.0.8222.0",
+        "os": "Android",
+        "os_version": "17",
+        "language": "ru",
+        "cf_ray": "a73511198904e4d2",
+        "screen": "400x870@3",
+        "tz_client": "Europe/Riga",
+        "color_depth": null,
+        "touch": 5,
+        "platform": "Linux aarch64",
+        "memory": 8,
+        "cores": 8,
+        "connection": "4g",
+        "webgl_vendor": null,
+        "webgl_renderer": null,
+        "languages": [
+          "ru",
+          "ru-RU",
+          "en-US"
+        ],
+        "ua_platform": null,
+        "ua_platform_version": null,
+        "ua_architecture": null,
+        "ua_bitness": null,
+        "ua_model": null,
+        "ua_mobile": false
+      },
       {
         "timestamp": "2026-10-03T11:39:35.052Z",
         "ip": "2a03:ec00:b97d:1899:b8b6:81ff:fecb:e295",
@@ -141573,7 +141624,7 @@
       "device": "Android Phone",
       "browser": "Chrome",
       "os": "Android",
-      "updated_at": "2026-10-03T11:39:35.052Z"
+      "updated_at": "2027-01-01T22:47:37.226Z"
     },
     "device_keys": [
       "49460d23c0f12499fa34878f759b8a0743baa367fa60cd098dcda1d4201a062a",
@@ -141583,13 +141634,13 @@
     ],
     "geo": {
       "country": "LV",
-      "city": "Riga",
-      "region": "Riga",
+      "city": "Saldus",
+      "region": "Saldus Rajons",
       "timezone": "Europe/Riga",
-      "asn": 24921,
-      "isp": "Latvijas Mobilais Telefons SIA",
-      "lat": 56.946,
-      "lon": 24.1059
+      "asn": 1257,
+      "isp": "Tele2 Latvia",
+      "lat": 56.66363,
+      "lon": 22.48807
     }
   },
   "2065941330": {
