@@ -21624,5 +21624,36 @@
     "username": "guakamoli",
     "status": "new",
     "date": "02.01.2027 17:25"
+  },
+  "#1035": {
+    "oid": "#1035",
+    "items": [
+      {
+        "pid": "dual20mg",
+        "product_name": "Dual",
+        "flavor": "Ледяное манго с апельсином",
+        "qty": 1
+      },
+      {
+        "pid": "bjorn20mg",
+        "product_name": "Bjorn",
+        "flavor": "Кислая черника и малина",
+        "qty": 1
+      },
+      {
+        "pid": "bjorn20mg",
+        "product_name": "Bjorn",
+        "flavor": "Яблоко персик",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nDual, вкус: Ледяное манго с апельсином, количество: 1\nBjorn, вкус: Кислая черника и малина, количество: 1\nBjorn, вкус: Яблоко персик, количество: 1",
+    "source_key": "1348365199:41591",
+    "source_chat_id": 1348365199,
+    "source_message_id": 41591,
+    "user_id": 1348365199,
+    "username": "Артурка 😴",
+    "status": "new",
+    "date": "02.01.2027 17:35"
   }
 }
