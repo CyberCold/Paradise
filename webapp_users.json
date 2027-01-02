@@ -50780,7 +50780,7 @@
         "cf_ray": "a73aa4014d477121",
         "screen": "390x844@3",
         "tz_client": "Europe/Riga",
-        "color_depth": null,
+        "color_depth": 0,
         "touch": 5,
         "platform": "iPhone",
         "memory": 0,
@@ -182305,9 +182305,22 @@
     "is_premium": false,
     "source": "webapp",
     "registered": "2026-08-07T07:13:30.179Z",
-    "last_seen": "2026-12-14T00:01:13.378Z",
-    "visit_count": 23,
+    "last_seen": "2027-01-02T15:23:09.210Z",
+    "visit_count": 24,
     "ips": [
+      {
+        "ip": "2a00:808:11c:dad0:837:1b3c:b0c5:80ea",
+        "country": "LV",
+        "city": "Riga",
+        "region": "Riga",
+        "isp": "Tele2 Latvia",
+        "asn": 1257,
+        "lat": 56.946,
+        "lon": 24.10589,
+        "first_seen": "2027-01-02T15:23:09.210Z",
+        "last_seen": "2027-01-02T15:23:09.210Z",
+        "visits": 1
+      },
       {
         "ip": "2a00:808:13a:d823:b16e:737d:d8b3:a309",
         "country": "LV",
@@ -182388,6 +182401,42 @@
       }
     ],
     "visits": [
+      {
+        "timestamp": "2027-01-02T15:23:09.210Z",
+        "ip": "2a00:808:11c:dad0:837:1b3c:b0c5:80ea",
+        "country": "LV",
+        "city": "Riga",
+        "region": "Riga",
+        "url": "https://paradiseminiapp.pages.dev/app",
+        "referrer": null,
+        "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148",
+        "device": "iPhone",
+        "browser": "unknown",
+        "browser_version": null,
+        "os": "iOS",
+        "os_version": "18.7",
+        "language": "en-GB",
+        "cf_ray": "a73ac366196a7125",
+        "screen": "402x874@3",
+        "tz_client": "Europe/Riga",
+        "color_depth": null,
+        "touch": 5,
+        "platform": "iPhone",
+        "memory": 0,
+        "cores": 4,
+        "connection": null,
+        "webgl_vendor": null,
+        "webgl_renderer": null,
+        "languages": [
+          "en-GB"
+        ],
+        "ua_platform": null,
+        "ua_platform_version": null,
+        "ua_architecture": null,
+        "ua_bitness": null,
+        "ua_model": null,
+        "ua_mobile": false
+      },
       {
         "timestamp": "2026-12-14T00:01:13.378Z",
         "ip": "93.177.249.59",
@@ -183240,7 +183289,7 @@
       "device": "iPhone",
       "browser": "unknown",
       "os": "iOS",
-      "updated_at": "2026-12-14T00:01:13.378Z"
+      "updated_at": "2027-01-02T15:23:09.210Z"
     },
     "device_keys": [
       "6c1c27f1f394e61eb042878e00f05208d16342cbd28b21d024b9079f8f68ea12",
@@ -183252,10 +183301,10 @@
       "city": "Riga",
       "region": "Riga",
       "timezone": "Europe/Riga",
-      "asn": 20910,
-      "isp": "BALTCOM Broadband Customers",
-      "lat": 57.00043,
-      "lon": 24.24437
+      "asn": 1257,
+      "isp": "Tele2 Latvia",
+      "lat": 56.946,
+      "lon": 24.10589
     }
   },
   "8530167965": {
