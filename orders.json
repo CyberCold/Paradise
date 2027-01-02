@@ -21517,5 +21517,30 @@
     "username": "Ростик",
     "status": "new",
     "date": "02.01.2027 14:12"
+  },
+  "#1030": {
+    "oid": "#1030",
+    "items": [
+      {
+        "pid": "vozolnew",
+        "product_name": "Vozol",
+        "flavor": "Watermelon bubble gum",
+        "qty": 1
+      },
+      {
+        "pid": "vozolnew",
+        "product_name": "Vozol",
+        "flavor": "Blue raspberry",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотела бы уточнить информацию по товару:\nVozol, вкус: Watermelon bubble gum, количество: 1\nVozol, вкус: Blue raspberry, количество: 1",
+    "source_key": "5166507064:41567",
+    "source_chat_id": 5166507064,
+    "source_message_id": 41567,
+    "user_id": 5166507064,
+    "username": "SAMANTA",
+    "status": "new",
+    "date": "02.01.2027 15:41"
   }
 }
