@@ -103442,7 +103442,7 @@
     "username": "fipbp",
     "language_code": "ru",
     "is_premium": false,
-    "visit_count": 17,
+    "visit_count": 18,
     "ips": [
       {
         "ip": "2a00:808:133:af62::597c:dc3b",
@@ -103454,8 +103454,8 @@
         "lat": 56.8162,
         "lon": 24.61401,
         "first_seen": "2026-12-02T14:19:26.244Z",
-        "last_seen": "2026-12-29T14:14:55.631Z",
-        "visits": 4
+        "last_seen": "2027-01-02T02:56:24.240Z",
+        "visits": 5
       },
       {
         "ip": "2a00:808:101:bdb8::3e19:7e35",
@@ -103563,6 +103563,44 @@
       }
     ],
     "visits": [
+      {
+        "timestamp": "2027-01-02T02:56:24.240Z",
+        "ip": "2a00:808:133:af62::597c:dc3b",
+        "country": "LV",
+        "city": "Ogre",
+        "region": "Ogre",
+        "url": "https://paradiseminiapp.pages.dev/app",
+        "referrer": null,
+        "user_agent": "Mozilla/5.0 (Linux; Android 15; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.107 Mobile Safari/537.36 Telegram-Android/13.1.1 (Samsung SM-A156B; Android 15; SDK 35; AVERAGE)",
+        "device": "Android Phone",
+        "browser": "Chrome",
+        "browser_version": "159.0.8154.107",
+        "os": "Android",
+        "os_version": "15",
+        "language": "ru",
+        "cf_ray": "a7367d8748735434",
+        "screen": "384x832@2.8125",
+        "tz_client": "Europe/Riga",
+        "color_depth": null,
+        "touch": 5,
+        "platform": "Linux aarch64",
+        "memory": 4,
+        "cores": 8,
+        "connection": "4g",
+        "webgl_vendor": null,
+        "webgl_renderer": null,
+        "languages": [
+          "ru",
+          "ru-RU",
+          "en-US"
+        ],
+        "ua_platform": null,
+        "ua_platform_version": null,
+        "ua_architecture": null,
+        "ua_bitness": null,
+        "ua_model": null,
+        "ua_mobile": false
+      },
       {
         "timestamp": "2026-12-29T14:14:55.631Z",
         "ip": "2a00:808:133:af62::597c:dc3b",
@@ -104232,7 +104270,7 @@
       "device": "Android Phone",
       "browser": "Chrome",
       "os": "Android",
-      "updated_at": "2026-12-29T14:14:55.631Z"
+      "updated_at": "2027-01-02T02:56:24.240Z"
     },
     "device_keys": [
       "b66db8da77faf93eeee664cdc2023c25c92ebdcc8f815c1a07998e3d64648bba",
@@ -104256,7 +104294,7 @@
       "webapp"
     ],
     "registered": "2026-07-20T15:52:20.756Z",
-    "last_seen": "2026-12-29T14:14:55.631Z"
+    "last_seen": "2027-01-02T02:56:24.240Z"
   },
   "1307451305": {
     "id": 1307451305,
@@ -222586,7 +222624,7 @@
         "cf_ray": "a735e3482bc7e4cd",
         "screen": "390x844@3",
         "tz_client": "Europe/Riga",
-        "color_depth": null,
+        "color_depth": 0,
         "touch": 5,
         "platform": "iPhone",
         "memory": 0,
