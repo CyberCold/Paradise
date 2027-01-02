@@ -21599,5 +21599,30 @@
     "username": "Jana",
     "status": "new",
     "date": "02.01.2027 16:56"
+  },
+  "#1034": {
+    "oid": "#1034",
+    "items": [
+      {
+        "pid": "vozolnew",
+        "product_name": "Vozol",
+        "flavor": "Love 777",
+        "qty": 1
+      },
+      {
+        "pid": "bjorn20mg",
+        "product_name": "Bjorn",
+        "flavor": "Маракуйя апельсин гуава",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nVozol, вкус: Love 777, количество: 1\nBjorn, вкус: Маракуйя апельсин гуава, количество: 1",
+    "source_key": "8716402981:41578",
+    "source_chat_id": 8716402981,
+    "source_message_id": 41578,
+    "user_id": 8716402981,
+    "username": "guakamoli",
+    "status": "new",
+    "date": "02.01.2027 17:25"
   }
 }
