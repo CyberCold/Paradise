@@ -97890,7 +97890,7 @@
     "username": "Olenjka9",
     "language_code": "ru",
     "is_premium": false,
-    "visit_count": 15,
+    "visit_count": 16,
     "ips": [
       {
         "ip": "5.241.143.58",
@@ -97960,15 +97960,15 @@
       {
         "ip": "87.110.79.187",
         "country": "LV",
-        "city": "Riga",
-        "region": "Riga",
+        "city": "Ilūkste",
+        "region": "Augšdaugava Municipality",
         "isp": "Address pool for LTC-HOME customers",
         "asn": 12578,
         "lat": 56.946,
         "lon": 24.10589,
         "first_seen": "2026-08-21T05:11:20.823Z",
-        "last_seen": "2026-10-31T10:05:42.160Z",
-        "visits": 2
+        "last_seen": "2027-01-02T06:19:24.424Z",
+        "visits": 3
       },
       {
         "ip": "5.241.150.194",
@@ -97998,6 +97998,43 @@
       }
     ],
     "visits": [
+      {
+        "timestamp": "2027-01-02T06:19:24.424Z",
+        "ip": "87.110.79.187",
+        "country": "LV",
+        "city": "Ilūkste",
+        "region": "Augšdaugava Municipality",
+        "url": "https://paradiseminiapp.pages.dev/app",
+        "referrer": null,
+        "user_agent": "Mozilla/5.0 (Linux; Android 17; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.107 Mobile Safari/537.36 Telegram-Android/13.5.0 (Samsung SM-S942B; Android 17; SDK 37; HIGH)",
+        "device": "Android Phone",
+        "browser": "Chrome",
+        "browser_version": "159.0.8154.107",
+        "os": "Android",
+        "os_version": "17",
+        "language": "ru-RU",
+        "cf_ray": "a737a6e56c85e4ea",
+        "screen": "360x780@3",
+        "tz_client": "Europe/Riga",
+        "color_depth": null,
+        "touch": 5,
+        "platform": "Linux aarch64",
+        "memory": 8,
+        "cores": 10,
+        "connection": "4g",
+        "webgl_vendor": null,
+        "webgl_renderer": null,
+        "languages": [
+          "ru-RU",
+          "en-US"
+        ],
+        "ua_platform": null,
+        "ua_platform_version": null,
+        "ua_architecture": null,
+        "ua_bitness": null,
+        "ua_model": null,
+        "ua_mobile": false
+      },
       {
         "timestamp": "2026-12-11T07:18:26.746Z",
         "ip": "5.241.143.58",
@@ -98570,8 +98607,8 @@
       "memory": 8,
       "cores": 10,
       "connection": "4g",
-      "webgl_vendor": "Samsung Electronics Co., Ltd.",
-      "webgl_renderer": "ANGLE ((Samsung Xclipse 960) on Vulkan 1.4.304)",
+      "webgl_vendor": "Google Inc. (Samsung Electronics Co., Ltd.)",
+      "webgl_renderer": "ANGLE (Samsung Electronics Co. Ltd., ANGLE ((Samsung Xclipse 960) on Vulkan 1.4.304), OpenGL ES 3.2)",
       "languages": [
         "ru-RU",
         "en-US"
@@ -98585,10 +98622,11 @@
       "device": "Android Phone",
       "browser": "Chrome",
       "os": "Android",
-      "updated_at": "2026-12-11T07:18:26.746Z"
+      "updated_at": "2027-01-02T06:19:24.424Z"
     },
     "device_keys": [
       "4b3600bbe4a428137087bf05ca3e92a4a084a5292975d4f90060ed12dcc1c082",
+      "af806b96eacacf8837b8d51a5f69b10dc334fc3824f0b35f6cd48472c7cd94f0",
       "16a6cb43283c9193b7fb7dd3c1f711efd531a86ae6da8bea296e95bfecdec080",
       "dddacf2385608d955fdb2e5772a115fe2ca677316ae03b6e05d55e635fa8c190",
       "5f58192f9dd6a3474c64be301fe03848ef08dd964e5ea5cade393602db6348f9",
@@ -98597,13 +98635,13 @@
     ],
     "geo": {
       "country": "LV",
-      "city": "Riga",
-      "region": "Riga",
+      "city": "Ilūkste",
+      "region": "Augšdaugava Municipality",
       "timezone": "Europe/Riga",
-      "asn": 1257,
-      "isp": "Mobile Services Latvia",
-      "lat": 56.946,
-      "lon": 24.10589
+      "asn": 12578,
+      "isp": "Address pool for LTC-HOME customers",
+      "lat": 55.97754,
+      "lon": 26.29655
     },
     "source": "chat",
     "sources": [
@@ -98612,7 +98650,7 @@
       "webapp"
     ],
     "registered": "2026-07-14T11:29:43.323998",
-    "last_seen": "2026-12-11T07:18:26.746Z"
+    "last_seen": "2027-01-02T06:19:24.424Z"
   },
   "5430864971": {
     "id": 5430864971,
@@ -103581,7 +103619,7 @@
         "cf_ray": "a7367d8748735434",
         "screen": "384x832@2.8125",
         "tz_client": "Europe/Riga",
-        "color_depth": null,
+        "color_depth": 0,
         "touch": 5,
         "platform": "Linux aarch64",
         "memory": 4,
