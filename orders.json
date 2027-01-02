@@ -21561,5 +21561,24 @@
     "username": "Sofa",
     "status": "new",
     "date": "02.01.2027 15:56"
+  },
+  "#1032": {
+    "oid": "#1032",
+    "items": [
+      {
+        "pid": "dojo",
+        "product_name": "Dojo Sphere X",
+        "flavor": "Sour Apple B-POP",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nDojo Sphere X, вкус: Sour Apple B-POP, количество: 1",
+    "source_key": "6518339689:41575",
+    "source_chat_id": 6518339689,
+    "source_message_id": 41575,
+    "user_id": 6518339689,
+    "username": "Qq",
+    "status": "new",
+    "date": "02.01.2027 16:31"
   }
 }
