@@ -21655,5 +21655,36 @@
     "username": "Артурка 😴",
     "status": "new",
     "date": "02.01.2027 17:35"
+  },
+  "#1036": {
+    "oid": "#1036",
+    "items": [
+      {
+        "pid": "moon30ml",
+        "product_name": "Moon",
+        "flavor": "Wild Berries Lemonade",
+        "qty": 1
+      },
+      {
+        "pid": "moon30ml",
+        "product_name": "Moon",
+        "flavor": "Cherry Dr.Pepper",
+        "qty": 1
+      },
+      {
+        "pid": "moon30ml",
+        "product_name": "Moon",
+        "flavor": "Strawberry Cherry Raspberry",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nMoon, вкус: Wild Berries Lemonade, количество: 1\nMoon, вкус: Cherry Dr.Pepper, количество: 1\nMoon, вкус: Strawberry Cherry Raspberry, количество: 1",
+    "source_key": "698902048:41593",
+    "source_chat_id": 698902048,
+    "source_message_id": 41593,
+    "user_id": 698902048,
+    "username": "Евгений",
+    "status": "new",
+    "date": "02.01.2027 17:36"
   }
 }
