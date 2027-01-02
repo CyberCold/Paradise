@@ -21441,5 +21441,24 @@
     "username": "Дмитрий",
     "status": "new",
     "date": "01.01.2027 17:41"
+  },
+  "#1026": {
+    "oid": "#1026",
+    "items": [
+      {
+        "pid": "vozolnew",
+        "product_name": "Vozol",
+        "flavor": "Dragon fruit banana cherry",
+        "qty": 1
+      }
+    ],
+    "raw_text": "Здравствуйте! Хотел(а) бы уточнить информацию по товару:\nVozol, вкус: Dragon fruit banana cherry, количество: 1",
+    "source_key": "9117779665:41441",
+    "source_chat_id": 9117779665,
+    "source_message_id": 41441,
+    "user_id": 9117779665,
+    "username": "Ri",
+    "status": "new",
+    "date": "02.01.2027 11:15"
   }
 }
