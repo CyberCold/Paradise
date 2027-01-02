@@ -98833,6 +98833,110 @@
       "lon": 24.1059
     }
   },
+  "1348365199": {
+    "id": 1348365199,
+    "first_name": "Артурка 😴",
+    "last_name": "",
+    "username": "cirshon",
+    "language_code": "ru",
+    "is_premium": false,
+    "source": "webapp",
+    "registered": "2027-01-02T15:32:56.856Z",
+    "last_seen": "2027-01-02T15:32:56.856Z",
+    "visit_count": 1,
+    "ips": [
+      {
+        "ip": "2a00:f503:276:ffa7:f46d:53ac:b70a:703e",
+        "country": "LV",
+        "city": "Riga",
+        "region": "Riga",
+        "isp": "Bite Latvija    users",
+        "asn": 13194,
+        "lat": 56.946,
+        "lon": 24.10589,
+        "first_seen": "2027-01-02T15:32:56.856Z",
+        "last_seen": "2027-01-02T15:32:56.856Z",
+        "visits": 1
+      }
+    ],
+    "visits": [
+      {
+        "timestamp": "2027-01-02T15:32:56.856Z",
+        "ip": "2a00:f503:276:ffa7:f46d:53ac:b70a:703e",
+        "country": "LV",
+        "city": "Riga",
+        "region": "Riga",
+        "url": "https://paradiseminiapp.pages.dev/app",
+        "referrer": null,
+        "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148",
+        "device": "iPhone",
+        "browser": "unknown",
+        "browser_version": null,
+        "os": "iOS",
+        "os_version": "18.7",
+        "language": "ru",
+        "cf_ray": "a73ad1bf2823b11b",
+        "screen": "440x956@3",
+        "tz_client": "Europe/Riga",
+        "color_depth": null,
+        "touch": 5,
+        "platform": "iPhone",
+        "memory": 0,
+        "cores": 4,
+        "connection": null,
+        "webgl_vendor": null,
+        "webgl_renderer": null,
+        "languages": [
+          "ru"
+        ],
+        "ua_platform": null,
+        "ua_platform_version": null,
+        "ua_architecture": null,
+        "ua_bitness": null,
+        "ua_model": null,
+        "ua_mobile": false
+      }
+    ],
+    "fingerprint": {
+      "screen": "440x956@3",
+      "timezone": "Europe/Riga",
+      "color_depth": 24,
+      "touch": 5,
+      "platform": "iPhone",
+      "memory": 0,
+      "cores": 4,
+      "connection": null,
+      "webgl_vendor": "Apple Inc.",
+      "webgl_renderer": "Apple GPU",
+      "languages": [
+        "ru"
+      ],
+      "ua_platform": null,
+      "ua_platform_version": null,
+      "ua_architecture": null,
+      "ua_bitness": null,
+      "ua_model": null,
+      "ua_mobile": false,
+      "device": "iPhone",
+      "browser": "unknown",
+      "os": "iOS",
+      "updated_at": "2027-01-02T15:32:56.856Z"
+    },
+    "device_keys": [
+      "d430177b1197f549240c1764b255335a553013e3a8382e38daa4ee7d1bb497d0",
+      "038089309392cb343d9f1af99a7fafc8d05079d7a4298118897ccc63133a421f"
+    ],
+    "geo": {
+      "country": "LV",
+      "city": "Riga",
+      "region": "Riga",
+      "timezone": "Europe/Riga",
+      "asn": 13194,
+      "isp": "Bite Latvija    users",
+      "lat": 56.946,
+      "lon": 24.10589
+    }
+  },
   "1350105420": {
     "id": 1350105420,
     "first_name": "Hammer",
@@ -182419,7 +182523,7 @@
         "cf_ray": "a73ac366196a7125",
         "screen": "402x874@3",
         "tz_client": "Europe/Riga",
-        "color_depth": null,
+        "color_depth": 0,
         "touch": 5,
         "platform": "iPhone",
         "memory": 0,
